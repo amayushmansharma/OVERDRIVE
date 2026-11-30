@@ -1,0 +1,10 @@
+STAGE=baseline_idle interval=1000ms iters=5 cpu_1core=0.0001% cpu_total=0.0000% footprint_end=3.84MB footprint_max=3.84MB rss=11.25MB lat_med=0.8us lat_p95=3.5us lat_max=3.5us wakeups=5
+STAGE=mach_cpu_vm interval=1000ms iters=10 cpu_1core=0.0002% cpu_total=0.0000% footprint_end=3.91MB footprint_max=3.91MB rss=11.44MB lat_med=50.5us lat_p95=119.4us lat_max=119.4us wakeups=10
+STAGE=proc_json interval=1000ms iters=10 cpu_1core=0.0009% cpu_total=0.0001% footprint_end=4.36MB footprint_max=4.36MB rss=12.38MB lat_med=362.3us lat_p95=2048.6us lat_max=2048.6us wakeups=10
+STAGE=ioreport_delta interval=1000ms iters=10 cpu_1core=0.0106% cpu_total=0.0011% footprint_end=4.42MB footprint_max=4.42MB rss=12.44MB lat_med=4432.9us lat_p95=5218.2us lat_max=5218.2us wakeups=10
+STAGE=combined_250ms interval=250ms iters=20 cpu_1core=0.0444% cpu_total=0.0044% footprint_end=4.55MB footprint_max=4.55MB rss=12.56MB lat_med=5022.2us lat_p95=5846.9us lat_max=5846.9us wakeups=20
+STAGE=combined_500ms interval=500ms iters=10 cpu_1core=0.0226% cpu_total=0.0023% footprint_end=4.59MB footprint_max=4.59MB rss=12.61MB lat_med=5139.5us lat_p95=6054.8us lat_max=6054.8us wakeups=10
+STAGE=combined_1000ms interval=1000ms iters=5 cpu_1core=0.0110% cpu_total=0.0011% footprint_end=4.61MB footprint_max=4.61MB rss=12.62MB lat_med=4785.6us lat_p95=5607.1us lat_max=5607.1us wakeups=5
+STAGE=combined_2000ms interval=2000ms iters=2 cpu_1core=0.0046% cpu_total=0.0005% footprint_end=4.63MB footprint_max=4.63MB rss=12.64MB lat_med=4075.4us lat_p95=4075.4us lat_max=4075.4us wakeups=2
+STAGE=combined_5000ms interval=5000ms iters=2 cpu_1core=0.0020% cpu_total=0.0002% footprint_end=4.63MB footprint_max=4.63MB rss=12.64MB lat_med=5084.5us lat_p95=5084.5us lat_max=5084.5us wakeups=2
+EXIT=0

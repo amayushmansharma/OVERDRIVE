@@ -1,0 +1,59 @@
+{
+  "experiment_id": "E3-01",
+  "title": "Active-Load Power Cross-Validation (IOReport vs Reference powermetrics)",
+  "category": "instrumentation_calibration",
+  "hypothesis": "Filtered IOReport (CPU Energy + GPU Energy) agrees with sudo powermetrics cpu_power/gpu_power within <= 5% median / <= 10% worst-case during active 3D Cyberpunk 2077 rendering.",
+  "null_hypothesis": "Filtered IOReport deviates systematically (>10%) or omits dominant active-load SoC/ANE/DRAM power components relative to powermetrics.",
+  "status": "AWAITING_APPROVAL",
+  "requires_sudo": true,
+  "requires_user_approval": true,
+  "approval_scope": "Single bounded sudo powermetrics (-i 1000 -n 90 -f plist --samplers cpu_power,gpu_power,thermal) alongside release overdrive telemetry (--experimental-power) during 1 measured Cyberpunk 2077 benchmark run.",
+  "target_game_id": "cyberpunk2077",
+  "fixed_controls": {
+    "host_model": "Mac17,2",
+    "chip": "Apple M5 (10 CPU cores, 10 GPU cores, 16 GB Unified Memory)",
+    "os_build": "25G332",
+    "ac_power_required": true,
+    "low_power_mode": false,
+    "thermal_gate_start_state": 0,
+    "display_target": "Built-in Liquid Retina XDR Display",
+    "config_integrity_check": "Pre and post canonical_settings_sha256 must match exactly",
+    "sampling_interval_ms": 1000,
+    "ioreport_subscription": "filtered_2ch(CPU Energy(mJ),GPU Energy(nJ))"
+  },
+  "independent_variable": {
+    "name": "telemetry_power_source",
+    "levels": [
+      "sudo powermetrics (reference)",
+      "overdrive IOReport --experimental-power (candidate)"
+    ]
+  },
+  "dependent_variables": [
+    "powermetrics.cpu_power_w",
+    "powermetrics.gpu_power_w",
+    "powermetrics.ane_power_w",
+    "powermetrics.combined_power_w",
+    "ioreport.cpu_energy_w",
+    "ioreport.gpu_energy_w",
+    "abs_error_w",
+    "rel_error_pct",
+    "thermal_pressure",
+    "thermal.state",
+    "bench.avg_fps",
+    "bench.total_duration_s"
+  ],
+  "planned_conditions": [
+    {
+      "label": "active_3d_cross_validation",
+      "duration_s": 90
+    }
+  ],
+  "replicates_per_condition": 1,
+  "cooldown_seconds": 120,
+  "thermal_gate_max_state": 0,
+  "ac_power_required": true,
+  "artifacts_root": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-01",
+  "notes": [
+    "BLOCKS all energy-per-frame claims across E3-02..E3-06 until active-load calibration error is measured and bounded."
+  ]
+}

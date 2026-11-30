@@ -1,0 +1,28 @@
+=== PARSED frames.csv ===
+{
+  "frame_count": 3163,
+  "total_duration_s": 64.24145,
+  "avg_fps": 49.23612402895638,
+  "min_frame_time_ms": 6.96,
+  "max_frame_time_ms": 41.36,
+  "mean_frame_time_ms": 20.310290863104647,
+  "median_frame_time_ms": 20.76,
+  "p95_frame_time_ms": 29.12,
+  "p99_frame_time_ms": 29.24,
+  "p999_frame_time_ms": 29.340000000000003,
+  "stddev_ms": 4.880355484932697,
+  "variance_ms2": 23.81786965931266,
+  "one_pct_low_fps_reciprocal_p99": 34.19972640218879,
+  "one_pct_low_fps_slowest_1pct_mean": 33.71473123037698,
+  "point_one_pct_low_fps_reciprocal_p999": 34.08316291751874,
+  "stutter_threshold_ms": 41.52,
+  "stutter_count": 0
+}
+
+=== CROSS-VALIDATION vs summary.json ===
+summary.frameNumber=3163 vs csv.frame_count=3163
+summary.time=64.233047s vs csv.total_duration_s=64.241450s (diff=0.008403s)
+summary.averageFps=49.242565 vs csv.avg_fps=49.236124 (diff=0.006441)
+summary.minFps=34.336681 vs 1000/max_ft=24.177950
+summary.maxFps=79.943237 vs 1000/min_ft=143.678161
+EXIT=0

@@ -1,0 +1,22 @@
+OVERDRIVE Doctor (0.1.0-alpha.1)
+Host: Mac17,2 | Arch: arm64 | Cores: 10 logical (10 physical)
+Memory: 16.00 GB (page size 16384 B)
+OS: Version 26.7.2 (Build 25G332) (Build 25G332) | Kernel: 25.6.0
+Hardware Status: Tested reference target (Mac17,2 / Apple M5, macOS build 25G332)
+Capabilities:
+  [ENABLED] cpu.utilization.system (public_api)
+  [ENABLED] cpu.utilization.per_core (public_api)
+  [ENABLED] process.telemetry (public_api)
+  [ENABLED] memory.unified_vm (public_api)
+  [ENABLED] memory.swap (public_api)
+  [ENABLED] memory.pressure_level (public_api)
+  [ENABLED] thermal.state (public_api)
+  [ENABLED] games.detection (public_api)
+  [ENABLED] benchmark.cyberpunk2077 (game_specific)
+  [UNAVAILABLE/EXCLUDED] power.cpu_gpu.experimental (private_api) — disabled_by_default (use --experimental-power)
+  [UNAVAILABLE/EXCLUDED] fps.live (unsupported) — Excluded: A-09 Metal HUD logging was inconclusive; universal external hooking blocked by SIP
+  [UNAVAILABLE/EXCLUDED] frame_times.live (unsupported) — Excluded: Individual live frame times unavailable externally on macOS
+  [UNAVAILABLE/EXCLUDED] temperature.cpu_gpu_celsius (unsupported) — Excluded: IOHID PMU tdie* sensors lack verified CPU/GPU die mapping on M5
+  [UNAVAILABLE/EXCLUDED] frequency.cpu_gpu_mhz (unsupported) — Excluded: IOReport exposes voltage states only; requires undocumented DVFS table
+  [UNAVAILABLE/EXCLUDED] fan.rpm (unsupported) — Excluded: AppleSMC fan keys undocumented and absent from public IORegistry
+  [UNAVAILABLE/EXCLUDED] config.write (unsupported) — Excluded: Configuration modification deferred outside Phase 2 MVP scope

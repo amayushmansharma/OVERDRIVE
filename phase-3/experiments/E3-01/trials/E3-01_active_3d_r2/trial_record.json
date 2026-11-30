@@ -1,0 +1,80 @@
+{
+  "trial_id": "E3-01_active_3d_r2",
+  "experiment_id": "E3-01",
+  "condition_label": "active_3d_cross_validation",
+  "replicate_index": 2,
+  "state": "COMPLETE",
+  "created_at_utc": "2026-11-30T14:37:52Z",
+  "state_history": [
+    {
+      "from_state": null,
+      "to_state": "REGISTERED",
+      "timestamp_utc": "2026-11-30T14:37:52Z",
+      "reason": "trial_registered"
+    },
+    {
+      "from_state": "REGISTERED",
+      "to_state": "PREFLIGHT",
+      "timestamp_utc": "2026-11-30T14:37:52Z",
+      "reason": "starting_preflight_checks"
+    },
+    {
+      "from_state": "PREFLIGHT",
+      "to_state": "READY",
+      "timestamp_utc": "2026-11-30T14:37:55Z",
+      "reason": "preflight_and_inventory_complete"
+    },
+    {
+      "from_state": "READY",
+      "to_state": "COLLECTING",
+      "timestamp_utc": "2026-11-30T14:37:57Z",
+      "reason": "launching_telemetry_and_powermetrics"
+    },
+    {
+      "from_state": "COLLECTING",
+      "to_state": "VALIDATING",
+      "timestamp_utc": "2026-11-30T14:39:34Z",
+      "reason": "collectors_completed_cleanly"
+    },
+    {
+      "from_state": "VALIDATING",
+      "to_state": "COMPLETE",
+      "timestamp_utc": "2026-11-30T14:45:31Z",
+      "reason": "e3_01_r2_offline_recovery_cross_validated"
+    }
+  ],
+  "preflight_report": null,
+  "pre_config_snapshot": null,
+  "post_config_snapshot": null,
+  "benchmark_window_ns": null,
+  "raw_artifacts": {},
+  "derived_metrics": {
+    "cpu_verdict": "CROSS_VALIDATED_ON_TESTED_CYBERPUNK_LOAD",
+    "gpu_verdict": "CROSS_VALIDATED_ON_TESTED_CYBERPUNK_LOAD",
+    "efficiency_metrics": {
+      "computed": true,
+      "reason": null,
+      "scope_note": "CPU+GPU hardware domains only (excludes ANE, DRAM/SoC uncore, display, and wall power).",
+      "rendered_frame_efficiency": {
+        "rendered_frame_count": 3060,
+        "pm_cpu_gpu_j_per_rendered_frame": 0.5044486555017458,
+        "od_cpu_gpu_j_per_rendered_frame": 0.5054447371090576,
+        "pm_cpu_j_per_rendered_frame": 0.14826147280913707,
+        "pm_gpu_j_per_rendered_frame": 0.3561871826926088,
+        "rendered_frames_per_joule_pm": 1.9823623060415494,
+        "rendered_frames_per_joule_od": 1.9784556581192267
+      },
+      "presentation_frame_efficiency": {
+        "presentation_frame_count": 6120,
+        "generated_frame_count": 3060,
+        "frame_generation_status": "fsr3_enabled_2x",
+        "pm_cpu_gpu_j_per_presented_frame": 0.2522243277508729,
+        "od_cpu_gpu_j_per_presented_frame": 0.2527223685545288,
+        "presented_frames_per_joule_pm": 3.964724612083099,
+        "presented_frames_per_joule_od": 3.9569113162384535
+      }
+    }
+  },
+  "validity_flags": [],
+  "invalidation_reason": null
+}

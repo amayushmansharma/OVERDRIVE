@@ -1,0 +1,25 @@
+# 18 — Revised Capability Matrix
+
+Classifications: `PRODUCTION READY` | `EXPERIMENTAL` | `PRIVILEGED OPTIONAL` | `GAME INTEGRATION REQUIRED` | `DOCUMENTED BUT UNVERIFIED` | `USER APPROVAL REQUIRED` | `UNSUPPORTED` | `NOT APPLICABLE` | `REJECTED`
+
+| Capability | Proposed Data Source | Public / Private | Privileges | Phase 1 Status | Independent Audit Status | Evidence ID | Accuracy Limitations & Overhead | Production Suitability | Recommended Fallback |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CPU utilization (system)** | `host_statistics64(HOST_CPU_LOAD_INFO)` | Public | None | `VERIFIED — PUBLIC API` | **`PRODUCTION READY`** | `A02` | `0.0003%` CPU @ 1 Hz (`89.5 µs`) | High | N/A |
+| **Per-core CPU utilization** | `host_processor_info(PROCESSOR_CPU_LOAD_INFO)` | Public | None | `DOCUMENTED — NOT LOCALLY VERIFIED` | **`PRODUCTION READY`** | `A02` | `0.0003%` CPU @ 1 Hz; must `vm_deallocate` | High | System CPU % |
+| **Per-process CPU utilization** | `libproc` (`proc_pid_rusage` / `proc_pidinfo`) | Public | None (user PIDs) | `VERIFIED — PUBLIC API` | **`PRODUCTION READY`** | `A02`, `E09` | `EPERM` on root PIDs; label 100%-per-core vs 100%-total | High | `ps` |
+| **CPU frequency** | `IOReport` `CPU Stats` (`V0P7`..`V7P0`) | Private | None | `VERIFIED — PRIVATE INTERFACE` | **`UNSUPPORTED`** (without `pmgr` DVFS table) | `A03` | Reports voltage-state names, not MHz | Exclude from MVP | `UNAVAILABLE` |
+| **CPU power (W)** | `IOReport` `Energy Model` (`CPU Energy`, `mJ`) | Private | None | `VERIFIED — PRIVATE INTERFACE` | **`EXPERIMENTAL`** / **`USER APPROVAL REQUIRED`** | `A03` | Plausible (`0.345 W`), uncalibrated vs `powermetrics` | Gate on `powermetrics` check | `PRIVILEGED OPTIONAL` |
+| **GPU utilization** | `IOReport` `GPU Stats` (`PWRCTRL`) | Private | None | `VERIFIED — PRIVATE INTERFACE` | **`EXPERIMENTAL`** | `A03` | System-wide controller residency only | Medium | `UNAVAILABLE` |
+| **GPU frequency** | `IOReport` `GPU Stats` | Private | None | `VERIFIED — PRIVATE INTERFACE` | **`UNSUPPORTED`** (without DVFS table) | `A03` | No MHz unit exposed directly | Exclude from MVP | `UNAVAILABLE` |
+| **GPU power (W)** | `IOReport` `Energy Model` (`GPU`/`GPU Energy`, `mJ`/`nJ`) | Private | None | `VERIFIED — PRIVATE INTERFACE` | **`EXPERIMENTAL`** / **`USER APPROVAL REQUIRED`** | `A03` | Plausible (`0.646 W`), uncalibrated vs `powermetrics` | Gate on `powermetrics` check | `PRIVILEGED OPTIONAL` |
+| **CPU temperature (°C)** | `IOHIDEventSystemClient` (`PMU tdie*`) | Private | None | `EXPERIMENTAL` | **`REJECTED`** (for MVP) | `A04` | Unidentified die locations; sentinels (`-9201.14°C`) | Unusable | `ProcessInfo.thermalState` |
+| **GPU temperature (°C)** | `IOHIDEventSystemClient` (`PMU tdie*`) | Private | None | `EXPERIMENTAL` | **`REJECTED`** (for MVP) | `A04` | Cannot map `PMU tdie*` to GPU on M5 | Unusable | `ProcessInfo.thermalState` |
+| **Fan RPM** | `AppleSMC` UserClient | Private | None (read) | `DOCUMENTED — NOT LOCALLY VERIFIED` | **`UNSUPPORTED`** | `A04` | `0` fan lines in `ioreg`; requires undocumented SMC | Exclude from MVP | `UNAVAILABLE` |
+| **Thermal state** | `ProcessInfo.thermalState` | Public | None | `VERIFIED — PUBLIC API` | **`PRODUCTION READY`** | `E09`, `A01` | Coarse 4-state enum (`0`–`3`) | High | N/A |
+| **Unified memory usage** | `host_statistics64(HOST_VM_INFO64)` + `host_page_size` | Public | None | `VERIFIED — PUBLIC API` | **`PRODUCTION READY`** | `A02`, `A02b` | Must not double-count `purgeable` | High | `vm_stat` |
+| **Memory pressure & Swap** | `sysctl kern.memorystatus_vm_pressure_level`, `vm.swapusage` | Public | None | `VERIFIED — PUBLIC API` | **`PRODUCTION READY`** | `A02b`, `E10` | Exact (`1`, `218.06M`) | High | N/A |
+| **Game process detection** | `NSWorkspace` + `libproc` (`proc_pidpath`, `pbi_start_tvsec`) | Public | None | `VERIFIED — PUBLIC API` | **`PRODUCTION READY`** | `A07` | Must pair `(pid, start_tvsec)` | High | N/A |
+| **Live FPS & Live frame times** | `MTL_HUD_LOGGING_ENABLED=1` (`OSLog`) | Public (opt-in) | Launch env | `GAME INTEGRATION REQUIRED` | **`DOCUMENTED BUT UNVERIFIED`** / **`USER APPROVAL REQUIRED`** | `08_FPS` | 1 Hz summaries only; MAS sandbox untested | Pending live check | `frames.csv` post-run |
+| **Benchmark FPS & frame times** | Cyberpunk `frames.csv` + `summary.json` | Game-specific | User file read | `GAME INTEGRATION REQUIRED` | **`GAME INTEGRATION REQUIRED`** (Verified on Cyberpunk) | `A05`, `A06` | Exact (`3163` frames); `summary.minFps` differs from raw | High (Cyberpunk) | N/A |
+| **Game config discovery** | Cyberpunk `UserSettings.json` | Game-specific | User file read | `GAME INTEGRATION REQUIRED` | **`GAME INTEGRATION REQUIRED`** (Verified read-only) | `E08` | MAS container TCC rules | High (Cyberpunk) | N/A |
+| **Game config modification** | Atomic `UserSettings.json` writer | Game-specific | User file write | `GAME INTEGRATION REQUIRED` | **`GAME INTEGRATION REQUIRED`** (Design only; not executed) | `11_CFG` | Must guard against running game & iCloud | Medium (opt-in) | Recommendation-only |

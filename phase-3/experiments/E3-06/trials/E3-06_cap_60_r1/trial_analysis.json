@@ -1,0 +1,153 @@
+{
+  "trial_id": "E3-06_cap_60_r1",
+  "experiment_id": "E3-06",
+  "analyzed_at_utc": "2026-11-30T16:47:11Z",
+  "window_is_estimate": true,
+  "window_source": "estimated_from_file_mtime",
+  "window_uncertainty_s": 1.3347,
+  "config_status": {
+    "pre_canonical_sha256": "d1eb6b292baff81e3dbc42af0e8ae7b9f61bb7aede503738a4a0beff5d20ffbb",
+    "post_canonical_sha256": "d1eb6b292baff81e3dbc42af0e8ae7b9f61bb7aede503738a4a0beff5d20ffbb",
+    "config_immutable": true,
+    "diffs": [],
+    "summary": {
+      "resolution": "1800x1125",
+      "window_mode": "Fullscreen",
+      "vsync": "UI-Settings-Video-QualitySetting-Off",
+      "maximum_fps_on_off": true,
+      "maximum_fps_value": 60,
+      "quick_presets": "Custom",
+      "resolution_scaling": "FSR2",
+      "fsr2": "Auto",
+      "fsr3": "Auto",
+      "metalfx": "Auto",
+      "fsr3_frame_generation": true,
+      "frame_generation": "FSR3",
+      "dynamic_resolution_scaling": false,
+      "drs_target_fps": 240,
+      "drs_min_resolution": 50,
+      "drs_max_resolution": 80,
+      "texture_quality": "High",
+      "ray_tracing": false,
+      "crowd_density": "Medium",
+      "field_of_view": 100.0,
+      "global_illumination_range": "High"
+    }
+  },
+  "benchmark_parse": {
+    "completeness_status": "complete_verified",
+    "duration_diff_s": 0.0011575463867217195,
+    "duration_tolerance_s": 0.015195,
+    "fps_diff": 0.0016941961081187173,
+    "fps_tolerance": 0.023246335648596978,
+    "frame_stats": {
+      "avg_fps": 47.010562661467425,
+      "fg_column_detected": true,
+      "fg_column_equal_frame_time_match_ratio": 0,
+      "fg_column_half_frame_time_match_ratio": 1,
+      "frame_count": 3019,
+      "frame_generation_status": "fsr3_enabled_2x",
+      "frame_time_metric_semantics": "rendered_frame_interval_ms (CSV 'Frame time (ms)' = 1 rendered frame + paired generated slot; 'FSR3 Frame Generation (ms)' = presented slot = Frame time / 2; summary.frameNumber includes 2x generated frames)",
+      "frames_above_2x_median_count": 0,
+      "frames_above_2x_median_percent": 0,
+      "generated_frame_count": 3019,
+      "longest_consecutive_slow_frames": 0,
+      "max_frame_time_ms": 30.5,
+      "max_instantaneous_reciprocal_fps": 60.06006006006007,
+      "mean_frame_time_ms": 21.271815170586287,
+      "median_frame_time_ms": 20.94,
+      "min_frame_time_ms": 16.65,
+      "min_instantaneous_reciprocal_fps": 32.78688524590164,
+      "one_pct_low_fps_reciprocal_p99": 38.21432119901253,
+      "one_pct_low_fps_slowest_1pct_mean": 36.913990402362494,
+      "p95_frame_time_ms": 24.739999999999995,
+      "p999_frame_time_ms": 28.363520000000154,
+      "p99_frame_time_ms": 26.168200000000006,
+      "point_one_pct_low_fps_reciprocal_p999": 35.25655489868657,
+      "point_one_pct_low_fps_slowest_01pct_mean": 34.11513859275053,
+      "population_stddev_ms": 2.0741168401834122,
+      "population_variance_ms2": 4.301960666732423,
+      "presentation_avg_fps": 94.02112532293485,
+      "presentation_frame_count": 6038,
+      "recorded_frame_count": 3019,
+      "relative_slow_threshold_2x_median_ms": 41.88,
+      "rendered_avg_fps": 47.010562661467425,
+      "rendered_frame_count": 3019,
+      "slow_frame_cluster_count": 0,
+      "sufficient_for_01pct_low": true,
+      "sufficient_for_1pct_low": true,
+      "total_duration_s": 64.21961
+    },
+    "game_id": "cyberpunk2077",
+    "methodology_notes": [
+      "Rendered Average FPS = rendered_frame_count / total_duration_s; Presentation Average FPS = presentation_frame_count / total_duration_s.",
+      "When FSR3 Frame Generation is verified enabled (2:1), summary.frameNumber and summary.averageFps report presented frames, whereas CSV 'Frame time (ms)' logs per-rendered-frame cycle intervals summing to benchmark duration.",
+      "Duration tolerance sums per-frame half-ULP decimal precision plus 0.1 ms float accumulation margin.",
+      "Percentiles use linear interpolation rank = (N - 1) * p.",
+      "Game-reported minFps/maxFps differ from single-frame reciprocals; aggregation method in game binary is unknown and kept distinct.",
+      "2x-median slow frame threshold is a heuristic, not a direct measure of perceptible stutter."
+    ],
+    "schema_version": "1.0.0",
+    "summary_metadata": {
+      "dlss_frame_gen_enabled": false,
+      "dlss_multi_frame_gen_enabled": false,
+      "drs_enabled": false,
+      "fps_clamp": 60,
+      "frame_generation_type": 1,
+      "fsr3_frame_gen_enabled": true,
+      "game_reported_average_fps": 94.02281951904297,
+      "game_reported_frame_number": 6038,
+      "game_reported_max_fps": 108.87735748291016,
+      "game_reported_min_fps": 80.82740020751953,
+      "game_reported_time_s": 64.21845245361328,
+      "game_version": "2.31",
+      "mac_product_name": "MacBook Pro (14-inch, M5)",
+      "mfx_enabled": true,
+      "os_version": "26.7.2",
+      "preset_name": "Custom",
+      "render_height": 1125,
+      "render_width": 1800,
+      "xess_frame_gen_enabled": false
+    }
+  },
+  "benchmark_parse_error": null,
+  "telemetry_sync": {
+    "effective_start_ns": 133201854584620,
+    "window_end_ns": 133266074194596,
+    "window_duration_s": 64.219609976,
+    "covered_span_s": 6.076261584,
+    "coverage_fraction": 0.09461691820101066,
+    "pre_count": 11,
+    "during_count": 7,
+    "post_count": 0,
+    "missed_deadlines_during": 0,
+    "thermal_states_during": [
+      "nominal"
+    ],
+    "thermal_unavailable_during_count": 0,
+    "memory_pressure_levels_during": [
+      "warn"
+    ],
+    "low_power_mode_during": [
+      false
+    ],
+    "unique_pid_identities_during": [
+      {
+        "pid": 24558,
+        "start_time_sec": 1796054727,
+        "start_time_usec": 504745
+      }
+    ],
+    "pid_changed_during_window": false
+  },
+  "power_summary": {
+    "available": false,
+    "reason": "incomplete_telemetry_coverage_eintr_at_os_listdir(coverage=0.095, during_samples=7, total_samples=18)",
+    "recorded_telemetry_samples": 18,
+    "recorded_telemetry_span_s": 17.078,
+    "in_benchmark_window_samples": 7,
+    "coverage_fraction": 0.09461691820101066
+  },
+  "telemetry_invalidated": true,
+  "invalidation_reason": "incomplete_telemetry_coverage_eintr_at_os_listdir(coverage=0.095, during_samples=7, total_samples=18)"
+}

@@ -1,0 +1,133 @@
+[0/1] Planning build
+Building for debugging...
+[0/6] Write sources
+[1/6] Write swift-version--1AB21518FC5DEDBE.txt
+[3/13] Compiling OverdriveCore UnitConverter.swift
+[4/13] Compiling OverdriveCore SafeJSON.swift
+[5/13] Compiling OverdriveCore MonotonicTimestamp.swift
+[6/13] Emitting module OverdriveCore
+[7/13] Compiling OverdriveCore MetricModels.swift
+[8/13] Compiling OverdriveCore OverdriveError.swift
+[9/13] Compiling OverdriveCore CapabilityRegistry.swift
+[10/33] Compiling OverdriveTelemetry ThermalTelemetry.swift
+[11/33] Compiling OverdrivePower PowerProviderProtocol.swift
+[12/33] Compiling OverdriveBenchmark BenchmarkDiscovery.swift
+[13/33] Compiling OverdriveBenchmark StrictCSVParser.swift
+[14/33] Emitting module OverdriveBenchmark
+[15/33] Compiling OverdriveBenchmark BenchmarkComparator.swift
+[16/33] Emitting module OverdrivePower
+[17/33] Compiling OverdrivePower IOReportPowerProvider.swift
+[18/33] Compiling OverdriveGames GameDetector.swift
+[19/33] Emitting module OverdriveGames
+[20/33] Compiling OverdriveGames ProcessIdentityModels.swift
+[21/33] Compiling OverdriveGames GameRegistry.swift
+[22/33] Compiling OverdriveBenchmark StrictJSONValidator.swift
+[23/33] Compiling OverdriveBenchmark FileStabilityChecker.swift
+[24/33] Compiling OverdriveTelemetry ProcessTelemetry.swift
+[25/33] Emitting module OverdriveTelemetry
+[26/33] Compiling OverdriveTelemetry MemoryTelemetry.swift
+[27/33] Compiling OverdriveTelemetry SamplingCoordinator.swift
+[28/33] Compiling OverdriveTelemetry CPUTelemetry.swift
+[29/33] Compiling OverdriveBenchmark BenchmarkStatistics.swift
+[30/40] Compiling OverdriveCLI CLIArguments.swift
+[31/40] Compiling OverdriveCLI CLICommands.swift
+[32/40] Emitting module OverdriveCLI
+[33/40] Compiling OverdriveCLI CLIOutput.swift
+[34/40] Compiling OverdriveCLI OverdriveEntrypoint.swift
+[34/39] Linking overdrive
+[35/39] Applying overdrive
+[37/39] Compiling OverdriveBenchmarkTests OverdriveBenchmarkTests.swift
+[38/39] Emitting module OverdriveBenchmarkTests
+[38/40] Write Objects.LinkFileList
+[39/40] Linking OVERDRIVEPackageTests
+Build complete! (1.91s)
+◇ Test run started.
+↳ Testing Library Version: 1902
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "OverdriveCLI Tests" started.
+◇ Suite "OverdriveBenchmark Tests" started.
+◇ Suite "OverdriveTelemetry Tests" started.
+◇ Suite "OverdrivePower Tests" started.
+◇ Suite "OverdriveCore Tests" started.
+◇ Suite "OverdriveGames Tests" started.
+◇ Test "Comparator never classifies runs with missing essential metadata as comparable" started.
+◇ Test "Argument parser validates flags, bounds, and conflicting options" started.
+◇ Test "FileStabilityChecker rejects symlinks via O_NOFOLLOW" started.
+◇ Test "Completeness verification handles standalone, complete, count mismatch, and duration mismatch" started.
+◇ Test "Per-token decimal rounding bound rejects coarse precision mismatch and scientific notation" started.
+◇ Test "Deterministic fuzz-style malformed input verification never crashes" started.
+◇ Test "Comparison engine enforces directional interpretation and comparability rules" started.
+◇ Test "Real Cyberpunk 2077 historical benchmark reproduces Milestone 0 verified figures" started.
+◇ Test "Valid constant and variable CSV statistics match exact mathematical definitions" started.
+◇ Test "CSV parser supports quoted fields, BOM, CRLF, and rejects malformed structures" started.
+◇ Test "Rejects INT64_MIN sentinel, unknown units, duplicate channels, and missing channels" started.
+◇ Test "Live native IOReport create/sample/destroy lifecycle succeeds without leaks or crashes" started.
+◇ Test "Provider handles missing native library gracefully and releases resources on shutdown" started.
+◇ Test "Real CLI executable runs --help, --version, doctor, capabilities, and error exit codes" started.
+◇ Test "Real CLI executable runs finite telemetry JSONL and outputs valid JSON lines" started.
+◇ Test "Unavailable metric serializes value as null with explicit metadata" started.
+◇ Test "Frame index continuity rejects gaps, non-zero starts, negatives, duplicates, and overflows" started.
+◇ Test "Strict JSON validator rejects duplicate keys, booleans, NaN/Inf, deep nesting, and bad ordering" started.
+◇ Test "Checked unit conversions reject overflow, zero elapsed time, and unknown units" started.
+◇ Test "Exact bundle ID + executable match classifies game as running with high confidence" started.
+◇ Test "Non-finite Double values are rejected by MetricValue and SafeJSON" started.
+◇ Test "Capability registry excludes unsupported metrics and disables experimental power by default" started.
+◇ Test "Structured error exit codes match contract" started.
+◇ Test "Name-similar process without verified bundle ID is marked identity_uncertain, not running" started.
+◇ Test "Installed bundle without running process reports installed_not_running" started.
+◇ Test "Multiple matching processes yield identity_uncertain" started.
+◇ Test "Regression OD-P2-04: LibprocProcessSource CPU time matches getrusage(RUSAGE_SELF) nanoseconds" started.
+◇ Test "External PID uses target_process namespace and provider statuses reflect failures and warmup" started.
+◇ Test "Extracts valid mJ and nJ channels without double-counting" started.
+◇ Test "Frame time validation rejects zero, negative, NaN, Infinity, booleans, and non-numeric strings" started.
+◇ Test "CPU math computes exact delta and handles 32-bit rollover" started.
+◇ Test "Live host hardware telemetry sampling produces real non-empty system metrics" started.
+◇ Test "Thermal provider maps ProcessInfo.ThermalState accurately" started.
+◇ Test "CPU tracker emits insufficient_samples on first read and detects core count change" started.
+◇ Test "Process CPU allows >100% of one core and resets baseline on PID reuse" started.
+◇ Test "Memory provider isolates partial failures and prevents double counting" started.
+◇ Test "CPU math rejects zero tick delta and 64-bit counter reset" started.
+✔ Test "Rejects INT64_MIN sentinel, unknown units, duplicate channels, and missing channels" passed after 0.004 seconds.
+✔ Test "Argument parser validates flags, bounds, and conflicting options" passed after 0.004 seconds.
+✔ Test "Per-token decimal rounding bound rejects coarse precision mismatch and scientific notation" passed after 0.005 seconds.
+✔ Test "CSV parser supports quoted fields, BOM, CRLF, and rejects malformed structures" passed after 0.004 seconds.
+✔ Test "Valid constant and variable CSV statistics match exact mathematical definitions" passed after 0.004 seconds.
+✔ Test "Unavailable metric serializes value as null with explicit metadata" passed after 0.004 seconds.
+✔ Test "FileStabilityChecker rejects symlinks via O_NOFOLLOW" passed after 0.005 seconds.
+✔ Test "Strict JSON validator rejects duplicate keys, booleans, NaN/Inf, deep nesting, and bad ordering" passed after 0.004 seconds.
+✔ Test "Deterministic fuzz-style malformed input verification never crashes" passed after 0.005 seconds.
+✔ Test "Exact bundle ID + executable match classifies game as running with high confidence" passed after 0.004 seconds.
+✔ Test "Non-finite Double values are rejected by MetricValue and SafeJSON" passed after 0.004 seconds.
+✔ Test "Frame index continuity rejects gaps, non-zero starts, negatives, duplicates, and overflows" passed after 0.005 seconds.
+✔ Test "Checked unit conversions reject overflow, zero elapsed time, and unknown units" passed after 0.005 seconds.
+✔ Test "Capability registry excludes unsupported metrics and disables experimental power by default" passed after 0.004 seconds.
+✔ Test "Installed bundle without running process reports installed_not_running" passed after 0.004 seconds.
+✔ Test "Structured error exit codes match contract" passed after 0.005 seconds.
+✔ Test "Comparator never classifies runs with missing essential metadata as comparable" passed after 0.005 seconds.
+✔ Test "Comparison engine enforces directional interpretation and comparability rules" passed after 0.005 seconds.
+✔ Test "Multiple matching processes yield identity_uncertain" passed after 0.004 seconds.
+✔ Test "CPU math computes exact delta and handles 32-bit rollover" passed after 0.004 seconds.
+✔ Test "Extracts valid mJ and nJ channels without double-counting" passed after 0.004 seconds.
+✔ Test "Name-similar process without verified bundle ID is marked identity_uncertain, not running" passed after 0.005 seconds.
+✔ Test "Thermal provider maps ProcessInfo.ThermalState accurately" passed after 0.004 seconds.
+✔ Test "Process CPU allows >100% of one core and resets baseline on PID reuse" passed after 0.004 seconds.
+✔ Test "Frame time validation rejects zero, negative, NaN, Infinity, booleans, and non-numeric strings" passed after 0.004 seconds.
+✔ Test "CPU tracker emits insufficient_samples on first read and detects core count change" passed after 0.004 seconds.
+✔ Test "Memory provider isolates partial failures and prevents double counting" passed after 0.004 seconds.
+✔ Test "CPU math rejects zero tick delta and 64-bit counter reset" passed after 0.004 seconds.
+✔ Test "External PID uses target_process namespace and provider statuses reflect failures and warmup" passed after 0.005 seconds.
+✔ Test "Completeness verification handles standalone, complete, count mismatch, and duration mismatch" passed after 0.005 seconds.
+✔ Suite "OverdriveCore Tests" passed after 0.005 seconds.
+✔ Suite "OverdriveGames Tests" passed after 0.005 seconds.
+✔ Test "Provider handles missing native library gracefully and releases resources on shutdown" passed after 0.005 seconds.
+✔ Test "Real Cyberpunk 2077 historical benchmark reproduces Milestone 0 verified figures" passed after 0.054 seconds.
+✔ Suite "OverdriveBenchmark Tests" passed after 0.054 seconds.
+✔ Test "Regression OD-P2-04: LibprocProcessSource CPU time matches getrusage(RUSAGE_SELF) nanoseconds" passed after 0.059 seconds.
+✔ Test "Live host hardware telemetry sampling produces real non-empty system metrics" passed after 0.262 seconds.
+✔ Suite "OverdriveTelemetry Tests" passed after 0.262 seconds.
+✔ Test "Live native IOReport create/sample/destroy lifecycle succeeds without leaks or crashes" passed after 0.338 seconds.
+✔ Suite "OverdrivePower Tests" passed after 0.338 seconds.
+✔ Test "Real CLI executable runs --help, --version, doctor, capabilities, and error exit codes" passed after 0.483 seconds.
+✔ Test "Real CLI executable runs finite telemetry JSONL and outputs valid JSON lines" passed after 0.705 seconds.
+✔ Suite "OverdriveCLI Tests" passed after 0.705 seconds.
+✔ Test run with 37 tests in 6 suites passed after 0.705 seconds.

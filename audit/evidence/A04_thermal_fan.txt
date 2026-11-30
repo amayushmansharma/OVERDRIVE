@@ -1,0 +1,52 @@
+IOHID_TEMP_SERVICES_COUNT=47
+  SENSOR[00] name='PMU tdev1' temp_C=-9201.14
+  SENSOR[01] name='PMU tcal' temp_C=51.82
+  SENSOR[02] name='gas gauge battery' temp_C=28.70
+  SENSOR[03] name='PMU2 tdev3' temp_C=34.22
+  SENSOR[04] name='PMU2 tdie7' temp_C=30.61
+  SENSOR[05] name='PMU tdie12' temp_C=32.37
+  SENSOR[06] name='PMU tdev3' temp_C=32.69
+  SENSOR[07] name='gas gauge battery' temp_C=28.00
+  SENSOR[08] name='PMU tdev4' temp_C=30.84
+  SENSOR[09] name='PMU2 tdev5' temp_C=29.00
+  SENSOR[10] name='PMU tdev8' temp_C=30.66
+  SENSOR[11] name='PMU tdie14' temp_C=32.05
+  SENSOR[12] name='PMU2 tdie9' temp_C=30.85
+  SENSOR[13] name='PMU tdie4' temp_C=31.73
+  SENSOR[14] name='PMU tdie10' temp_C=31.65
+  SENSOR[15] name='PMU tdie2' temp_C=31.65
+  SENSOR[16] name='gas gauge battery' temp_C=28.60
+  SENSOR[17] name='PMU2 tdie2' temp_C=31.41
+  SENSOR[18] name='PMU2 tcal' temp_C=51.82
+  SENSOR[19] name='PMU2 tdie4' temp_C=31.01
+  SENSOR[20] name='PMU tdie1' temp_C=32.45
+  SENSOR[21] name='PMU tdie7' temp_C=32.61
+  SENSOR[22] name='PMU tdev5' temp_C=30.13
+  SENSOR[23] name='' event=NULL
+  SENSOR[24] name='PMU2 tdev2' temp_C=29.07
+  SENSOR[25] name='PMU2 tdie6' temp_C=30.69
+  SENSOR[26] name='PMU tdie9' temp_C=32.45
+  SENSOR[27] name='PMU tdie6' temp_C=34.05
+  SENSOR[28] name='gas gauge battery' temp_C=28.00
+  SENSOR[29] name='PMU tdie11' temp_C=31.81
+  SENSOR[30] name='PMU2 tdev4' temp_C=30.37
+  SENSOR[31] name='PMU2 tdie8' temp_C=30.77
+  SENSOR[32] name='PMU tdie3' temp_C=31.57
+  SENSOR[33] name='PMU tdev7' temp_C=31.63
+  SENSOR[34] name='gas gauge battery' temp_C=28.70
+  SENSOR[35] name='PMU2 tdie1' temp_C=31.97
+  SENSOR[36] name='PMU2 tdie10' temp_C=30.85
+  SENSOR[37] name='PMU tdie5' temp_C=32.93
+  SENSOR[38] name='NAND CH0 temp' temp_C=30.00
+  SENSOR[39] name='gas gauge battery' temp_C=28.70
+  SENSOR[40] name='PMU tdev6' temp_C=29.10
+  SENSOR[41] name='PMU tdev2' temp_C=34.54
+  SENSOR[42] name='PMU2 tdie3' temp_C=31.65
+  SENSOR[43] name='PMU tdie13' temp_C=32.37
+  SENSOR[44] name='PMU2 tdev1' temp_C=31.54
+  SENSOR[45] name='PMU2 tdie5' temp_C=30.69
+  SENSOR[46] name='PMU tdie8' temp_C=33.01
+
+=== IORegistry Fan Check ===
+AppleSMC fan-related lines: 0
+EXIT=0

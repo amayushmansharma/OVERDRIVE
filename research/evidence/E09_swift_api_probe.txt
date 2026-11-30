@@ -1,0 +1,37 @@
+=== 1. ProcessInfo Thermal & LowPower ===
+thermalState rawValue: 0 (0=nominal,1=fair,2=serious,3=critical)
+isLowPowerModeEnabled: false
+physicalMemory: 17179869184 bytes (16.0 GB)
+processorCount: 10, activeProcessorCount: 10
+
+=== 2. Metal Device Capabilities ===
+name: Apple M5
+hasUnifiedMemory: true
+recommendedMaxWorkingSetSize: 12713115648 bytes (12124 MB)
+currentAllocatedSize: 65536
+supportsRaytracing: true
+supportsFamily(.apple9): true
+supportsFamily(.metal3): true
+supportsFamily(.metal4): true
+counterSets count: 1
+  - counterSet: timestamp
+
+=== 3. Display Mode & Refresh Rate ===
+width: 1512, height: 982, pixelWidth: 3024, pixelHeight: 1964
+refreshRate: 120.0 Hz
+available refreshRates: [47.94999694824219, 48.0, 50.0, 59.93998718261719, 60.0, 120.0]
+
+=== 4. libproc / proc_pidinfo (own PID vs PID 1 launchd) ===
+proc_pidinfo(self) bytes: 96 (expected 96), resident_size: 167624704
+proc_pidinfo(pid=1) bytes: 0 (errno=1)
+
+=== 5. Mach host_statistics64 ===
+host_statistics64(HOST_VM_INFO64) kr=0, active=264447, wired=173965, compressed=286562
+
+=== 6. libIOReport.dylib symbol check ===
+  IOReportCopyChannelsInGroup: FOUND
+  IOReportCreateSubscription: FOUND
+  IOReportCreateSamples: FOUND
+  IOReportSimpleGetIntegerValue: FOUND
+  IOReportChannelGetChannelName: FOUND
+  IOReportChannelGetGroup: FOUND

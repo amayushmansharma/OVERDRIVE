@@ -1,0 +1,189 @@
+{
+  "trial_id": "E3-02_baseline_locked_1hz_r1",
+  "experiment_id": "E3-02",
+  "condition_label": "baseline_locked_1hz",
+  "replicate_index": 1,
+  "state": "COMPLETE",
+  "created_at_utc": "2026-11-30T15:28:30Z",
+  "state_history": [
+    {
+      "from_state": null,
+      "to_state": "REGISTERED",
+      "timestamp_utc": "2026-11-30T15:28:30Z",
+      "reason": "trial_registered"
+    },
+    {
+      "from_state": "REGISTERED",
+      "to_state": "PREFLIGHT",
+      "timestamp_utc": "2026-11-30T15:28:30Z",
+      "reason": "running_preflight"
+    },
+    {
+      "from_state": "PREFLIGHT",
+      "to_state": "READY",
+      "timestamp_utc": "2026-11-30T15:28:33Z",
+      "reason": "preflight_and_config_locked"
+    },
+    {
+      "from_state": "READY",
+      "to_state": "COLLECTING",
+      "timestamp_utc": "2026-11-30T15:28:33Z",
+      "reason": "launching_default_1hz_telemetry"
+    },
+    {
+      "from_state": "COLLECTING",
+      "to_state": "VALIDATING",
+      "timestamp_utc": "2026-11-30T15:29:54Z",
+      "reason": "benchmark_detected_validating"
+    },
+    {
+      "from_state": "VALIDATING",
+      "to_state": "COMPLETE",
+      "timestamp_utc": "2026-11-30T15:34:50Z",
+      "reason": "recovered_and_verified_from_raw"
+    }
+  ],
+  "preflight_report": {
+    "captured_at_utc": "2026-11-30T15:28:33Z",
+    "ok": true,
+    "host": {
+      "kernel_release": "25.6.0",
+      "logical_cpus": 10,
+      "machine_arch": "arm64",
+      "model_identifier": "Mac17,2",
+      "os_build": "25G332",
+      "os_version": "Version 26.7.2 (Build 25G332)",
+      "page_size_bytes": 16384,
+      "physical_cpus": 10,
+      "physical_memory_bytes": 17179869184,
+      "tested_hardware_note": "Tested reference target (Mac17,2 / Apple M5, macOS build 25G332)"
+    },
+    "overdrive_version": "0.1.0-alpha.1",
+    "ac_power_attached": true,
+    "pmset_batt": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22020195)\t90%; AC attached; not charging present: true",
+    "low_power_mode_raw": [
+      "lowpowermode         0"
+    ],
+    "thermal_state": "nominal",
+    "free_disk_gb": 426.03,
+    "cyberpunk_running": true,
+    "games_detection": [
+      {
+        "bundle_identifier": "com.cdprojektred.cyberpunk",
+        "confidence": "high",
+        "detection_source": "NSWorkspace+libproc",
+        "display_name": "Cyberpunk 2077",
+        "executable_name": "Cyberpunk2077",
+        "game_id": "cyberpunk2077",
+        "installed_app_path": "/Applications/Cyberpunk2077.app",
+        "note": "Process running state does not establish active 3D frame rendering.",
+        "pid": 24180,
+        "reasons": [
+          "bundle_identifier_match(com.cdprojektred.cyberpunk)",
+          "executable_name_match(Cyberpunk2077)",
+          "process_start_time_sec_usec_recorded"
+        ],
+        "start_time_sec": 1796052458,
+        "start_time_usec": 666221,
+        "status": "running"
+      }
+    ],
+    "existing_benchmark_dirs": [
+      "benchmark_2026-11-15_15-09-42",
+      "benchmark_2026-11-30_20-07-50",
+      "benchmark_2026-11-30_20-58-24"
+    ],
+    "current_config_hashes": {
+      "raw_file_sha256": "dbfd9d5e555a8cdf1c8e3dd37200ebe3156dfb99b89572f02a9f10d989089a3b",
+      "canonical_settings_sha256": "05abcb421f36d76d3814e51c572dea40aafa1aed39b1dafa375e17d7faf25004",
+      "full_canonical_sha256": "c037150823aaa26b4c071ccb7f80b4f25da66cfda51112a9acfd67b77bc117d8",
+      "summary": {
+        "resolution": "1800x1125",
+        "window_mode": "Fullscreen",
+        "vsync": "UI-Settings-Video-QualitySetting-Off",
+        "maximum_fps_on_off": true,
+        "maximum_fps_value": 240,
+        "quick_presets": "Custom",
+        "resolution_scaling": "FSR2",
+        "fsr2": "Auto",
+        "fsr3": "Auto",
+        "metalfx": "Auto",
+        "fsr3_frame_generation": true,
+        "frame_generation": "FSR3",
+        "dynamic_resolution_scaling": false,
+        "drs_target_fps": 240,
+        "drs_min_resolution": 50,
+        "drs_max_resolution": 80,
+        "texture_quality": "High",
+        "ray_tracing": false,
+        "crowd_density": "Medium",
+        "field_of_view": 100.0,
+        "global_illumination_range": "High"
+      }
+    }
+  },
+  "pre_config_snapshot": {
+    "canonical_sha256": "05abcb421f36d76d3814e51c572dea40aafa1aed39b1dafa375e17d7faf25004",
+    "summary": {
+      "resolution": "1800x1125",
+      "window_mode": "Fullscreen",
+      "vsync": "UI-Settings-Video-QualitySetting-Off",
+      "maximum_fps_on_off": true,
+      "maximum_fps_value": 240,
+      "quick_presets": "Custom",
+      "resolution_scaling": "FSR2",
+      "fsr2": "Auto",
+      "fsr3": "Auto",
+      "metalfx": "Auto",
+      "fsr3_frame_generation": true,
+      "frame_generation": "FSR3",
+      "dynamic_resolution_scaling": false,
+      "drs_target_fps": 240,
+      "drs_min_resolution": 50,
+      "drs_max_resolution": 80,
+      "texture_quality": "High",
+      "ray_tracing": false,
+      "crowd_density": "Medium",
+      "field_of_view": 100.0,
+      "global_illumination_range": "High"
+    }
+  },
+  "post_config_snapshot": {
+    "canonical_sha256": "05abcb421f36d76d3814e51c572dea40aafa1aed39b1dafa375e17d7faf25004"
+  },
+  "benchmark_window_ns": {
+    "start_ns": 128845502038489,
+    "end_ns": 128909730728398
+  },
+  "raw_artifacts": {
+    "frames_csv": {
+      "source_path": "/Users/ayushmansharma/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/benchmarkResults/benchmark_2026-11-30_20-58-24/frames.csv",
+      "preserved_path": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-02/trials/E3-02_baseline_locked_1hz_r1/raw/benchmark_artifact/frames.csv",
+      "sha256": "89fdd8bb246228cdef815965f613c6be509deac94d4ba5d7e128a49e1797328f",
+      "size_bytes": 111442
+    },
+    "summary_json": {
+      "source_path": "/Users/ayushmansharma/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/benchmarkResults/benchmark_2026-11-30_20-58-24/summary.json",
+      "preserved_path": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-02/trials/E3-02_baseline_locked_1hz_r1/raw/benchmark_artifact/summary.json",
+      "sha256": "b50a728a9c17b5eba69320c92ddbf650d29dda4dd7e3a4bc03b59db33f2f6111",
+      "size_bytes": 2454
+    }
+  },
+  "derived_metrics": {
+    "recorded_frame_count": 3073,
+    "rendered_frame_count": 3073,
+    "generated_frame_count": 3073,
+    "presentation_frame_count": 6146,
+    "frame_generation_status": "fsr3_enabled_2x",
+    "rendered_avg_fps": 47.844662564346244,
+    "presentation_avg_fps": 95.68932512869249,
+    "one_pct_low_fps_slowest_1pct_mean": 37.27619253754674,
+    "p95_frame_time_ms": 24.113999999999997,
+    "p99_frame_time_ms": 25.801599999999944,
+    "total_duration_s": 64.22869
+  },
+  "validity_flags": [
+    "recovered_from_preserved_raw_after_postprocess_fix"
+  ],
+  "invalidation_reason": null
+}

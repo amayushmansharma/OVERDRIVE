@@ -1,0 +1,53 @@
+PREFLIGHT_UTC: 2026-11-30T12:26:51Z
+PREFLIGHT_LOCAL: 2026-11-30T17:56:51+05:30
+=== HARDWARE & OS ===
+ProductName:		macOS
+ProductVersion:		26.7.2
+BuildVersion:		25G332
+Darwin <REDACTED-HOST> 25.6.0 Darwin Kernel Version 25.6.0: Mon Oct 12 00:40:18 PDT 2026; root:xnu-12377.161.15.701.48~2/RELEASE_ARM64_T8142 arm64
+hw.model: Mac17,2
+hw.ncpu: 10
+hw.memsize: 17179869184
+hw.pagesize: 16384
+hw.perflevel0.name: Super
+hw.perflevel0.physicalcpu: 4
+hw.perflevel1.name: Efficiency
+hw.perflevel1.physicalcpu: 6
+=== SWIFT & CLT ===
+/Library/Developer/CommandLineTools
+swift-driver version: 1.148.6 Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+Target: arm64-apple-macosx26.0
+=== THERMAL, POWER, MEMORY ===
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=22020195)	10%; discharging; 0:59 remaining present: true
+	Battery Warning: Early
+ hibernatefile        /var/vm/sleepimage
+ networkoversleep     0
+ disksleep            10
+ sleep                1 (sleep prevented by powerd, Brave Browser)
+ displaysleep         0
+ lowpowermode         0
+kern.memorystatus_vm_pressure_level: 1
+thermalState=0 lowPower=false
+=== CYBERPUNK RUNNING? ===
+Cyberpunk2077: NOT RUNNING
+=== LAUNCHCTL ENV STATE ===
+MTL_HUD_ENABLED=
+MTL_HUD_LOGGING_ENABLED=
+=== GIT STATUS ===
+fatal: not a git repository (or any of the parent directories): .git
+Not a git repo
+=== ORIGINAL PROBE SHA256 ===
+shasum: /Users/ayushmansharma/Downloads/FPS/OVERDRIVE/audit/probes/__pycache__: Is a directory
+c0f5f13d00602dcad2b7cccc87746c7f408a7bd9bce4d5f54e37e4709b83a055  audit/probes/cpu_mem_overhead_probe.swift
+39939e5de62b107cd1332f9580e540f8ac2eca6e21bec6b0996ea3f7503ba271  audit/probes/cyberpunk_bench_parser.py
+7a2f1eb1a809095b426e254b20391f234aac547a40b94ed1daf2e45923d9271c  audit/probes/game_detection_probe.swift
+35b4b7289d38cabbab0cd74628e3c9ad986a0ca48347a5632c8312aa338750df  audit/probes/ioreport_deep_probe.py
+e4e97a1be1e7880a5671fe94a6494cb49db5c1bdc85c65ca9528058aedd94958  audit/probes/thermal_fan_probe.py
+c67c9c80cb95ac93a35638b73319e7cb5bb3c6608a790ed998dc3a6e5ed2cd48  audit/tests/test_bench_parser.py
+=== POWERMETRICS MAN CHECK ===
+     powermetrics [-i sample_interval_ms] [-r order] [-t wakeup_cost]
+		  [-o output_file] [-n sample_count]
+     The cpu_power sampler reports data derived from the Intel energy models;
+     The cpu_power sampler next reports, on processors with Nehalem and newer
+     The thermal sampler displays the current thermal pressure the system is

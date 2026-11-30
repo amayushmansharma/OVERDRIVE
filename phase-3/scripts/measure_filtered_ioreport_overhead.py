@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+import json
+import math
+import os
+import resource
+import subprocess
+import sys
+import time
+
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+PHASE3_DIR = os.path.dirname(SCRIPT_DIR)
+REPO_ROOT = os.path.dirname(PHASE3_DIR)
+BIN = os.path.join(REPO_ROOT, ".build", "release", "overdrive")
+OUT_DIR = os.path.join(PHASE3_DIR, "evidence", "overhead")
+OUT_JSON = os.path.join(OUT_DIR, "filtered_ioreport_overhead_report.json")
+
+
+def run_test(name: str, args: list, expected_samples: int, save_raw_filename: str | None = None) -> dict:
+    if not os.path.isfile(BIN):
+        raise FileNotFoundError(f"Release binary missing at {BIN}")
+
+    t0 = time.monotonic()
+    r0 = resource.getrusage(resource.RUSAGE_CHILDREN)
+    proc = subprocess.Popen([BIN] + args, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    stdout, stderr = proc.communicate()
+    t1 = time.monotonic()
+    r1 = resource.getrusage(resource.RUSAGE_CHILDREN)
+
+    wall_s = t1 - t0
+    child_user_s = r1.ru_utime - r0.ru_utime
+    child_sys_s = r1.ru_stime - r0.ru_stime
+    child_cpu_pct_1core = ((child_user_s + child_sys_s) / wall_s) * 100.0 if wall_s > 0 else 0.0
+
+    os.makedirs(OUT_DIR, exist_ok=True)
+    if save_raw_filename:
+        with open(os.path.join(OUT_DIR, save_raw_filename), "w", encoding="utf-8") as rf:
+            rf.write(stdout)
+
+    lines = [l for l in stdout.splitlines() if l.strip()]
+    cpu_1c, fp_mb, rss_mb, lat_ms = [], [], [], []
+    missed = 0
+    thermal_states = set()
+    power_sources = set()
+    power_validation_statuses = set()
+
+    for l in lines:
+        obj = json.loads(l)
+        lat_ms.append(obj["sampling_duration_ms"])
+        if obj.get("missed_deadline"):
+            missed += 1
+        for m in obj["metrics"]:
+            if m["metric"] == "self.cpu.utilization_one_core" and m["value"] is not None:
+                cpu_1c.append(m["value"])
+            elif m["metric"] == "self.memory.phys_footprint" and m["value"] is not None:
+                fp_mb.append(m["value"] / 1048576.0)
+            elif m["metric"] == "self.memory.resident" and m["value"] is not None:
+                rss_mb.append(m["value"] / 1048576.0)
+            elif m["metric"] == "thermal.state" and m["value"] is not None:
+                thermal_states.add(m["value"])
+            elif m["metric"] in ("power.cpu.experimental", "power.gpu.experimental"):
+                power_sources.add(m.get("source"))
+                power_validation_statuses.add(m.get("validation_status"))
+
+    complete = (proc.returncode == 0 and len(lines) == expected_samples)
+
+    s_lat = sorted(lat_ms)
+    def pct(arr, p):
+        if not arr:
+            return None
+        idx = (p / 100.0) * (len(arr) - 1)
+        lo, hi = int(math.floor(idx)), int(math.ceil(idx))
+        return arr[lo] * (1 - (idx - lo)) + arr[hi] * (idx - lo)
+
+    return {
+        "name": name,
+        "status": "COMPLETE" if complete else "INCOMPLETE_OR_FAILED",
+        "expected_samples": expected_samples,
+        "samples_captured": len(lines),
+        "args": args,
+        "exit_code": proc.returncode,
+        "stderr": stderr.strip(),
+        "wall_seconds": round(wall_s, 3),
+        "output_bytes": len(stdout.encode("utf-8")),
+        "process_rusage_user_s": round(child_user_s, 4),
+        "process_rusage_sys_s": round(child_sys_s, 4),
+        "process_rusage_cpu_1core_pct": round(child_cpu_pct_1core, 4),
+        "self_reported_cpu_1core_avg_pct": round(sum(cpu_1c) / len(cpu_1c), 4) if cpu_1c else None,
+        "self_reported_cpu_1core_steady_avg_pct": round(sum(cpu_1c[1:]) / len(cpu_1c[1:]), 4) if len(cpu_1c) > 1 else None,
+        "self_reported_cpu_1core_max_pct": round(max(cpu_1c), 4) if cpu_1c else None,
+        "phys_footprint_first_mb": round(fp_mb[0], 3) if fp_mb else None,
+        "phys_footprint_last_mb": round(fp_mb[-1], 3) if fp_mb else None,
+        "phys_footprint_peak_mb": round(max(fp_mb), 3) if fp_mb else None,
+        "phys_footprint_delta_after_warmup_mb": round(fp_mb[-1] - fp_mb[min(5, len(fp_mb) - 1)], 3) if len(fp_mb) > 5 else None,
+        "rss_last_mb": round(rss_mb[-1], 3) if rss_mb else None,
+        "latency_median_ms": round(pct(s_lat, 50), 3),
+        "latency_p95_ms": round(pct(s_lat, 95), 3) if len(s_lat) >= 20 else None,
+        "latency_max_ms": round(max(s_lat), 3) if s_lat else None,
+        "missed_deadlines": missed,
+        "thermal_states_observed": sorted(thermal_states),
+        "power_sources_observed": sorted(s for s in power_sources if s),
+        "power_validation_statuses_observed": sorted(s for s in power_validation_statuses if s),
+    }
+
+
+def main():
+    results = [
+        run_test("default_1hz_120s", ["telemetry", "--interval-ms", "1000", "--samples", "120", "--format", "jsonl"], 120, "raw_default_1hz_120s.jsonl"),
+        run_test("experimental_power_filtered_1hz_120s", ["telemetry", "--experimental-power", "--interval-ms", "1000", "--samples", "120", "--format", "jsonl"], 120, "raw_experimental_power_filtered_1hz_120s.jsonl"),
+        run_test("experimental_power_filtered_250ms_40", ["telemetry", "--experimental-power", "--interval-ms", "250", "--samples", "40", "--format", "jsonl"], 40),
+        run_test("experimental_power_filtered_500ms_20", ["telemetry", "--experimental-power", "--interval-ms", "500", "--samples", "20", "--format", "jsonl"], 20),
+    ]
+
+    all_complete = all(r["status"] == "COMPLETE" for r in results)
+    report = {
+        "overall_status": "COMPLETE" if all_complete else "INCOMPLETE_OR_FAILED",
+        "baseline_unfiltered_phase2_cpu_1core_pct": 0.6504,
+        "sustained_tests": results,
+    }
+
+    with open(OUT_JSON, "w", encoding="utf-8") as f:
+        json.dump(report, f, indent=2)
+
+    if not all_complete:
+        print("PHASE3_OVERHEAD_REPORT_INCOMPLETE", file=sys.stderr)
+        sys.exit(1)
+    print("PHASE3_OVERHEAD_REPORT_COMPLETE")
+
+
+if __name__ == "__main__":
+    main()

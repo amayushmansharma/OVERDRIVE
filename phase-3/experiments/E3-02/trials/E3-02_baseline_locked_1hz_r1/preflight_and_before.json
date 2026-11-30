@@ -1,0 +1,637 @@
+{
+  "preflight": {
+    "captured_at_utc": "2026-11-30T15:28:33Z",
+    "ok": true,
+    "host": {
+      "kernel_release": "25.6.0",
+      "logical_cpus": 10,
+      "machine_arch": "arm64",
+      "model_identifier": "Mac17,2",
+      "os_build": "25G332",
+      "os_version": "Version 26.7.2 (Build 25G332)",
+      "page_size_bytes": 16384,
+      "physical_cpus": 10,
+      "physical_memory_bytes": 17179869184,
+      "tested_hardware_note": "Tested reference target (Mac17,2 / Apple M5, macOS build 25G332)"
+    },
+    "overdrive_version": "0.1.0-alpha.1",
+    "ac_power_attached": true,
+    "pmset_batt": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22020195)\t90%; AC attached; not charging present: true",
+    "low_power_mode_raw": [
+      "lowpowermode         0"
+    ],
+    "thermal_state": "nominal",
+    "free_disk_gb": 426.03,
+    "cyberpunk_running": true,
+    "games_detection": [
+      {
+        "bundle_identifier": "com.cdprojektred.cyberpunk",
+        "confidence": "high",
+        "detection_source": "NSWorkspace+libproc",
+        "display_name": "Cyberpunk 2077",
+        "executable_name": "Cyberpunk2077",
+        "game_id": "cyberpunk2077",
+        "installed_app_path": "/Applications/Cyberpunk2077.app",
+        "note": "Process running state does not establish active 3D frame rendering.",
+        "pid": 24180,
+        "reasons": [
+          "bundle_identifier_match(com.cdprojektred.cyberpunk)",
+          "executable_name_match(Cyberpunk2077)",
+          "process_start_time_sec_usec_recorded"
+        ],
+        "start_time_sec": 1796052458,
+        "start_time_usec": 666221,
+        "status": "running"
+      }
+    ],
+    "existing_benchmark_dirs": [
+      "benchmark_2026-11-15_15-09-42",
+      "benchmark_2026-11-30_20-07-50",
+      "benchmark_2026-11-30_20-58-24"
+    ],
+    "current_config_hashes": {
+      "raw_file_sha256": "dbfd9d5e555a8cdf1c8e3dd37200ebe3156dfb99b89572f02a9f10d989089a3b",
+      "canonical_settings_sha256": "05abcb421f36d76d3814e51c572dea40aafa1aed39b1dafa375e17d7faf25004",
+      "full_canonical_sha256": "c037150823aaa26b4c071ccb7f80b4f25da66cfda51112a9acfd67b77bc117d8",
+      "summary": {
+        "resolution": "1800x1125",
+        "window_mode": "Fullscreen",
+        "vsync": "UI-Settings-Video-QualitySetting-Off",
+        "maximum_fps_on_off": true,
+        "maximum_fps_value": 240,
+        "quick_presets": "Custom",
+        "resolution_scaling": "FSR2",
+        "fsr2": "Auto",
+        "fsr3": "Auto",
+        "metalfx": "Auto",
+        "fsr3_frame_generation": true,
+        "frame_generation": "FSR3",
+        "dynamic_resolution_scaling": false,
+        "drs_target_fps": 240,
+        "drs_min_resolution": 50,
+        "drs_max_resolution": 80,
+        "texture_quality": "High",
+        "ray_tracing": false,
+        "crowd_density": "Medium",
+        "field_of_view": 100.0,
+        "global_illumination_range": "High"
+      }
+    }
+  },
+  "pre_config": {
+    "source_path": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-02/trials/E3-02_baseline_locked_1hz_r1/raw/UserSettings.pre.json",
+    "captured_at_utc": "2026-11-30T15:28:33Z",
+    "settings_version": 140,
+    "raw_file_sha256": "dbfd9d5e555a8cdf1c8e3dd37200ebe3156dfb99b89572f02a9f10d989089a3b",
+    "canonical_settings_sha256": "05abcb421f36d76d3814e51c572dea40aafa1aed39b1dafa375e17d7faf25004",
+    "full_canonical_sha256": "c037150823aaa26b4c071ccb7f80b4f25da66cfda51112a9acfd67b77bc117d8",
+    "file_size_bytes": 87779,
+    "summary": {
+      "resolution": "1800x1125",
+      "window_mode": "Fullscreen",
+      "vsync": "UI-Settings-Video-QualitySetting-Off",
+      "maximum_fps_on_off": true,
+      "maximum_fps_value": 240,
+      "quick_presets": "Custom",
+      "resolution_scaling": "FSR2",
+      "fsr2": "Auto",
+      "fsr3": "Auto",
+      "metalfx": "Auto",
+      "fsr3_frame_generation": true,
+      "frame_generation": "FSR3",
+      "dynamic_resolution_scaling": false,
+      "drs_target_fps": 240,
+      "drs_min_resolution": 50,
+      "drs_max_resolution": 80,
+      "texture_quality": "High",
+      "ray_tracing": false,
+      "crowd_density": "Medium",
+      "field_of_view": 100.0,
+      "global_illumination_range": "High"
+    },
+    "rendering_groups": {
+      "/gameplay/performance": [
+        {
+          "group_name": "/gameplay/performance",
+          "name": "CrowdDensity",
+          "type": "name_list",
+          "value": "Medium",
+          "index": 1
+        },
+        {
+          "group_name": "/gameplay/performance",
+          "name": "HDDMode",
+          "type": "name_list",
+          "value": "Auto",
+          "index": 2
+        },
+        {
+          "group_name": "/gameplay/performance",
+          "name": "SlowHDD",
+          "type": "bool",
+          "value": false,
+          "index": null
+        }
+      ],
+      "/graphics/presets": [
+        {
+          "group_name": "/graphics/presets",
+          "name": "DRS_MaxResolution",
+          "type": "int",
+          "value": 80,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "DRS_MinResolution",
+          "type": "int",
+          "value": 50,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "DRS_TargetFPS",
+          "type": "int",
+          "value": 240,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "DynamicResolutionScaling",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR2",
+          "type": "string_list",
+          "value": "Auto",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR2_Sharpness",
+          "type": "float",
+          "value": 0.5,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR3",
+          "type": "string_list",
+          "value": "Auto",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR3_FrameGeneration",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR3_Sharpness",
+          "type": "float",
+          "value": 0.5,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FrameGeneration",
+          "type": "string_list",
+          "value": "FSR3",
+          "index": 1
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "MetalFX",
+          "type": "string_list",
+          "value": "Auto",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "MetalFX_Sharpness",
+          "type": "float",
+          "value": 0.5,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "QuickPresets",
+          "type": "string_list",
+          "value": "Custom",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "ResolutionScaling",
+          "type": "string_list",
+          "value": "FSR2",
+          "index": 1
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "TextureQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        }
+      ],
+      "/graphics/raytracing": [
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedLighting",
+          "type": "string_list",
+          "value": "Off",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedLocalShadows",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedPathTracing",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedPathTracingForPhotoMode",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedReflections",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedSunShadows",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracing",
+          "type": "bool",
+          "value": false,
+          "index": null
+        }
+      ],
+      "/brightness": [
+        {
+          "group_name": "/brightness",
+          "name": "Brightness",
+          "type": "int",
+          "value": 50,
+          "index": null
+        }
+      ],
+      "/video/display": [
+        {
+          "group_name": "/video/display",
+          "name": "Gamma",
+          "type": "float",
+          "value": 1.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "HDR10PlusGaming",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "HDRModes",
+          "type": "string_list",
+          "value": "None",
+          "index": 0
+        },
+        {
+          "group_name": "/video/display",
+          "name": "MaxMonitorBrightness",
+          "type": "float",
+          "value": 100.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "MaximumFPS_OnOff",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "MaximumFPS_Value",
+          "type": "int",
+          "value": 240,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "OutputMonitor",
+          "type": "int_list",
+          "value": 1,
+          "index": 0
+        },
+        {
+          "group_name": "/video/display",
+          "name": "PaperWhiteLevel",
+          "type": "float",
+          "value": 100.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "Resolution",
+          "type": "string_list",
+          "value": "1800x1125",
+          "index": 3
+        },
+        {
+          "group_name": "/video/display",
+          "name": "Saturation",
+          "type": "float",
+          "value": 0.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "TonemappingMidpoint",
+          "type": "float",
+          "value": 2.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "VSync",
+          "type": "string_list",
+          "value": "UI-Settings-Video-QualitySetting-Off",
+          "index": 0
+        },
+        {
+          "group_name": "/video/display",
+          "name": "WindowMode",
+          "type": "string_list",
+          "value": "Fullscreen",
+          "index": 1
+        }
+      ],
+      "/graphics/advanced": [
+        {
+          "group_name": "/graphics/advanced",
+          "name": "AmbientOcclusion",
+          "type": "string_list",
+          "value": "High",
+          "index": 3
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "Anisotropy",
+          "type": "int_list",
+          "value": 16,
+          "index": 3
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "AntiAliasing",
+          "type": "string_list",
+          "value": "",
+          "index": -1
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "CascadedShadowsRange",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "CascadedShadowsResolution",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "ColorPrecision",
+          "type": "string_list",
+          "value": "Medium",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "ContactShadows",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "DistantShadowsResolution",
+          "type": "string_list",
+          "value": "High",
+          "index": 1
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "FacialTangentUpdates",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "GlobaIlluminationRange",
+          "type": "string_list",
+          "value": "High",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "LODPreset",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "LocalShadowsQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 3
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "MaxDynamicDecals",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "MirrorQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "ScreenSpaceReflectionsQuality",
+          "type": "string_list",
+          "value": "Medium",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "ShadowMeshQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "SubsurfaceScatteringQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "VolumetricCloudsQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "VolumetricFogResolution",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        }
+      ],
+      "/graphics/performance": [
+        {
+          "group_name": "/graphics/performance",
+          "name": "CrowdDensity",
+          "type": "name_list",
+          "value": "Medium",
+          "index": 1
+        }
+      ],
+      "/graphics/basic": [
+        {
+          "group_name": "/graphics/basic",
+          "name": "ChromaticAberration",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "DepthOfField",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "FieldOfView",
+          "type": "float",
+          "value": 100.0,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "FilmGrain",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "LensFlares",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "MotionBlur",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "Vignette",
+          "type": "bool",
+          "value": true,
+          "index": null
+        }
+      ]
+    }
+  },
+  "before_benchmark_inventory": {
+    "benchmark_2026-11-15_15-09-42": {
+      "dir_inode": 3243482,
+      "dir_mtime_ns": 1794735669648704000,
+      "frames_csv": {
+        "exists": true,
+        "inode": 3243498,
+        "size_bytes": 116008,
+        "mtime_ns": 1794735669307350272,
+        "sha256": "30c5bd456fa1b72a46fc36555989841d4fc39acab1fd6d6f863527446dc08e34"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 3243499,
+        "size_bytes": 2447,
+        "mtime_ns": 1794735669649319936,
+        "sha256": "44b8e323d38cb646f9302274ff750a0994ffe1deb37be924b111cf65464228ac"
+      }
+    },
+    "benchmark_2026-11-30_20-07-50": {
+      "dir_inode": 10048306,
+      "dir_mtime_ns": 1796049560069950208,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10048515,
+        "size_bytes": 111134,
+        "mtime_ns": 1796049559822173952,
+        "sha256": "cc1079dd962476f00894637498a9a1b88dbd6eb5d1d1a8ebbfaf8ca23f5ace11"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10048516,
+        "size_bytes": 2453,
+        "mtime_ns": 1796049560070506496,
+        "sha256": "ec4ca6f20e70d47af5dcfbd8f8b4bdb7eed771ccc84ff7e5adfd0035157edf6b"
+      }
+    },
+    "benchmark_2026-11-30_20-58-24": {
+      "dir_inode": 10059175,
+      "dir_mtime_ns": 1796052504440598528,
+      "frames_csv": null,
+      "summary_json": null
+    }
+  }
+}

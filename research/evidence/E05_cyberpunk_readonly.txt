@@ -1,0 +1,46 @@
+=== Cyberpunk2077.app Info.plist & Contents ===
+total 16
+drwxr-xr-x  10 ayushmansharma  admin   320 Oct 15  2025 .
+drwxr-xr-x@  3 ayushmansharma  admin    96 Oct 15  2025 ..
+drwxr-xr-x   5 ayushmansharma  admin   160 Oct  6  2025 Data
+drwxr-xr-x   5 ayushmansharma  admin   160 Oct 11  2025 Frameworks
+-rw-r--r--   1 ayushmansharma  admin  1585 Oct  6  2025 Info.plist
+drwxr-xr-x   3 ayushmansharma  admin    96 Oct 11  2025 MacOS
+-rw-r--r--   1 ayushmansharma  admin     8 Oct  6  2025 PkgInfo
+drwxr-xr-x   4 ayushmansharma  admin   128 Oct  6  2025 Resources
+drwxr-xr-x   3 ayushmansharma  admin    96 Oct  6  2025 _CodeSignature
+drwxr-xr-x   3 ayushmansharma  admin    96 Oct 15  2025 _MASReceipt
+2.3.3
+=== Executable arch & linked frameworks ===
+/Applications/Cyberpunk2077.app/Contents/MacOS/Cyberpunk2077: Mach-O 64-bit executable arm64
+/Applications/Cyberpunk2077.app/Contents/MacOS/Cyberpunk2077:
+	/usr/lib/libbz2.1.0.dylib (compatibility version 1.0.0, current version 1.0.8)
+	/usr/lib/libcurl.4.dylib (compatibility version 7.0.0, current version 9.0.0)
+	/System/Library/Frameworks/MetricKit.framework/Versions/A/MetricKit (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa (compatibility version 1.0.0, current version 24.0.0)
+	/System/Library/Frameworks/MetalFX.framework/Versions/A/MetalFX (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (compatibility version 1.0.0, current version 275.0.0)
+	@executable_path/../Frameworks/libGameServicesAppStore.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/GameKit.framework/Versions/A/GameKit (compatibility version 1.0.0, current version 819.2.13)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 3208.0.0)
+	/System/Library/Frameworks/Metal.framework/Versions/A/Metal (compatibility version 1.0.0, current version 367.6.0)
+	/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore (compatibility version 1.2.0, current version 1.11.0)
+	@rpath/libREDGalaxy64.dylib (compatibility version 0.0.0, current version 0.0.0)
+	@executable_path/../Frameworks/libBink2MacArm64.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/AudioToolbox.framework/Versions/A/AudioToolbox (compatibility version 1.0.0, current version 1000.0.0)
+	/System/Library/Frameworks/CoreAudio.framework/Versions/A/CoreAudio (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/GameController.framework/Versions/A/GameController (compatibility version 1.0.0, current version 12.2.1)
+	/System/Library/Frameworks/CoreHaptics.framework/Versions/A/CoreHaptics (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1800.105.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2575.30.19)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3208.0.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1889.2.7)
+=== User config / logs search ===
+/Users/<REDACTED>/Library/Application Support/CrashReporter/Cyberpunk2077_CAADA8D9-9EBB-59C2-BB79-1EEA2E1EDFE1.plist
+/Users/<REDACTED>/Library/Application Scripts/com.cdprojektred.cyberpunk
+/Users/<REDACTED>/Library/Logs/DiagnosticReports/Cyberpunk2077-2026-11-28-212608.ips
+/Users/<REDACTED>/Library/Mobile Documents/iCloud~com~cdprojektred~cyberpunk
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk

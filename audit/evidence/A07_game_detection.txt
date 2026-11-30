@@ -1,0 +1,7 @@
+NSWORKSPACE_RUNNING_APPS=63
+  APP bundle=com.apple.finder pid=638 ppid=1 start_tvsec=1795854486 active=false path=/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  APP bundle=com.brave.Browser pid=6620 ppid=1 start_tvsec=1795890088 active=false path=/Applications/Brave Browser.app/Contents/MacOS/Brave Browser
+  APP bundle=com.jetbrains.intellij pid=9430 ppid=1 start_tvsec=1795943514 active=false path=/Applications/IntelliJ IDEA.app/Contents/MacOS/idea
+  APP bundle=org.freedownloadmanager.fdm6 pid=13374 ppid=1 start_tvsec=1796027588 active=false path=/Applications/Free Download Manager.app/Contents/MacOS/fdm
+  APP bundle=com.google.antigravity pid=14194 ppid=1 start_tvsec=1796036328 active=true path=/Applications/Antigravity.app/Contents/MacOS/Antigravity
+EXIT=0

@@ -1,0 +1,14 @@
+test_completeness_and_cross_validation (__main__.TestBenchmarkParserV2Synthetic.test_completeness_and_cross_validation) ... ok
+test_csv_structure_and_encoding_failures (__main__.TestBenchmarkParserV2Synthetic.test_csv_structure_and_encoding_failures) ... ok
+test_frame_index_continuity_failures (__main__.TestBenchmarkParserV2Synthetic.test_frame_index_continuity_failures) ... ok
+test_invalid_frame_times (__main__.TestBenchmarkParserV2Synthetic.test_invalid_frame_times) ... ok
+test_invalid_json_summaries (__main__.TestBenchmarkParserV2Synthetic.test_invalid_json_summaries) ... ok
+test_missing_file (__main__.TestBenchmarkParserV2Synthetic.test_missing_file) ... ok
+test_valid_constant_and_stats (__main__.TestBenchmarkParserV2Synthetic.test_valid_constant_and_stats) ... ok
+test_valid_variable_and_slowest_means (__main__.TestBenchmarkParserV2Synthetic.test_valid_variable_and_slowest_means) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.008s
+
+OK
+EXIT=0

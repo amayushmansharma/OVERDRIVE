@@ -1,0 +1,84 @@
+{
+  "ambiguityNotices" : [
+
+  ],
+  "capturedAtUTC" : "2026-11-30T17:17:36.214Z",
+  "games" : [
+    {
+      "adapterAvailable" : true,
+      "adapterId" : "cyberpunk2077",
+      "applicationPath" : "/Applications/Cyberpunk2077.app",
+      "associatedProcessGroup" : [
+
+      ],
+      "attributionNote" : "Installed and ready for monitoring upon launch.",
+      "bundleIdentifier" : "com.cdprojektred.cyberpunk",
+      "detectionConfidence" : "high",
+      "detectionEvidence" : [
+        "verified_game_registry",
+        "installed_on_disk"
+      ],
+      "displayName" : "Cyberpunk 2077",
+      "executableName" : "Cyberpunk2077",
+      "executablePath" : "/Applications/Cyberpunk2077.app/Contents/MacOS/Cyberpunk2077",
+      "gameId" : "cyberpunk2077",
+      "installationStatus" : "installed",
+      "isCustomRegistered" : false,
+      "launcherClassification" : "direct_app_bundle",
+      "runningStatus" : "installed_not_running",
+      "runtimeClassification" : "mac_app_store",
+      "runtimeIntegrationVerified" : true,
+      "supportedCapabilities" : {
+        "adapterBenchmarkParse" : true,
+        "adapterConfigRead" : true,
+        "adapterConfigWrite" : false,
+        "liveFPSAvailable" : false,
+        "manualProcessAttachment" : true,
+        "sessionReadinessAdvisory" : true,
+        "universalSystemMonitoring" : true
+      }
+    },
+    {
+      "adapterAvailable" : false,
+      "applicationPath" : "/Users/ayushmansharma/Library/Application Support/Steam/steamapps/common/STRAFTAT",
+      "associatedProcessGroup" : [
+
+      ],
+      "attributionNote" : "Installed and ready for monitoring upon launch.",
+      "detectionConfidence" : "high",
+      "detectionEvidence" : [
+        "steam_appmanifest_2386720",
+        "installed_on_disk"
+      ],
+      "displayName" : "STRAFTAT",
+      "gameId" : "steam.2386720",
+      "installationStatus" : "installed",
+      "isCustomRegistered" : false,
+      "launcherClassification" : "steam",
+      "runningStatus" : "installed_not_running",
+      "runtimeClassification" : "steam",
+      "runtimeIntegrationVerified" : false,
+      "supportedCapabilities" : {
+        "adapterBenchmarkParse" : false,
+        "adapterConfigRead" : false,
+        "adapterConfigWrite" : false,
+        "liveFPSAvailable" : false,
+        "manualProcessAttachment" : true,
+        "sessionReadinessAdvisory" : true,
+        "universalSystemMonitoring" : true
+      }
+    }
+  ],
+  "selectableRunningProcessesCount" : 171,
+  "steamManifests" : [
+    {
+      "appId" : "2386720",
+      "installDirName" : "STRAFTAT",
+      "installPath" : "/Users/ayushmansharma/Library/Application Support/Steam/steamapps/common/STRAFTAT",
+      "name" : "STRAFTAT"
+    }
+  ],
+  "translationBottles" : [
+
+  ]
+}

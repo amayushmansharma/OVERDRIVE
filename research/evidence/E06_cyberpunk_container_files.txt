@@ -1,0 +1,42 @@
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/UserSettings.json
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/cache
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/cache/ccs_cache
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/benchmarkResults
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/benchmarkResults/benchmark_2026-11-15_15-09-42
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-6
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-1
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-8
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-9
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-0
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-7
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/ManualSave-0
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-19
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-17
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-10
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/user.gls
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-11
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-16
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-20
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-18
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/EndGameSave-2
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-2
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-5
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-4
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-3
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/PointOfNoReturnSave-1
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/PointOfNoReturnSave-0
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/EndGameSave-0
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-13
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-14
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/EndGameSave-1
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-15
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/saves/AutoSave-12
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/SyncServices
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CrashReporter
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CrashReporter/Cyberpunk2077_CAADA8D9-9EBB-59C2-BB79-1EEA2E1EDFE1.plist
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/AddressBook
+/Users/<REDACTED>/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/iCloud

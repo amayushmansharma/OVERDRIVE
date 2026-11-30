@@ -1,0 +1,54 @@
+{
+  "experiment_id": "E3-03",
+  "title": "Background Contention & Memory Pressure Impact Study (Non-Destructive)",
+  "category": "category_a_equivalent_visual_quality",
+  "hypothesis": "Elevated unified memory pressure / active background workloads degrade Cyberpunk 2077 1% low FPS (> 5.625% E3-02 noise floor) and tail frame times more severely than mean FPS on 16 GB M5.",
+  "null_hypothesis": "Non-destructive background workload contention produces no shift exceeding E3-02 baseline variance (0.445% avg FPS, 5.625% 1% low FPS) in Cyberpunk 2077 frame times or swap/compressor activity.",
+  "status": "COMPLETE",
+  "requires_sudo": false,
+  "requires_user_approval": true,
+  "approval_scope": "Run 3 bounded Cyberpunk 2077 benchmark trials under realistic background app/memory contention (1800x1125, MetalFX Auto, FSR3 FG enabled, default 1 Hz telemetry, no sudo, no cooldown after final run) and compare directly against the 3 verified E3-02 clean baseline trials to calibrate OVERDRIVE.app's Pre-Launch Session Readiness check.",
+  "target_game_id": "cyberpunk2077",
+  "fixed_controls": {
+    "host_model": "Mac17,2",
+    "chip": "Apple M5 (10 CPU cores, 10 GPU cores, 16 GB Unified Memory)",
+    "os_build": "25G332",
+    "ac_power_required": true,
+    "low_power_mode": false,
+    "thermal_gate_start_state": 0,
+    "display_target": "Built-in Liquid Retina XDR Display",
+    "config_integrity_check": "Pre and post canonical_settings_sha256 must match exactly",
+    "graphics_settings": "Locked identical pre/post UserSettings.json hash"
+  },
+  "independent_variable": {
+    "name": "system_background_state",
+    "levels": [
+      "clean_quiet_session",
+      "controlled_memory_cpu_contention"
+    ]
+  },
+  "dependent_variables": [
+    "avg_fps",
+    "one_pct_low_fps",
+    "p99_frame_time_ms",
+    "frames_above_2x_median_count",
+    "memory.vm.compressed",
+    "memory.swap.used",
+    "memory.pressure.level"
+  ],
+  "planned_conditions": [
+    {
+      "label": "controlled_memory_cpu_contention"
+    }
+  ],
+  "replicates_per_condition": 3,
+  "cooldown_seconds": 120,
+  "thermal_gate_max_state": 0,
+  "ac_power_required": true,
+  "artifacts_root": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-03",
+  "notes": [
+    "Reuses verified E3-02 (3 runs, clean quiet session, canonical SHA 05abcb42...) as clean baseline control so only 3 new contention runs are required.",
+    "Validates practical consumer Pre-Launch Readiness / background workload warnings for native macOS OVERDRIVE.app (no kernel tweaking or process killing).",
+    "Post-final-trial cooldown is skipped automatically."
+  ]
+}

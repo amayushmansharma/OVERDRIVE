@@ -1,0 +1,55 @@
+201-
+202-struct rusage_info_v0 {
+203-	uint8_t  ri_uuid[16];
+204:	uint64_t ri_user_time;
+205-	uint64_t ri_system_time;
+206-	uint64_t ri_pkg_idle_wkups;
+207-	uint64_t ri_interrupt_wkups;
+--
+215-
+216-struct rusage_info_v1 {
+217-	uint8_t  ri_uuid[16];
+218:	uint64_t ri_user_time;
+219-	uint64_t ri_system_time;
+220-	uint64_t ri_pkg_idle_wkups;
+221-	uint64_t ri_interrupt_wkups;
+--
+235-
+236-struct rusage_info_v2 {
+237-	uint8_t  ri_uuid[16];
+238:	uint64_t ri_user_time;
+239-	uint64_t ri_system_time;
+240-	uint64_t ri_pkg_idle_wkups;
+241-	uint64_t ri_interrupt_wkups;
+--
+257-
+258-struct rusage_info_v3 {
+259-	uint8_t  ri_uuid[16];
+260:	uint64_t ri_user_time;
+261-	uint64_t ri_system_time;
+262-	uint64_t ri_pkg_idle_wkups;
+263-	uint64_t ri_interrupt_wkups;
+--
+288-
+289-struct rusage_info_v4 {
+290-	uint8_t  ri_uuid[16];
+291:	uint64_t ri_user_time;
+292-	uint64_t ri_system_time;
+293-	uint64_t ri_pkg_idle_wkups;
+294-	uint64_t ri_interrupt_wkups;
+--
+327-
+328-struct rusage_info_v5 {
+329-	uint8_t  ri_uuid[16];
+330:	uint64_t ri_user_time;
+331-	uint64_t ri_system_time;
+332-	uint64_t ri_pkg_idle_wkups;
+333-	uint64_t ri_interrupt_wkups;
+--
+367-
+368-struct rusage_info_v6 {
+369-	uint8_t  ri_uuid[16];
+370:	uint64_t ri_user_time;
+371-	uint64_t ri_system_time;
+372-	uint64_t ri_pkg_idle_wkups;
+373-	uint64_t ri_interrupt_wkups;

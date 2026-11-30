@@ -1,0 +1,42 @@
+=== powermetrics non-root ===
+powermetrics must be invoked as the superuser
+=== vm_stat ===
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4248.
+Pages active:                                 258684.
+Pages inactive:                               253980.
+Pages speculative:                              3382.
+Pages throttled:                                   0.
+Pages wired down:                             186022.
+Pages purgeable:                                6739.
+"Translation faults":                      226721342.
+Pages copy-on-write:                         6536131.
+Pages zero filled:                         480638825.
+Pages reactivated:                          35547991.
+Pages purged:                                3785876.
+File-backed pages:                            191249.
+Anonymous pages:                              324797.
+Pages stored in compressor:                   696115.
+Pages occupied by compressor:                 286204.
+Decompressions:                             25925572.
+Compressions:                               33979098.
+Pageins:                                    15933395.
+Pageouts:                                     193478.
+Swapins:                                      105557.
+Swapouts:                                     208411.
+Pages tagged:                                  97242.
+Pages tagged resident:                         61346.
+Pages tagged compressed:                       35896.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 3526.
+Pages tag-storage free:                          175.
+Pages tag-storage non-tag pageable:            29028.
+Pages tag-storage non-tag wired:                  39.
+Bytes of compressed tags:                    5649920.
+Tagged compressions:                         1234166.
+Tagged decompressions:                       1080137.
+=== sysctl vm ===
+vm.swapusage: total = 1024.00M  used = 218.06M  free = 805.94M  (encrypted)
+sysctl: unknown oid 'vm.compressor_mode'
+kern.memorystatus_vm_pressure_level: 1
+=== pmset -g thermlog ===

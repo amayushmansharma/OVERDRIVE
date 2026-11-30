@@ -1,0 +1,409 @@
+{
+  "generated_at_utc": "2026-11-30T16:30:59Z",
+  "baseline_experiment": "E3-02",
+  "candidate_experiment": "E3-03",
+  "sample_sizes": {
+    "e3_02_valid": 3,
+    "e3_02_excluded": 0,
+    "e3_03_valid": 2,
+    "e3_03_excluded": 1
+  },
+  "e3_03_excluded_trials": [
+    {
+      "trial_id": "E3-03_controlled_memory_cpu_contention_r3",
+      "state": "ABORTED",
+      "exclusion_reason": "thermal_not_nominal:fair"
+    }
+  ],
+  "performance_comparison": {
+    "rendered_avg_fps": {
+      "e3_02_n": 3,
+      "e3_03_n": 2,
+      "e3_02_mean": 47.84879274474234,
+      "e3_03_mean": 47.841607914398494,
+      "e3_02_median": 47.844662564346244,
+      "e3_03_median": 47.841607914398494,
+      "mean_diff": -0.007184830343845761,
+      "mean_diff_pct": -0.015015698268866428,
+      "e3_02_noise_floor_2cv_pct": 0.4451335260396199,
+      "exceeds_e3_02_noise_floor": false,
+      "mann_whitney_u": {
+        "n_x": 2,
+        "n_y": 3,
+        "u_x": 3.0,
+        "u_y": 3.0,
+        "u_min": 3.0,
+        "z_stat": 0.0,
+        "p_value_two_sided": 1.0,
+        "rank_biserial_r": 0.0,
+        "underpowered": true
+      },
+      "bootstrap_median_diff_ci": {
+        "baseline_median": 47.844662564346244,
+        "candidate_median": 47.841607914398494,
+        "observed_median_diff": -0.0030546499477495104,
+        "ci_level": 0.95,
+        "diff_ci_low": -0.12863196571796465,
+        "diff_ci_high": 0.11013212463417688,
+        "relative_pct_ci": [
+          -0.2682219053126354,
+          0.230670137107077
+        ],
+        "n_resamples": 2000,
+        "seed": 20261130
+      }
+    },
+    "presentation_avg_fps": {
+      "e3_02_n": 3,
+      "e3_03_n": 2,
+      "e3_02_mean": 95.69758548948468,
+      "e3_03_mean": 95.68321582879699,
+      "e3_02_median": 95.68932512869249,
+      "e3_03_median": 95.68321582879699,
+      "mean_diff": -0.014369660687691521,
+      "mean_diff_pct": -0.015015698268866428,
+      "e3_02_noise_floor_2cv_pct": 0.4451335260396199,
+      "exceeds_e3_02_noise_floor": false,
+      "mann_whitney_u": {
+        "n_x": 2,
+        "n_y": 3,
+        "u_x": 3.0,
+        "u_y": 3.0,
+        "u_min": 3.0,
+        "z_stat": 0.0,
+        "p_value_two_sided": 1.0,
+        "rank_biserial_r": 0.0,
+        "underpowered": true
+      },
+      "bootstrap_median_diff_ci": {
+        "baseline_median": 95.68932512869249,
+        "candidate_median": 95.68321582879699,
+        "observed_median_diff": -0.006109299895499021,
+        "ci_level": 0.95,
+        "diff_ci_low": -0.2572639314359293,
+        "diff_ci_high": 0.22026424926835375,
+        "relative_pct_ci": [
+          -0.2682219053126354,
+          0.230670137107077
+        ],
+        "n_resamples": 2000,
+        "seed": 20261130
+      }
+    },
+    "one_pct_low_fps_slowest_1pct_mean": {
+      "e3_02_n": 3,
+      "e3_03_n": 2,
+      "e3_02_mean": 36.10567768358448,
+      "e3_03_mean": 36.801210913554186,
+      "e3_02_median": 35.581470088609336,
+      "e3_03_median": 36.801210913554186,
+      "mean_diff": 0.6955332299697048,
+      "mean_diff_pct": 1.926381872859654,
+      "e3_02_noise_floor_2cv_pct": 5.625332987784749,
+      "exceeds_e3_02_noise_floor": false,
+      "mann_whitney_u": {
+        "n_x": 2,
+        "n_y": 3,
+        "u_x": 4.0,
+        "u_y": 2.0,
+        "u_min": 2.0,
+        "z_stat": 0.5773502691896258,
+        "p_value_two_sided": 0.5637028616507731,
+        "rank_biserial_r": 0.33333333333333326,
+        "underpowered": true
+      },
+      "bootstrap_median_diff_ci": {
+        "baseline_median": 35.581470088609336,
+        "candidate_median": 36.801210913554186,
+        "observed_median_diff": 1.21974082494485,
+        "ci_level": 0.95,
+        "diff_ci_low": -0.9257745077393977,
+        "diff_ci_high": 1.7926333727036763,
+        "relative_pct_ci": [
+          -2.483554367326824,
+          5.05545741855633
+        ],
+        "n_resamples": 2000,
+        "seed": 20261130
+      }
+    },
+    "median_frame_time_ms": {
+      "e3_02_n": 3,
+      "e3_03_n": 2,
+      "e3_02_mean": 20.68,
+      "e3_03_mean": 20.667499999999997,
+      "e3_02_median": 20.66,
+      "e3_03_median": 20.667499999999997,
+      "mean_diff": -0.012500000000002842,
+      "mean_diff_pct": -0.06044487427467525,
+      "e3_02_noise_floor_2cv_pct": 0.60396499017393,
+      "exceeds_e3_02_noise_floor": false,
+      "mann_whitney_u": {
+        "n_x": 2,
+        "n_y": 3,
+        "u_x": 2.5,
+        "u_y": 3.5,
+        "u_min": 2.5,
+        "z_stat": -0.29617443887954614,
+        "p_value_two_sided": 0.7670968684102774,
+        "rank_biserial_r": -0.16666666666666663,
+        "underpowered": true
+      },
+      "bootstrap_median_diff_ci": {
+        "baseline_median": 20.66,
+        "candidate_median": 20.667499999999997,
+        "observed_median_diff": 0.0074999999999967315,
+        "ci_level": 0.95,
+        "diff_ci_low": -0.120000000000001,
+        "diff_ci_high": 0.07499999999999929,
+        "relative_pct_ci": [
+          -0.5783132530120529,
+          0.36354823073194037
+        ],
+        "n_resamples": 2000,
+        "seed": 20261130
+      }
+    },
+    "p95_frame_time_ms": {
+      "e3_02_n": 3,
+      "e3_03_n": 2,
+      "e3_02_mean": 24.163666666666664,
+      "e3_03_mean": 24.17225,
+      "e3_02_median": 24.14,
+      "e3_03_median": 24.17225,
+      "mean_diff": 0.008583333333334053,
+      "mean_diff_pct": 0.03552165096357087,
+      "e3_02_noise_floor_2cv_pct": 0.5365527296518137,
+      "exceeds_e3_02_noise_floor": false,
+      "mann_whitney_u": {
+        "n_x": 2,
+        "n_y": 3,
+        "u_x": 4.0,
+        "u_y": 2.0,
+        "u_min": 2.0,
+        "z_stat": 0.5773502691896258,
+        "p_value_two_sided": 0.5637028616507731,
+        "rank_biserial_r": 0.33333333333333326,
+        "underpowered": true
+      },
+      "bootstrap_median_diff_ci": {
+        "baseline_median": 24.14,
+        "candidate_median": 24.17225,
+        "observed_median_diff": 0.03224999999999767,
+        "ci_level": 0.95,
+        "diff_ci_low": -0.07250000000000156,
+        "diff_ci_high": 0.0660000000000025,
+        "relative_pct_ci": [
+          -0.299129430210016,
+          0.2736999253545762
+        ],
+        "n_resamples": 2000,
+        "seed": 20261130
+      }
+    },
+    "p99_frame_time_ms": {
+      "e3_02_n": 3,
+      "e3_03_n": 2,
+      "e3_02_mean": 26.073733333333315,
+      "e3_03_mean": 26.00295,
+      "e3_02_median": 26.183600000000006,
+      "e3_03_median": 26.00295,
+      "mean_diff": -0.07078333333331699,
+      "mean_diff_pct": -0.27147371812239024,
+      "e3_02_noise_floor_2cv_pct": 1.8188898091631445,
+      "exceeds_e3_02_noise_floor": false,
+      "mann_whitney_u": {
+        "n_x": 2,
+        "n_y": 3,
+        "u_x": 2.0,
+        "u_y": 4.0,
+        "u_min": 2.0,
+        "z_stat": -0.5773502691896258,
+        "p_value_two_sided": 0.5637028616507731,
+        "rank_biserial_r": -0.33333333333333337,
+        "underpowered": true
+      },
+      "bootstrap_median_diff_ci": {
+        "baseline_median": 26.183600000000006,
+        "candidate_median": 26.00295,
+        "observed_median_diff": -0.18065000000000708,
+        "ci_level": 0.95,
+        "diff_ci_low": -0.24329999999999785,
+        "diff_ci_high": 0.21160000000005397,
+        "relative_pct_ci": [
+          -0.9273517304467063,
+          0.8201041795859731
+        ],
+        "n_resamples": 2000,
+        "seed": 20261130
+      }
+    }
+  },
+  "e3_02_resource_profiles": [
+    {
+      "trial_id": "E3-02_baseline_locked_1hz_r1",
+      "window_sample_count": 64,
+      "total_sample_count": 82,
+      "rendered_avg_fps": 47.844662564346244,
+      "presentation_avg_fps": 95.68932512869249,
+      "one_pct_low_fps": 37.27619253754674,
+      "median_frame_time_ms": 20.66,
+      "p95_frame_time_ms": 24.113999999999997,
+      "p99_frame_time_ms": 25.801599999999944,
+      "frames_above_2x_median_count": 0,
+      "system_cpu_median_pct": 27.23629094736374,
+      "target_cpu_median_pct": 18.955829427998072,
+      "background_cpu_est_median_pct": 6.911275039693988,
+      "background_cpu_est_max_pct": 22.34436228452487,
+      "swap_used_median_gib": 3.77960205078125,
+      "swap_used_max_gib": 3.81866455078125,
+      "compressed_vm_median_gib": 3.3314361572265625,
+      "wired_vm_median_gib": 7.3323974609375,
+      "free_vm_median_mib": 126.4375,
+      "target_phys_footprint_median_gib": 8.479099594056606,
+      "target_resident_median_mib": 2121.8203125,
+      "memory_pressure_counts": {
+        "normal": 0,
+        "warn": 64,
+        "critical": 0
+      },
+      "thermal_states_observed": [
+        "nominal"
+      ]
+    },
+    {
+      "trial_id": "E3-02_baseline_locked_1hz_r2",
+      "window_sample_count": 64,
+      "total_sample_count": 71,
+      "rendered_avg_fps": 47.95729325986003,
+      "presentation_avg_fps": 95.91458651972006,
+      "one_pct_low_fps": 35.45937042459736,
+      "median_frame_time_ms": 20.63,
+      "p95_frame_time_ms": 24.14,
+      "p99_frame_time_ms": 26.235999999999997,
+      "frames_above_2x_median_count": 1,
+      "system_cpu_median_pct": 26.98324182109357,
+      "target_cpu_median_pct": 19.577763271764773,
+      "background_cpu_est_median_pct": 7.190412712008042,
+      "background_cpu_est_max_pct": 12.718430450360454,
+      "swap_used_median_gib": 3.74700927734375,
+      "swap_used_max_gib": 3.8564453125,
+      "compressed_vm_median_gib": 3.1269302368164062,
+      "wired_vm_median_gib": 7.332611083984375,
+      "free_vm_median_mib": 119.984375,
+      "target_phys_footprint_median_gib": 8.482120957225561,
+      "target_resident_median_mib": 2005.9609375,
+      "memory_pressure_counts": {
+        "normal": 58,
+        "warn": 6,
+        "critical": 0
+      },
+      "thermal_states_observed": [
+        "nominal"
+      ]
+    },
+    {
+      "trial_id": "E3-02_baseline_locked_1hz_r3",
+      "window_sample_count": 64,
+      "total_sample_count": 107,
+      "rendered_avg_fps": 47.74442241002075,
+      "presentation_avg_fps": 95.4888448200415,
+      "one_pct_low_fps": 35.581470088609336,
+      "median_frame_time_ms": 20.75,
+      "p95_frame_time_ms": 24.237,
+      "p99_frame_time_ms": 26.183600000000006,
+      "frames_above_2x_median_count": 2,
+      "system_cpu_median_pct": 28.081992624412386,
+      "target_cpu_median_pct": 19.503041242510417,
+      "background_cpu_est_median_pct": 7.796633294066874,
+      "background_cpu_est_max_pct": 17.57162394465556,
+      "swap_used_median_gib": 3.45782470703125,
+      "swap_used_max_gib": 3.47344970703125,
+      "compressed_vm_median_gib": 3.7475128173828125,
+      "wired_vm_median_gib": 7.2932586669921875,
+      "free_vm_median_mib": 119.921875,
+      "target_phys_footprint_median_gib": 8.606342814862728,
+      "target_resident_median_mib": 1985.2734375,
+      "memory_pressure_counts": {
+        "normal": 0,
+        "warn": 64,
+        "critical": 0
+      },
+      "thermal_states_observed": [
+        "nominal"
+      ]
+    }
+  ],
+  "e3_03_resource_profiles": [
+    {
+      "trial_id": "E3-03_controlled_memory_cpu_contention_r1",
+      "window_sample_count": 64,
+      "total_sample_count": 82,
+      "rendered_avg_fps": 47.828661294142066,
+      "presentation_avg_fps": 95.65732258828413,
+      "one_pct_low_fps": 37.252003797301036,
+      "median_frame_time_ms": 20.705,
+      "p95_frame_time_ms": 24.164499999999997,
+      "p99_frame_time_ms": 26.013199999999998,
+      "frames_above_2x_median_count": 0,
+      "system_cpu_median_pct": 27.368826995832585,
+      "target_cpu_median_pct": 19.550212931521727,
+      "background_cpu_est_median_pct": 6.6020802165738,
+      "background_cpu_est_max_pct": 21.20789903666848,
+      "swap_used_median_gib": 3.105224609375,
+      "swap_used_max_gib": 3.120849609375,
+      "compressed_vm_median_gib": 3.2919845581054688,
+      "wired_vm_median_gib": 7.289665222167969,
+      "free_vm_median_mib": 116.6328125,
+      "target_phys_footprint_median_gib": 8.632359206676483,
+      "target_resident_median_mib": 2236.7890625,
+      "memory_pressure_counts": {
+        "normal": 28,
+        "warn": 36,
+        "critical": 0
+      },
+      "thermal_states_observed": [
+        "nominal"
+      ]
+    },
+    {
+      "trial_id": "E3-03_controlled_memory_cpu_contention_r2",
+      "window_sample_count": 64,
+      "total_sample_count": 87,
+      "rendered_avg_fps": 47.85455453465493,
+      "presentation_avg_fps": 95.70910906930986,
+      "one_pct_low_fps": 36.350418029807344,
+      "median_frame_time_ms": 20.63,
+      "p95_frame_time_ms": 24.18,
+      "p99_frame_time_ms": 25.9927,
+      "frames_above_2x_median_count": 1,
+      "system_cpu_median_pct": 28.520931108157974,
+      "target_cpu_median_pct": 19.65778560702988,
+      "background_cpu_est_median_pct": 7.36184837008045,
+      "background_cpu_est_max_pct": 31.973558504206224,
+      "swap_used_median_gib": 3.066162109375,
+      "swap_used_max_gib": 3.066162109375,
+      "compressed_vm_median_gib": 3.415679931640625,
+      "wired_vm_median_gib": 7.285911560058594,
+      "free_vm_median_mib": 141.03125,
+      "target_phys_footprint_median_gib": 8.742100417613983,
+      "target_resident_median_mib": 2248.75,
+      "memory_pressure_counts": {
+        "normal": 0,
+        "warn": 64,
+        "critical": 0
+      },
+      "thermal_states_observed": [
+        "nominal"
+      ]
+    }
+  ],
+  "limitations_and_uncontrolled_variables": [
+    "Limited statistical power: n=2 valid E3-03 trials vs n=3 E3-02 trials (Mann-Whitney U underpowered=true since min(n1, n2) = 2 < 4).",
+    "Trial r3 aborted during preflight due to thermal_not_nominal:fair carryover from preceding benchmarks; preserved unmodified as a valid safety stop.",
+    "E3-02 and E3-03 were executed sequentially at different wall-clock times rather than randomized interleaved A/B order.",
+    "Actual background resource usage in E3-03 r1-r2 remained modest (median background CPU 6.60%-7.36% vs 6.91%-7.80% in E3-02; swap 3.07-3.11 GiB vs 3.46-3.78 GiB; memory pressure normal/warn with 0 critical samples).",
+    "Result demonstrates no meaningful FPS degradation under the tested workload; it does NOT claim extreme critical-memory starvation or 100% CPU saturation has zero impact."
+  ],
+  "product_design_conclusion": "No meaningful FPS or tail-latency degradation was observed. Implement OVERDRIVE Session Readiness as an evidence-based read-only advisory indicator (AC power, Low Power Mode, thermal pressure, memory pressure/swap, sustained background CPU), never as a placebo RAM cleaner or automatic process killer."
+}

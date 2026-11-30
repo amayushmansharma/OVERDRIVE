@@ -1,0 +1,64 @@
+{
+  "experiment_id": "E3-02",
+  "title": "Baseline Performance Characterization & Run-to-Run Noise Floor",
+  "category": "category_a_baseline_characterization",
+  "hypothesis": "Three controlled repeated Cyberpunk 2077 benchmark runs at identical locked graphics settings (1800x1125, MetalFX Auto, FSR3 Frame Generation enabled) under default 1 Hz OVERDRIVE telemetry establish a stable baseline distribution and practical noise floor (CV% and range%) for rendered FPS, presentation FPS, 1% lows, and P95/P99 frame times.",
+  "null_hypothesis": "Baseline run-to-run variability is excessive or uncontrolled under identical locked conditions, preventing reliable detection of subsequent optimization deltas.",
+  "status": "COMPLETE",
+  "requires_sudo": false,
+  "requires_user_approval": true,
+  "approval_scope": "Three measured Cyberpunk 2077 benchmark runs at current locked graphics settings (1800x1125, MetalFX Auto, FSR3 Frame Generation enabled) with default 1 Hz OVERDRIVE telemetry (no sudo, no experimental power) and 120s cooldown between runs.",
+  "target_game_id": "cyberpunk2077",
+  "fixed_controls": {
+    "host_model": "Mac17,2",
+    "chip": "Apple M5 (10 CPU cores, 10 GPU cores, 16 GB Unified Memory)",
+    "os_build": "25G332",
+    "ac_power_required": true,
+    "low_power_mode": false,
+    "thermal_gate_start_state": 0,
+    "display_target": "Built-in Liquid Retina XDR Display",
+    "config_integrity_check": "Pre and post canonical_settings_sha256 must match 05abcb421f36d76d3814e51c572dea40aafa1aed39b1dafa375e17d7faf25004",
+    "graphics_settings": {
+      "resolution": "1800x1125",
+      "metalfx": "Auto",
+      "fsr3_frame_generation": true
+    },
+    "telemetry_mode": "default_1hz_no_experimental_power"
+  },
+  "independent_variable": {
+    "name": "replicate_index",
+    "levels": [
+      "r1",
+      "r2",
+      "r3"
+    ]
+  },
+  "dependent_variables": [
+    "recorded_frame_count",
+    "rendered_frame_count",
+    "generated_frame_count",
+    "presentation_frame_count",
+    "rendered_avg_fps",
+    "presentation_avg_fps",
+    "one_pct_low_fps_slowest_1pct_mean",
+    "p95_frame_time_ms",
+    "p99_frame_time_ms",
+    "population_stddev_ms",
+    "cv_pct",
+    "practical_noise_floor_pct"
+  ],
+  "planned_conditions": [
+    {
+      "label": "baseline_locked_1hz"
+    }
+  ],
+  "replicates_per_condition": 3,
+  "cooldown_seconds": 120,
+  "thermal_gate_max_state": 0,
+  "ac_power_required": true,
+  "artifacts_root": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-02",
+  "notes": [
+    "Preserves all invalid/aborted/interrupted trials with explicit exclusion reasons.",
+    "Separates rendered FPS from presentation FPS and identifies the baseline noise floor before any consumer optimization feature experiments."
+  ]
+}

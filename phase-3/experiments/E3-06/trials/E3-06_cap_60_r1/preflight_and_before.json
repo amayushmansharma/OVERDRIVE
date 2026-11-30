@@ -1,0 +1,808 @@
+{
+  "preflight": {
+    "captured_at_utc": "2026-11-30T16:41:14Z",
+    "ok": true,
+    "host": {
+      "kernel_release": "25.6.0",
+      "logical_cpus": 10,
+      "machine_arch": "arm64",
+      "model_identifier": "Mac17,2",
+      "os_build": "25G332",
+      "os_version": "Version 26.7.2 (Build 25G332)",
+      "page_size_bytes": 16384,
+      "physical_cpus": 10,
+      "physical_memory_bytes": 17179869184,
+      "tested_hardware_note": "Tested reference target (Mac17,2 / Apple M5, macOS build 25G332)"
+    },
+    "overdrive_version": "0.1.0-alpha.1",
+    "ac_power_attached": true,
+    "pmset_batt": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22020195)\t90%; AC attached; not charging present: true",
+    "low_power_mode_raw": [
+      "lowpowermode         0"
+    ],
+    "thermal_state": "nominal",
+    "free_disk_gb": 427.04,
+    "cyberpunk_running": true,
+    "games_detection": [
+      {
+        "bundle_identifier": "com.cdprojektred.cyberpunk",
+        "confidence": "high",
+        "detection_source": "NSWorkspace+libproc",
+        "display_name": "Cyberpunk 2077",
+        "executable_name": "Cyberpunk2077",
+        "game_id": "cyberpunk2077",
+        "installed_app_path": "/Applications/Cyberpunk2077.app",
+        "note": "Process running state does not establish active 3D frame rendering.",
+        "pid": 24558,
+        "reasons": [
+          "bundle_identifier_match(com.cdprojektred.cyberpunk)",
+          "executable_name_match(Cyberpunk2077)",
+          "process_start_time_sec_usec_recorded"
+        ],
+        "start_time_sec": 1796054727,
+        "start_time_usec": 504745,
+        "status": "running"
+      }
+    ],
+    "existing_benchmark_dirs": [
+      "benchmark_2026-11-15_15-09-42",
+      "benchmark_2026-11-30_20-07-50",
+      "benchmark_2026-11-30_20-58-24",
+      "benchmark_2026-11-30_21-36-11",
+      "benchmark_2026-11-30_21-40-00",
+      "benchmark_2026-11-30_21-49-16",
+      "benchmark_2026-11-30_21-50-59",
+      "benchmark_2026-11-30_21-52-40",
+      "benchmark_2026-11-30_21-54-25",
+      "benchmark_2026-11-30_21-56-05",
+      "benchmark_2026-11-30_22-08-02",
+      "benchmark_2026-11-30_22-11-02"
+    ],
+    "current_config_hashes": {
+      "raw_file_sha256": "ea1fa11189d63bb6a001059c1e3989105d571fb1654cacb0818efc8b7e223093",
+      "canonical_settings_sha256": "d1eb6b292baff81e3dbc42af0e8ae7b9f61bb7aede503738a4a0beff5d20ffbb",
+      "full_canonical_sha256": "234e077d2335c83c8bab9e16bfdb16d6e86e0b98eb4ea638dad58b27d72e8e12",
+      "summary": {
+        "resolution": "1800x1125",
+        "window_mode": "Fullscreen",
+        "vsync": "UI-Settings-Video-QualitySetting-Off",
+        "maximum_fps_on_off": true,
+        "maximum_fps_value": 60,
+        "quick_presets": "Custom",
+        "resolution_scaling": "FSR2",
+        "fsr2": "Auto",
+        "fsr3": "Auto",
+        "metalfx": "Auto",
+        "fsr3_frame_generation": true,
+        "frame_generation": "FSR3",
+        "dynamic_resolution_scaling": false,
+        "drs_target_fps": 240,
+        "drs_min_resolution": 50,
+        "drs_max_resolution": 80,
+        "texture_quality": "High",
+        "ray_tracing": false,
+        "crowd_density": "Medium",
+        "field_of_view": 100.0,
+        "global_illumination_range": "High"
+      }
+    }
+  },
+  "pre_config": {
+    "source_path": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-06/trials/E3-06_cap_60_r1/raw/UserSettings.pre.json",
+    "captured_at_utc": "2026-11-30T16:41:14Z",
+    "settings_version": 140,
+    "raw_file_sha256": "ea1fa11189d63bb6a001059c1e3989105d571fb1654cacb0818efc8b7e223093",
+    "canonical_settings_sha256": "d1eb6b292baff81e3dbc42af0e8ae7b9f61bb7aede503738a4a0beff5d20ffbb",
+    "full_canonical_sha256": "234e077d2335c83c8bab9e16bfdb16d6e86e0b98eb4ea638dad58b27d72e8e12",
+    "file_size_bytes": 87778,
+    "summary": {
+      "resolution": "1800x1125",
+      "window_mode": "Fullscreen",
+      "vsync": "UI-Settings-Video-QualitySetting-Off",
+      "maximum_fps_on_off": true,
+      "maximum_fps_value": 60,
+      "quick_presets": "Custom",
+      "resolution_scaling": "FSR2",
+      "fsr2": "Auto",
+      "fsr3": "Auto",
+      "metalfx": "Auto",
+      "fsr3_frame_generation": true,
+      "frame_generation": "FSR3",
+      "dynamic_resolution_scaling": false,
+      "drs_target_fps": 240,
+      "drs_min_resolution": 50,
+      "drs_max_resolution": 80,
+      "texture_quality": "High",
+      "ray_tracing": false,
+      "crowd_density": "Medium",
+      "field_of_view": 100.0,
+      "global_illumination_range": "High"
+    },
+    "rendering_groups": {
+      "/gameplay/performance": [
+        {
+          "group_name": "/gameplay/performance",
+          "name": "CrowdDensity",
+          "type": "name_list",
+          "value": "Medium",
+          "index": 1
+        },
+        {
+          "group_name": "/gameplay/performance",
+          "name": "HDDMode",
+          "type": "name_list",
+          "value": "Auto",
+          "index": 2
+        },
+        {
+          "group_name": "/gameplay/performance",
+          "name": "SlowHDD",
+          "type": "bool",
+          "value": false,
+          "index": null
+        }
+      ],
+      "/graphics/presets": [
+        {
+          "group_name": "/graphics/presets",
+          "name": "DRS_MaxResolution",
+          "type": "int",
+          "value": 80,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "DRS_MinResolution",
+          "type": "int",
+          "value": 50,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "DRS_TargetFPS",
+          "type": "int",
+          "value": 240,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "DynamicResolutionScaling",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR2",
+          "type": "string_list",
+          "value": "Auto",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR2_Sharpness",
+          "type": "float",
+          "value": 0.5,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR3",
+          "type": "string_list",
+          "value": "Auto",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR3_FrameGeneration",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FSR3_Sharpness",
+          "type": "float",
+          "value": 0.5,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "FrameGeneration",
+          "type": "string_list",
+          "value": "FSR3",
+          "index": 1
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "MetalFX",
+          "type": "string_list",
+          "value": "Auto",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "MetalFX_Sharpness",
+          "type": "float",
+          "value": 0.5,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "QuickPresets",
+          "type": "string_list",
+          "value": "Custom",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "ResolutionScaling",
+          "type": "string_list",
+          "value": "FSR2",
+          "index": 1
+        },
+        {
+          "group_name": "/graphics/presets",
+          "name": "TextureQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        }
+      ],
+      "/graphics/raytracing": [
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedLighting",
+          "type": "string_list",
+          "value": "Off",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedLocalShadows",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedPathTracing",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedPathTracingForPhotoMode",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedReflections",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracedSunShadows",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/raytracing",
+          "name": "RayTracing",
+          "type": "bool",
+          "value": false,
+          "index": null
+        }
+      ],
+      "/brightness": [
+        {
+          "group_name": "/brightness",
+          "name": "Brightness",
+          "type": "int",
+          "value": 50,
+          "index": null
+        }
+      ],
+      "/video/display": [
+        {
+          "group_name": "/video/display",
+          "name": "Gamma",
+          "type": "float",
+          "value": 1.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "HDR10PlusGaming",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "HDRModes",
+          "type": "string_list",
+          "value": "None",
+          "index": 0
+        },
+        {
+          "group_name": "/video/display",
+          "name": "MaxMonitorBrightness",
+          "type": "float",
+          "value": 100.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "MaximumFPS_OnOff",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "MaximumFPS_Value",
+          "type": "int",
+          "value": 60,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "OutputMonitor",
+          "type": "int_list",
+          "value": 1,
+          "index": 0
+        },
+        {
+          "group_name": "/video/display",
+          "name": "PaperWhiteLevel",
+          "type": "float",
+          "value": 100.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "Resolution",
+          "type": "string_list",
+          "value": "1800x1125",
+          "index": 3
+        },
+        {
+          "group_name": "/video/display",
+          "name": "Saturation",
+          "type": "float",
+          "value": 0.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "TonemappingMidpoint",
+          "type": "float",
+          "value": 2.0,
+          "index": null
+        },
+        {
+          "group_name": "/video/display",
+          "name": "VSync",
+          "type": "string_list",
+          "value": "UI-Settings-Video-QualitySetting-Off",
+          "index": 0
+        },
+        {
+          "group_name": "/video/display",
+          "name": "WindowMode",
+          "type": "string_list",
+          "value": "Fullscreen",
+          "index": 1
+        }
+      ],
+      "/graphics/advanced": [
+        {
+          "group_name": "/graphics/advanced",
+          "name": "AmbientOcclusion",
+          "type": "string_list",
+          "value": "High",
+          "index": 3
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "Anisotropy",
+          "type": "int_list",
+          "value": 16,
+          "index": 3
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "AntiAliasing",
+          "type": "string_list",
+          "value": "",
+          "index": -1
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "CascadedShadowsRange",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "CascadedShadowsResolution",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "ColorPrecision",
+          "type": "string_list",
+          "value": "Medium",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "ContactShadows",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "DistantShadowsResolution",
+          "type": "string_list",
+          "value": "High",
+          "index": 1
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "FacialTangentUpdates",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "GlobaIlluminationRange",
+          "type": "string_list",
+          "value": "High",
+          "index": 0
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "LODPreset",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "LocalShadowsQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 3
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "MaxDynamicDecals",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "MirrorQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "ScreenSpaceReflectionsQuality",
+          "type": "string_list",
+          "value": "Medium",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "ShadowMeshQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "SubsurfaceScatteringQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "VolumetricCloudsQuality",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/advanced",
+          "name": "VolumetricFogResolution",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        }
+      ],
+      "/graphics/performance": [
+        {
+          "group_name": "/graphics/performance",
+          "name": "CrowdDensity",
+          "type": "name_list",
+          "value": "Medium",
+          "index": 1
+        }
+      ],
+      "/graphics/basic": [
+        {
+          "group_name": "/graphics/basic",
+          "name": "ChromaticAberration",
+          "type": "bool",
+          "value": false,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "DepthOfField",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "FieldOfView",
+          "type": "float",
+          "value": 100.0,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "FilmGrain",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "LensFlares",
+          "type": "bool",
+          "value": true,
+          "index": null
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "MotionBlur",
+          "type": "string_list",
+          "value": "High",
+          "index": 2
+        },
+        {
+          "group_name": "/graphics/basic",
+          "name": "Vignette",
+          "type": "bool",
+          "value": true,
+          "index": null
+        }
+      ]
+    }
+  },
+  "before_benchmark_inventory": {
+    "benchmark_2026-11-15_15-09-42": {
+      "dir_inode": 3243482,
+      "dir_mtime_ns": 1794735669648704000,
+      "frames_csv": {
+        "exists": true,
+        "inode": 3243498,
+        "size_bytes": 116008,
+        "mtime_ns": 1794735669307350272,
+        "sha256": "30c5bd456fa1b72a46fc36555989841d4fc39acab1fd6d6f863527446dc08e34"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 3243499,
+        "size_bytes": 2447,
+        "mtime_ns": 1794735669649319936,
+        "sha256": "44b8e323d38cb646f9302274ff750a0994ffe1deb37be924b111cf65464228ac"
+      }
+    },
+    "benchmark_2026-11-30_20-07-50": {
+      "dir_inode": 10048306,
+      "dir_mtime_ns": 1796049560069950208,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10048515,
+        "size_bytes": 111134,
+        "mtime_ns": 1796049559822173952,
+        "sha256": "cc1079dd962476f00894637498a9a1b88dbd6eb5d1d1a8ebbfaf8ca23f5ace11"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10048516,
+        "size_bytes": 2453,
+        "mtime_ns": 1796049560070506496,
+        "sha256": "ec4ca6f20e70d47af5dcfbd8f8b4bdb7eed771ccc84ff7e5adfd0035157edf6b"
+      }
+    },
+    "benchmark_2026-11-30_20-58-24": {
+      "dir_inode": 10059175,
+      "dir_mtime_ns": 1796052593352651008,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10059375,
+        "size_bytes": 111442,
+        "mtime_ns": 1796052593094297344,
+        "sha256": "89fdd8bb246228cdef815965f613c6be509deac94d4ba5d7e128a49e1797328f"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10059377,
+        "size_bytes": 2454,
+        "mtime_ns": 1796052593353142016,
+        "sha256": "b50a728a9c17b5eba69320c92ddbf650d29dda4dd7e3a4bc03b59db33f2f6111"
+      }
+    },
+    "benchmark_2026-11-30_21-36-11": {
+      "dir_inode": 10063029,
+      "dir_mtime_ns": 1796054861362525696,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10063631,
+        "size_bytes": 111700,
+        "mtime_ns": 1796054860967522816,
+        "sha256": "39e7d0a43f08ee2b97de60ae6c94d38d4951291842fcd5fb6083a9b8746cf4d6"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10063632,
+        "size_bytes": 2453,
+        "mtime_ns": 1796054861363417088,
+        "sha256": "25df8255fd90dd93f67f2d112b3f5e9a260be6838f8208abf7cca58ce53eacf6"
+      }
+    },
+    "benchmark_2026-11-30_21-40-00": {
+      "dir_inode": 10063897,
+      "dir_mtime_ns": 1796055087288305408,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10063945,
+        "size_bytes": 111230,
+        "mtime_ns": 1796055087019997184,
+        "sha256": "82ccfad438829b1933ac9558e663f93eebba72cd7b8a6ebdca997c059e18e59a"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10063946,
+        "size_bytes": 2455,
+        "mtime_ns": 1796055087289164544,
+        "sha256": "da0a14ef87b31a056e8cd6cc2c1ad38642334f5df1c0f149d4998130c8651cf2"
+      }
+    },
+    "benchmark_2026-11-30_21-49-16": {
+      "dir_inode": 10068486,
+      "dir_mtime_ns": 1796055645106162432,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10068642,
+        "size_bytes": 111375,
+        "mtime_ns": 1796055644694038016,
+        "sha256": "e2efb9ebdba7db6759be2a89d04046070c8eefb183d0c1fd3afb2687b0851bae"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10068643,
+        "size_bytes": 2455,
+        "mtime_ns": 1796055645106988288,
+        "sha256": "5760d3f9e01f00abc26b3908a7aca73f48023f49e3b5220d2e5cb1b924516c81"
+      }
+    },
+    "benchmark_2026-11-30_21-50-59": {
+      "dir_inode": 10068712,
+      "dir_mtime_ns": 1796055746135517696,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10068742,
+        "size_bytes": 111365,
+        "mtime_ns": 1796055745893740800,
+        "sha256": "a6da06003c8518f1294e31d3ff868d3bd955864d5a27011ec338ac631cfb6f05"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10068743,
+        "size_bytes": 2455,
+        "mtime_ns": 1796055746136287488,
+        "sha256": "919677f7232e9d94ab3ea56dcb69b5b03ad90677a4a49003974d3cd41d18d975"
+      }
+    },
+    "benchmark_2026-11-30_21-52-40": {
+      "dir_inode": 10068883,
+      "dir_mtime_ns": 1796055846930986496,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10069127,
+        "size_bytes": 111505,
+        "mtime_ns": 1796055846712590336,
+        "sha256": "33195be5694187106897138771679ddbe5c0faaee117efe2ee98b157280c7d5a"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10069129,
+        "size_bytes": 2454,
+        "mtime_ns": 1796055846931800064,
+        "sha256": "d209512b41b32fb89501b689bd88da005abda28f00d26e67f2f7ce04d231244a"
+      }
+    },
+    "benchmark_2026-11-30_21-54-25": {
+      "dir_inode": 10069361,
+      "dir_mtime_ns": 1796055952683828736,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10069386,
+        "size_bytes": 111507,
+        "mtime_ns": 1796055952435887616,
+        "sha256": "d2c23dd78825a95b53575bd1559e8f1faa0cf5d97ac1f109f08b083b0d44d16a"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10069387,
+        "size_bytes": 2455,
+        "mtime_ns": 1796055952684686848,
+        "sha256": "8700579790ad8f951a227883a1f5f1ec890c17b829eef84d94d788361d025c97"
+      }
+    },
+    "benchmark_2026-11-30_21-56-05": {
+      "dir_inode": 10069446,
+      "dir_mtime_ns": 1796056052238456832,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10069498,
+        "size_bytes": 111347,
+        "mtime_ns": 1796056051993989376,
+        "sha256": "13f47286cdfe3b09c9070dc1212882439b3c3ee36153f9b0a811a91441722d02"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10069499,
+        "size_bytes": 2455,
+        "mtime_ns": 1796056052239308032,
+        "sha256": "f7b24c65e08cd8662dd22f46c38420c76e8295f19b9a1fa6744765bbe1cb1436"
+      }
+    },
+    "benchmark_2026-11-30_22-08-02": {
+      "dir_inode": 10071917,
+      "dir_mtime_ns": 1796056769112195328,
+      "frames_csv": {
+        "exists": true,
+        "inode": 10072121,
+        "size_bytes": 111811,
+        "mtime_ns": 1796056768786324224,
+        "sha256": "e5cbafd0339b9c0c1ff4a75cfd2dab1d8a87906570a5d4ac0caf70b0bf269aca"
+      },
+      "summary_json": {
+        "exists": true,
+        "inode": 10072122,
+        "size_bytes": 2454,
+        "mtime_ns": 1796056769113012224,
+        "sha256": "146e7ed04fb9f6eb3a7dbc3e5034ccf1a1e522fb254195504f8322ce0b5f2b72"
+      }
+    },
+    "benchmark_2026-11-30_22-11-02": {
+      "dir_inode": 10072605,
+      "dir_mtime_ns": 1796056862806815744,
+      "frames_csv": null,
+      "summary_json": null
+    }
+  }
+}

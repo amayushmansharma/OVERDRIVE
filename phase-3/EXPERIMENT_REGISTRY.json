@@ -1,0 +1,61 @@
+{
+  "phase": "phase-3",
+  "overdrive_version": "0.1.0-alpha.1",
+  "target_host": "Mac17,2 (Apple M5, 16 GB, macOS 26.7.2 Build 25G332)",
+  "experiments": [
+    {
+      "experiment_id": "E3-01",
+      "title": "Active-Load Power Cross-Validation (IOReport vs Reference powermetrics)",
+      "category": "instrumentation_calibration",
+      "status": "COMPLETE",
+      "requires_sudo": true,
+      "requires_user_approval": true,
+      "manifest_path": "experiments/E3-01/manifest.json"
+    },
+    {
+      "experiment_id": "E3-02",
+      "title": "Baseline Performance Characterization & Run-to-Run Noise Floor",
+      "category": "category_a_baseline_characterization",
+      "status": "COMPLETE",
+      "requires_sudo": false,
+      "requires_user_approval": true,
+      "manifest_path": "experiments/E3-02/manifest.json"
+    },
+    {
+      "experiment_id": "E3-03",
+      "title": "Background Contention & Memory Pressure Impact Study (Non-Destructive)",
+      "category": "category_a_equivalent_visual_quality",
+      "status": "COMPLETE",
+      "requires_sudo": false,
+      "requires_user_approval": true,
+      "manifest_path": "experiments/E3-03/manifest.json"
+    },
+    {
+      "experiment_id": "E3-04",
+      "title": "Configuration Sensitivity Matrix & Quality/Performance Pareto Frontier",
+      "category": "category_c_quality_performance_tradeoff",
+      "status": "DEFERRED",
+      "requires_sudo": false,
+      "requires_user_approval": true,
+      "manifest_path": "experiments/E3-04/manifest.json"
+    },
+    {
+      "experiment_id": "E3-05",
+      "title": "Thermal Soak & Back-to-Back Sustained Stability Characterization",
+      "category": "quality_or_thermal_time_series",
+      "status": "DEFERRED",
+      "requires_sudo": false,
+      "requires_user_approval": true,
+      "manifest_path": "experiments/E3-05/manifest.json"
+    },
+    {
+      "experiment_id": "E3-06",
+      "title": "Exploratory FPS-Cap Efficiency Pilot (1 Baseline Uncapped vs 1 Capped 60)",
+      "category": "category_d_frame_rate_efficiency",
+      "status": "INCOMPLETE_POWER_INTERRUPTED",
+      "requires_sudo": false,
+      "requires_user_approval": true,
+      "manifest_path": "experiments/E3-06/manifest.json"
+    }
+  ]
+}

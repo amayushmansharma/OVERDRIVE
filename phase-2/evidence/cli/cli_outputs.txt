@@ -1,0 +1,35 @@
+=== --version ===
+overdrive 0.1.0-alpha.1
+=== doctor ===
+OVERDRIVE Doctor (0.1.0-alpha.1)
+Host: Mac17,2 | Arch: arm64 | Cores: 10 logical (10 physical)
+Memory: 16.00 GB (page size 16384 B)
+OS: Version 26.7.2 (Build 25G332) | Kernel: 25.6.0
+Hardware Status: Tested reference target (Mac17,2 / Apple M5)
+Capabilities:
+  [ENABLED] cpu.utilization.system (public_api)
+  [ENABLED] cpu.utilization.per_core (public_api)
+  [ENABLED] process.telemetry (public_api)
+  [ENABLED] memory.unified_vm (public_api)
+  [ENABLED] memory.swap (public_api)
+  [ENABLED] memory.pressure_level (public_api)
+  [ENABLED] thermal.state (public_api)
+  [ENABLED] games.detection (public_api)
+  [ENABLED] benchmark.cyberpunk2077 (game_specific)
+  [UNAVAILABLE/EXCLUDED] power.cpu_gpu.experimental (private_api) — disabled_by_default (use --experimental-power)
+  [UNAVAILABLE/EXCLUDED] fps.live (unsupported) — Excluded: A-09 Metal HUD logging was inconclusive; universal external hooking blocked by SIP
+  [UNAVAILABLE/EXCLUDED] frame_times.live (unsupported) — Excluded: Individual live frame times unavailable externally on macOS
+  [UNAVAILABLE/EXCLUDED] temperature.cpu_gpu_celsius (unsupported) — Excluded: IOHID PMU tdie* sensors lack verified CPU/GPU die mapping on M5
+  [UNAVAILABLE/EXCLUDED] frequency.cpu_gpu_mhz (unsupported) — Excluded: IOReport exposes voltage states only; requires undocumented DVFS table
+  [UNAVAILABLE/EXCLUDED] fan.rpm (unsupported) — Excluded: AppleSMC fan keys undocumented and absent from public IORegistry
+  [UNAVAILABLE/EXCLUDED] config.write (unsupported) — Excluded: Configuration modification deferred outside Phase 2 MVP scope
+=== games detect ===
+Cyberpunk 2077 [cyberpunk2077]: installed_not_running (pid=none, confidence=high) — Game bundle is installed on disk but not currently running.
+=== bench discover ===
+benchmark_2026-11-15_15-09-42 [csv=true, summary=true]
+=== bench parse (real benchmark) ===
+Benchmark Analysis (cyberpunk2077) — Status: complete_verified
+Frames: 3163 | Duration: 64.241 s | Avg FPS: 49.24
+Frame Times (ms): min=6.96 median=20.76 p95=29.12 p99=29.24 p99.9=29.34 max=41.36 stddev=4.88
+Low FPS: slowest_1pct_mean=33.71 reciprocal_p99=34.20 | slowest_0.1pct_mean=30.88 (sufficient=yes)
+Game Summary: version=2.31 res=2048x1280 avgFPS=49.24 minFPS=34.34 maxFPS=79.94

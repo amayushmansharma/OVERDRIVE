@@ -1,0 +1,4 @@
+=== GAME & COMPATIBILITY LAYERS CHECK (READ-ONLY) ===
+/Applications/Cyberpunk2077.app
+/Applications/Steam.app
+No matching support dirs

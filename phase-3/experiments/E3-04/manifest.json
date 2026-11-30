@@ -1,0 +1,66 @@
+{
+  "experiment_id": "E3-04",
+  "title": "Configuration Sensitivity Matrix & Quality/Performance Pareto Frontier",
+  "category": "category_c_quality_performance_tradeoff",
+  "hypothesis": "Single-factor changes to upscaler (MetalFX vs FSR2 vs FSR3), Frame Generation, resolution, CrowdDensity, and shadow/volumetric quality produce distinct non-dominated Pareto tradeoffs.",
+  "null_hypothesis": "Default presets dominate or are indistinguishable from targeted single-factor configuration adjustments.",
+  "status": "DEFERRED",
+  "requires_sudo": false,
+  "requires_user_approval": true,
+  "approval_scope": "Single-factor controlled Cyberpunk 2077 configuration sweep verified via ConfigurationSnapshot pre/post diffs.",
+  "target_game_id": "cyberpunk2077",
+  "fixed_controls": {
+    "host_model": "Mac17,2",
+    "chip": "Apple M5 (10 CPU cores, 10 GPU cores, 16 GB Unified Memory)",
+    "os_build": "25G332",
+    "ac_power_required": true,
+    "low_power_mode": false,
+    "thermal_gate_start_state": 0,
+    "display_target": "Built-in Liquid Retina XDR Display",
+    "config_integrity_check": "Pre and post canonical_settings_sha256 must match exactly",
+    "single_factor_isolation": "Only the designated setting group/option may change per arm"
+  },
+  "independent_variable": {
+    "name": "graphics_configuration_arm",
+    "levels": [
+      "baseline_current",
+      "metalfx_vs_fsr2",
+      "fsr3_framegen_off_vs_on",
+      "crowd_density_low_vs_medium",
+      "resolution_step"
+    ]
+  },
+  "dependent_variables": [
+    "avg_fps",
+    "median_frame_time_ms",
+    "p99_frame_time_ms",
+    "one_pct_low_fps",
+    "power_if_calibrated_w",
+    "energy_per_frame_if_calibrated_j"
+  ],
+  "planned_conditions": [
+    {
+      "label": "arm_baseline_fsr2_fg_on"
+    },
+    {
+      "label": "arm_fsr2_fg_off"
+    },
+    {
+      "label": "arm_metalfx_auto"
+    },
+    {
+      "label": "arm_crowd_low"
+    },
+    {
+      "label": "arm_res_step_down"
+    }
+  ],
+  "replicates_per_condition": 3,
+  "cooldown_seconds": 120,
+  "thermal_gate_max_state": 0,
+  "ac_power_required": true,
+  "artifacts_root": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-04",
+  "notes": [
+    "Must clearly separate real rendered frame latency from FSR3 Frame Generation interpolated FPS if game bench reports post-FG vs native."
+  ]
+}

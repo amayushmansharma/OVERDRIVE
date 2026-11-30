@@ -1,0 +1,3 @@
+Energy Model: channels=2, subbed=1, sample=OK
+CPU Stats: channels=2, subbed=1, sample=OK
+GPU Stats: channels=2, subbed=1, sample=OK

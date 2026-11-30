@@ -1,0 +1,8 @@
+IOHIDEventSystemClientCreate: FOUND
+IOHIDEventSystemClientSetMatching: FOUND
+IOHIDEventSystemClientCopyServices: FOUND
+IOHIDServiceClientCopyProperty: FOUND
+IOHIDServiceClientCopyEvent: FOUND
+IOHIDEventGetFloatValue: FOUND
+IOHIDEventSystemClientCreate: OK
+Services count (unfiltered): 143

@@ -1,0 +1,115 @@
+{
+  "experiment_id": "E3-06",
+  "study_type": "exploratory_two_run_pilot",
+  "pilot_status": "INCOMPLETE_POWER_PILOT_WITH_VERIFIED_FRAME_TIMING",
+  "analyzed_at_utc": "2026-11-30T16:47:11Z",
+  "baseline_trial_id": "E3-06_uncapped_240_r1",
+  "capped_trial_id": "E3-06_cap_60_r1",
+  "baseline_state": "COMPLETE",
+  "capped_state": "INVALIDATED",
+  "single_factor_isolation": {
+    "single_factor_clean": true,
+    "config_diffs_between_arms": [
+      {
+        "group_name": "/video/display",
+        "option_name": "MaximumFPS_Value",
+        "pre_value": 240,
+        "post_value": 60,
+        "pre_index": null,
+        "post_index": null
+      }
+    ],
+    "non_fps_diffs": []
+  },
+  "fps_limiter_verification": {
+    "limiter_enabled_in_config": true,
+    "maximum_fps_on_off": true,
+    "summary_fps_clamp": 60,
+    "max_instantaneous_rendered_fps": 60.06006006006007,
+    "inferred_limiter_scope": "caps_rendered_frames",
+    "explanation": "Peak instantaneous rendered FPS hit hard ceiling at 60.06 FPS (min frame time = 16.65 ms ~ 1000/60), while presentation FPS averaged 94.02 (> 60). Cyberpunk's limiter caps base rendered frames, not FG output frames."
+  },
+  "power_comparison_status": "WITHHELD_INCOMPLETE_CAPPED_TELEMETRY",
+  "baseline_power_summary": {
+    "available": true,
+    "is_estimate": true,
+    "estimate_classification": "estimated_from_file_mtime_window",
+    "scope_note": "CPU+GPU hardware domains only (IOReport filtered 2-channel, cross-validated in E3-01 on Mac17,2 build 25G332); excludes DRAM/SoC uncore/display/wall power.",
+    "cpu_sample_count": 65,
+    "gpu_sample_count": 65,
+    "cpu_mean_w": 6.936157108095961,
+    "gpu_mean_w": 17.159785043917886,
+    "combined_cpu_gpu_mean_w": 24.095942152013848,
+    "cpu_joules_estimate": 450.85499999999996,
+    "gpu_joules_estimate": 1115.397873117,
+    "cpu_gpu_total_joules_estimate": 1566.252873117,
+    "cpu_gpu_j_per_rendered_frame_estimate": 0.5078640963414397,
+    "cpu_gpu_j_per_presented_frame_estimate": 0.25393204817071985
+  },
+  "capped_power_summary": {
+    "available": false,
+    "reason": "incomplete_telemetry_coverage_eintr_at_os_listdir(coverage=0.095, during_samples=7, total_samples=18)",
+    "recorded_telemetry_samples": 18,
+    "recorded_telemetry_span_s": 17.078,
+    "in_benchmark_window_samples": 7,
+    "coverage_fraction": 0.09461691820101066
+  },
+  "power_scope_note": "Filtered non-sudo IOReport CPU+GPU hardware domains only (mtime-estimated benchmark boundaries, marked is_estimate=true).",
+  "comparison": {
+    "rendered_avg_fps": {
+      "baseline": 48.010872501087796,
+      "capped": 47.010562661467425,
+      "abs_diff": -1.0003098396203711,
+      "pct_diff": -2.0835068964799732
+    },
+    "presentation_avg_fps": {
+      "baseline": 96.02174500217559,
+      "capped": 94.02112532293485,
+      "abs_diff": -2.0006196792407422,
+      "pct_diff": -2.0835068964799732
+    },
+    "min_frame_time_ms": {
+      "baseline": 15.15,
+      "capped": 16.65,
+      "abs_diff": 1.4999999999999982,
+      "pct_diff": 9.900990099009888
+    },
+    "max_instantaneous_rendered_fps": {
+      "baseline": 66.006600660066,
+      "capped": 60.06006006006007,
+      "abs_diff": -5.946540600005932,
+      "pct_diff": -9.009009009008988
+    },
+    "one_pct_low_fps_slowest_1pct_mean": {
+      "baseline": 37.70922537952511,
+      "capped": 36.913990402362494,
+      "abs_diff": -0.7952349771626146,
+      "pct_diff": -2.1088605484704583
+    },
+    "p95_frame_time_ms": {
+      "baseline": 24.01,
+      "capped": 24.739999999999995,
+      "abs_diff": 0.7299999999999933,
+      "pct_diff": 3.0403998334027205
+    },
+    "p99_frame_time_ms": {
+      "baseline": 25.745300000000007,
+      "capped": 26.168200000000006,
+      "abs_diff": 0.4228999999999985,
+      "pct_diff": 1.6426299169168677
+    },
+    "population_stddev_ms": {
+      "baseline": 2.010002580150866,
+      "capped": 2.0741168401834122,
+      "abs_diff": 0.06411426003254617,
+      "pct_diff": 3.1897600861653572
+    },
+    "cpu_mean_w": null,
+    "gpu_mean_w": null,
+    "combined_cpu_gpu_mean_w": null,
+    "cpu_gpu_total_joules_estimate": null,
+    "cpu_gpu_j_per_rendered_frame_estimate": null,
+    "cpu_gpu_j_per_presented_frame_estimate": null
+  },
+  "statistical_confidence_note": "Exploratory 2-run pilot (n=1 baseline vs n=1 capped; capped run power telemetry incomplete due to EINTR interruption after 17.1s). No statistical hypothesis test or efficiency claim can be established for cap_60 power; frame-timing / FPS limiter findings are verified from complete_verified benchmark artifacts on Mac17,2 / Cyberpunk 2077 2.31."
+}

@@ -1,0 +1,29 @@
+{
+  "directory_name": "benchmark_2026-11-30_21-52-40",
+  "directory_path": "/Users/ayushmansharma/Library/Containers/com.cdprojektred.cyberpunk/Data/Library/Application Support/CD Projekt Red/Cyberpunk 2077/benchmarkResults/benchmark_2026-11-30_21-52-40",
+  "discovery_kind": "existing_directory_updated_artifacts",
+  "before_entry": {
+    "dir_inode": 10068883,
+    "dir_mtime_ns": 1796055760184135424,
+    "frames_csv": null,
+    "summary_json": null
+  },
+  "after_entry": {
+    "dir_inode": 10068883,
+    "dir_mtime_ns": 1796055846930986496,
+    "frames_csv": {
+      "exists": true,
+      "inode": 10069127,
+      "size_bytes": 111505,
+      "mtime_ns": 1796055846712590336,
+      "sha256": "33195be5694187106897138771679ddbe5c0faaee117efe2ee98b157280c7d5a"
+    },
+    "summary_json": {
+      "exists": true,
+      "inode": 10069129,
+      "size_bytes": 2454,
+      "mtime_ns": 1796055846931800064,
+      "sha256": "d209512b41b32fb89501b689bd88da005abda28f00d26e67f2f7ce04d231244a"
+    }
+  }
+}

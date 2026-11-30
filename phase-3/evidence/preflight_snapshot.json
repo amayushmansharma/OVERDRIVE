@@ -1,0 +1,71 @@
+{
+  "captured_at_utc": "2026-11-30T14:04:13Z",
+  "host": {
+    "kernel_release": "25.6.0",
+    "logical_cpus": 10,
+    "machine_arch": "arm64",
+    "model_identifier": "Mac17,2",
+    "os_build": "25G332",
+    "os_version": "Version 26.7.2 (Build 25G332)",
+    "page_size_bytes": 16384,
+    "physical_cpus": 10,
+    "physical_memory_bytes": 17179869184,
+    "tested_hardware_note": "Tested reference target (Mac17,2 / Apple M5, macOS build 25G332)"
+  },
+  "overdrive_version": "0.1.0-alpha.1",
+  "ac_power_attached": true,
+  "pmset_batt": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22020195)\t90%; AC attached; not charging present: true",
+  "low_power_mode_raw": [
+    "lowpowermode         0"
+  ],
+  "thermal_state": "nominal",
+  "free_disk_gb": 428.43,
+  "cyberpunk_running": false,
+  "games_detection": [
+    {
+      "bundle_identifier": "com.cdprojektred.cyberpunk",
+      "confidence": "high",
+      "detection_source": "NSWorkspace",
+      "display_name": "Cyberpunk 2077",
+      "game_id": "cyberpunk2077",
+      "installed_app_path": "/Applications/Cyberpunk2077.app",
+      "note": "Game bundle is installed on disk but not currently running.",
+      "reasons": [
+        "application_bundle_installed",
+        "no_matching_running_process"
+      ],
+      "status": "installed_not_running"
+    }
+  ],
+  "existing_benchmark_dirs": [
+    "benchmark_2026-11-15_15-09-42"
+  ],
+  "current_config_hashes": {
+    "raw_file_sha256": "dbfd9d5e555a8cdf1c8e3dd37200ebe3156dfb99b89572f02a9f10d989089a3b",
+    "canonical_settings_sha256": "05abcb421f36d76d3814e51c572dea40aafa1aed39b1dafa375e17d7faf25004",
+    "full_canonical_sha256": "c037150823aaa26b4c071ccb7f80b4f25da66cfda51112a9acfd67b77bc117d8",
+    "summary": {
+      "resolution": "1800x1125",
+      "window_mode": "Fullscreen",
+      "vsync": "UI-Settings-Video-QualitySetting-Off",
+      "maximum_fps_on_off": true,
+      "maximum_fps_value": 240,
+      "quick_presets": "Custom",
+      "resolution_scaling": "FSR2",
+      "fsr2": "Auto",
+      "fsr3": "Auto",
+      "metalfx": "Auto",
+      "fsr3_frame_generation": true,
+      "frame_generation": "FSR3",
+      "dynamic_resolution_scaling": false,
+      "drs_target_fps": 240,
+      "drs_min_resolution": 50,
+      "drs_max_resolution": 80,
+      "texture_quality": "High",
+      "ray_tracing": false,
+      "crowd_density": "Medium",
+      "field_of_view": 100.0,
+      "global_illumination_range": "High"
+    }
+  }
+}

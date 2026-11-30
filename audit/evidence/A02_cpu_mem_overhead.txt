@@ -1,0 +1,18 @@
+DYNAMIC_PAGE_SIZE=16384
+SYS_CPU_PCT=14.26% (user=8.23% sys=6.02%)
+PER_CORE_COUNT=10
+  CORE_00=41.67%
+  CORE_01=50.00%
+  CORE_02=22.00%
+  CORE_03=14.00%
+  CORE_04=10.00%
+  CORE_05=6.00%
+  CORE_06=0.00%
+  CORE_07=0.00%
+  CORE_08=0.00%
+  CORE_09=0.00%
+VM_MB active=4822.0 inactive=4570.0 wired=2235.3 compressed=3409.0 purgeable=122.3 free=471.2 speculative=240.9
+OVERHEAD interval=250ms samples=8 cpu=0.0011% footprint=1.42MB rss=5.70MB avg_sample_latency=96.9us
+OVERHEAD interval=500ms samples=4 cpu=0.0005% footprint=1.52MB rss=5.80MB avg_sample_latency=90.8us
+OVERHEAD interval=1000ms samples=2 cpu=0.0003% footprint=1.52MB rss=5.80MB avg_sample_latency=89.5us
+EXIT=0

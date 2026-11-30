@@ -1,0 +1,18 @@
+--- CPU Power ALL 5 intervals (N=5) ---
+  IOReport values (W):     [3.7252, 0.073, 0.0841, 0.2782, 0.0879]
+  powermetrics values (W): [0.081, 0.079, 0.086, 0.276, 0.108]
+  Mean IOReport=0.8497 W, Mean powermetrics=0.1260 W
+  MAE=0.7349 W, RMSE=1.6298 W, MaxDev=3.6442 W, SignedBias=+0.7237 W
+  Relative Error of Mean: 574.35%
+--- CPU Power Intervals 1..4 (post-startup) (N=4) ---
+  IOReport values (W):     [0.073, 0.0841, 0.2782, 0.0879]
+  powermetrics values (W): [0.079, 0.086, 0.276, 0.108]
+  Mean IOReport=0.1308 W, Mean powermetrics=0.1373 W
+  MAE=0.0075 W, RMSE=0.0106 W, MaxDev=0.0201 W, SignedBias=-0.0064 W
+  Relative Error of Mean: 4.69%
+--- GPU Power ALL 5 intervals (N=5) ---
+  IOReport values (W):     [0.0, 0.0, 0.0, 0.0005, 0.0]
+  powermetrics values (W): [0.0, 0.0, 0.0, 0.0, 0.0]
+  Mean IOReport=0.0001 W, Mean powermetrics=0.0000 W
+  MAE=0.0001 W, RMSE=0.0002 W, MaxDev=0.0005 W, SignedBias=+0.0001 W
+  Relative Error: N/A (reference mean 0.0000 W < 0.05 W floor)

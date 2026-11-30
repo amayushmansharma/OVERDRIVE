@@ -1,0 +1,73 @@
+{
+  "experiment_id": "E3-06",
+  "title": "Exploratory FPS-Cap Efficiency Pilot (1 Baseline Uncapped vs 1 Capped 60)",
+  "category": "category_d_frame_rate_efficiency",
+  "study_type": "exploratory_two_run_pilot",
+  "hypothesis": "Enabling Cyberpunk 2077 MaximumFPS_Value=60 (MaximumFPS_OnOff=true) with all visual/upscaling/FSR3 settings otherwise locked reduces CPU+GPU hardware power draw (W) and estimated benchmark energy (J) while revealing whether the FPS limiter caps rendered or presented frames under FSR3 Frame Generation.",
+  "null_hypothesis": "Capping MaximumFPS_Value at 60 FPS produces no clear CPU+GPU power or frame-pacing change beyond baseline run-to-run variability in a 2-run exploratory comparison.",
+  "status": "INCOMPLETE_POWER_INTERRUPTED",
+  "requires_sudo": false,
+  "requires_user_approval": true,
+  "approval_scope": "Final bounded Phase 3 exploratory pilot: strictly 2 measured non-sudo runs (1 baseline uncapped_240 + 1 FPS-capped cap_60) using filtered 1 Hz --experimental-power telemetry after thermal_state == nominal. Explicit user approval required before changing MaximumFPS_Value from 240 to 60 and before starting either run. Original setting (MaximumFPS_Value=240) must be restored afterward.",
+  "target_game_id": "cyberpunk2077",
+  "fixed_controls": {
+    "host_model": "Mac17,2",
+    "chip": "Apple M5 (10 CPU cores, 10 GPU cores, 16 GB Unified Memory)",
+    "os_build": "25G332",
+    "ac_power_required": true,
+    "low_power_mode": false,
+    "thermal_gate_start_state": "nominal",
+    "display_target": "Built-in Liquid Retina XDR Display",
+    "config_integrity_check": "Within each run pre == post canonical_settings_sha256; between baseline and cap_60 only /video/display.MaximumFPS_Value (240 -> 60) may differ, and MaximumFPS_OnOff must verify true (summary.Data.fpsClamp == 60).",
+    "power_collection": "overdrive telemetry --experimental-power --interval-ms 1000 (non-sudo filtered 2-channel IOReport; CPU+GPU hardware domains only, cross-validated in E3-01)"
+  },
+  "independent_variable": {
+    "name": "fps_cap_policy",
+    "levels": [
+      "uncapped_240",
+      "cap_60"
+    ]
+  },
+  "dependent_variables": [
+    "fps_limiter_enabled_verified",
+    "fps_limiter_applies_to_scope (rendered_vs_presented)",
+    "cpu_mean_w",
+    "gpu_mean_w",
+    "combined_cpu_gpu_mean_w",
+    "cpu_gpu_total_joules_estimate",
+    "cpu_gpu_j_per_rendered_frame_estimate",
+    "cpu_gpu_j_per_presented_frame_estimate",
+    "rendered_avg_fps",
+    "presentation_avg_fps",
+    "one_pct_low_fps_slowest_1pct_mean",
+    "p95_frame_time_ms",
+    "p99_frame_time_ms",
+    "population_stddev_ms",
+    "frames_above_2x_median_count"
+  ],
+  "planned_conditions": [
+    {
+      "label": "uncapped_240",
+      "maximum_fps_on_off": true,
+      "maximum_fps_value": 240,
+      "expected_canonical_sha256": "05abcb421f36d76d3814e51c572dea40aafa1aed39b1dafa375e17d7faf25004"
+    },
+    {
+      "label": "cap_60",
+      "maximum_fps_on_off": true,
+      "maximum_fps_value": 60,
+      "requires_explicit_setting_change_approval": true,
+      "restore_to_after_run": 240
+    }
+  ],
+  "replicates_per_condition": 1,
+  "total_planned_runs": 2,
+  "cooldown_seconds_between_arms": 120,
+  "thermal_gate_max_state": 0,
+  "ac_power_required": true,
+  "artifacts_root": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-06",
+  "notes": [
+    "Reduced from 6 runs to a 2-run exploratory efficiency pilot (n=1 per arm); limited statistical confidence and cannot establish universal optimization claims.",
+    "After E3-06 completes and original settings are restored, finalize Phase 3 (keeping E3-04 and E3-05 explicitly DEFERRED) and proceed to Phase 4 optimization intelligence, Phase 5 security, Phase 6 native SwiftUI app, and Phase 7 DMG installer."
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "probe_version": "ioreport_v2.py",
+  "start_epoch": 1796041990.134645,
+  "end_epoch": 1796041995.193067,
+  "intervals": [
+    {
+      "interval_index": 0,
+      "dt_s": 1.01042,
+      "domains": {
+        "ECPU": {
+          "raw": 69,
+          "unit": "mJ",
+          "watts": 0.068288
+        },
+        "PCPU": {
+          "raw": 3695,
+          "unit": "mJ",
+          "watts": 3.656894
+        },
+        "CPU Energy": {
+          "raw": 3764,
+          "unit": "mJ",
+          "watts": 3.725183
+        },
+        "GPU": {
+          "raw": 0,
+          "unit": "mJ",
+          "watts": 0.0
+        },
+        "ANE": {
+          "raw": 0,
+          "unit": "mJ",
+          "watts": 0.0
+        },
+        "DRAM": {
+          "raw": 143,
+          "unit": "mJ",
+          "watts": 0.141525
+        },
+        "DISP": {
+          "raw": 15,
+          "unit": "mJ",
+          "watts": 0.014845
+        },
+        "GPU Energy": {
+          "raw": 0,
+          "unit": "nJ",
+          "watts": 0.0
+        }
+      },
+      "rejected": []
+    },
+    {
+      "interval_index": 1,
+      "dt_s": 1.013354,
+      "domains": {
+        "ECPU": {
+          "raw": 71,
+          "unit": "mJ",
+          "watts": 0.070064
+        },
+        "PCPU": {
+          "raw": 3,
+          "unit": "mJ",
+          "watts": 0.00296
+        },
+        "CPU Energy": {
+          "raw": 74,
+          "unit": "mJ",
+          "watts": 0.073025
+        },
+        "GPU": {
+          "raw": 0,
+          "unit": "mJ",
+          "watts": 0.0
+        },
+        "ANE": {
+          "raw": 0,
+          "unit": "mJ",
+          "watts": 0.0
+        },
+        "DRAM": {
+          "raw": 42,
+          "unit": "mJ",
+          "watts": 0.041447
+        },
+        "DISP": {
+          "raw": 7,
+          "unit": "mJ",
+          "watts": 0.006908
+        },
+        "GPU Energy": {
+          "raw": 0,
+          "unit": "nJ",
+          "watts": 0.0
+        }
+      },
+      "rejected": []
+    },
+    {
+      "interval_index": 2,
+      "dt_s": 1.011028,
+      "domains": {
+        "ECPU": {
+          "raw": 83,
+          "unit": "mJ",
+          "watts": 0.082095
+        },
+        "PCPU": {
+          "raw": 1,
+          "unit": "mJ",
+          "watts": 0.000989
+        },
+        "CPU Energy": {
+          "raw": 85,
+          "unit": "mJ",
+          "watts": 0.084073
+        },
+        "GPU": {
+          "raw": 0,
+          "unit": "mJ",
+          "watts": 0.0
+        },
+        "ANE": {
+          "raw": 0,
+          "unit": "mJ",
+          "watts": 0.0
+        },
+        "DRAM": {
+          "raw": 47,
+          "unit": "mJ",
+          "watts": 0.046487
+        },
+        "DISP": {
+          "raw": 6,
+          "unit": "mJ",
+          "watts": 0.005935
+        },
+        "GPU Energy": {
+          "raw": 0,
+          "unit": "nJ",
+          "watts": 0.0
+        }
+      },
+      "rejected": []
+    },
+    {
+      "interval_index": 3,
+      "dt_s": 1.010055,
+      "domains": {
+        "ECPU": {
+          "raw": 132,
+          "unit": "mJ",
+          "watts": 0.130686
+        },
+        "PCPU": {
+          "raw": 149,
+          "unit": "mJ",
+          "watts": 0.147517
+        },
+        "CPU Energy": {
+          "raw": 281,
+          "unit": "mJ",
+          "watts": 0.278203
+        },
+        "GPU": {
+          "raw": 1,
+          "unit": "mJ",
+          "watts": 0.00099
+        },
+        "ANE": {
+          "raw": 0,
+          "unit": "mJ",
+          "watts": 0.0
+        },
+        "DRAM": {
+          "raw": 81,
+          "unit": "mJ",
+          "watts": 0.080194
+        },
+        "DISP": {
+          "raw": 6,
+          "unit": "mJ",
+          "watts": 0.00594
+        },
+        "GPU Energy": {
+          "raw": 474438,
+          "unit": "nJ",
+          "watts": 0.00047
+        }
+      },
+      "rejected": []
+    },
+    {
+      "interval_index": 4,
+      "dt_s": 1.012022,
+      "domains": {
+        "ECPU": {
+          "raw": 86,
+          "unit": "mJ",
+          "watts": 0.084978
+        },
+        "PCPU": {
+          "raw": 3,
+          "unit": "mJ",
+          "watts": 0.002964
+        },
+        "CPU Energy": {
+          "raw": 89,
+          "unit": "mJ",
+          "watts": 0.087943
+        },
+        "GPU": {
+          "raw": 0,
+          "unit": "mJ",
+          "watts": 0.0
+        },
+        "ANE": {
+          "raw": 0,
+          "unit": "mJ",
+          "watts": 0.0
+        },
+        "DRAM": {
+          "raw": 44,
+          "unit": "mJ",
+          "watts": 0.043477
+        },
+        "DISP": {
+          "raw": 6,
+          "unit": "mJ",
+          "watts": 0.005929
+        },
+        "GPU Energy": {
+          "raw": 0,
+          "unit": "nJ",
+          "watts": 0.0
+        }
+      },
+      "rejected": []
+    }
+  ]
+}

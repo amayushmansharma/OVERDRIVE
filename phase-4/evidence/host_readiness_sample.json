@@ -1,0 +1,41 @@
+{
+  "assessedAtUTC" : "2026-11-30T17:17:46.786Z",
+  "backgroundResources" : {
+    "associatedProcessesCPUPercent" : 0,
+    "logicalCPUs" : 10,
+    "observationNote" : "All CPU percentages normalized to % of total 10-core capacity.",
+    "overdriveSelfCPUPercent" : 0.05794976132825982,
+    "selectedGameCPUPercent" : 0,
+    "sustainedSampleCount" : 6,
+    "systemRemainderCPUPercent" : 10.540549502570588,
+    "systemTotalCPUPercent" : 10.757717492984098,
+    "topUnrelatedApps" : [
+
+    ],
+    "unrelatedAppsCPUPercent" : 0.15921822908524988
+  },
+  "findings" : [
+    {
+      "category" : "capabilities",
+      "detail" : "power.cpu_gpu.experimental, fps.live, frame_times.live, temperature.cpu_gpu_celsius, frequency.cpu_gpu_mhz, fan.rpm, config.write",
+      "findingId" : "capabilities.partial",
+      "headline" : "Some telemetry providers reported limited availability.",
+      "severity" : "advisory"
+    }
+  ],
+  "lowPowerModeEnabled" : false,
+  "memoryPressureLevel" : "normal",
+  "overallHeadline" : "Some telemetry providers reported limited availability.",
+  "overallSeverity" : "advisory",
+  "powerMonitoringValidatedOnHost" : true,
+  "powerSource" : {
+    "acAttached" : true,
+    "batteryPercent" : 90,
+    "hasBattery" : true,
+    "isCharging" : false,
+    "sourceType" : "AC Power",
+    "valid" : true
+  },
+  "swapUsedBytes" : 2761555968,
+  "thermalState" : "nominal"
+}

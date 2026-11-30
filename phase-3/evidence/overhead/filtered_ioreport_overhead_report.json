@@ -1,0 +1,177 @@
+{
+  "overall_status": "COMPLETE",
+  "baseline_unfiltered_phase2_cpu_1core_pct": 0.6504,
+  "sustained_tests": [
+    {
+      "name": "default_1hz_120s",
+      "status": "COMPLETE",
+      "expected_samples": 120,
+      "samples_captured": 120,
+      "args": [
+        "telemetry",
+        "--interval-ms",
+        "1000",
+        "--samples",
+        "120",
+        "--format",
+        "jsonl"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "wall_seconds": 119.57,
+      "output_bytes": 1083067,
+      "process_rusage_user_s": 0.1372,
+      "process_rusage_sys_s": 0.0374,
+      "process_rusage_cpu_1core_pct": 0.146,
+      "self_reported_cpu_1core_avg_pct": 0.138,
+      "self_reported_cpu_1core_steady_avg_pct": 0.1371,
+      "self_reported_cpu_1core_max_pct": 0.262,
+      "phys_footprint_first_mb": 1.86,
+      "phys_footprint_last_mb": 3.532,
+      "phys_footprint_peak_mb": 3.532,
+      "phys_footprint_delta_after_warmup_mb": 0.188,
+      "rss_last_mb": 12.344,
+      "latency_median_ms": 0.296,
+      "latency_p95_ms": 0.553,
+      "latency_max_ms": 1.696,
+      "missed_deadlines": 0,
+      "thermal_states_observed": [
+        "nominal"
+      ],
+      "power_sources_observed": [],
+      "power_validation_statuses_observed": []
+    },
+    {
+      "name": "experimental_power_filtered_1hz_120s",
+      "status": "COMPLETE",
+      "expected_samples": 120,
+      "samples_captured": 120,
+      "args": [
+        "telemetry",
+        "--experimental-power",
+        "--interval-ms",
+        "1000",
+        "--samples",
+        "120",
+        "--format",
+        "jsonl"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "wall_seconds": 119.166,
+      "output_bytes": 1210851,
+      "process_rusage_user_s": 0.1585,
+      "process_rusage_sys_s": 0.4096,
+      "process_rusage_cpu_1core_pct": 0.4768,
+      "self_reported_cpu_1core_avg_pct": 0.397,
+      "self_reported_cpu_1core_steady_avg_pct": 0.3983,
+      "self_reported_cpu_1core_max_pct": 0.5962,
+      "phys_footprint_first_mb": 4.313,
+      "phys_footprint_last_mb": 5.563,
+      "phys_footprint_peak_mb": 5.563,
+      "phys_footprint_delta_after_warmup_mb": 0.125,
+      "rss_last_mb": 15.109,
+      "latency_median_ms": 2.904,
+      "latency_p95_ms": 4.012,
+      "latency_max_ms": 4.768,
+      "missed_deadlines": 0,
+      "thermal_states_observed": [
+        "nominal"
+      ],
+      "power_sources_observed": [
+        "IOReport.EnergyModel (private; provider=2.0.0-filtered, ch=2 [CPU Energy(mJ),GPU Energy(nJ)]; Reference-cross-validated at idle ONLY on Mac17,2 / macOS 26.7.2 (25G332); active gaming loads uncalibrated)"
+      ],
+      "power_validation_statuses_observed": [
+        "reference_cross_validated_at_idle"
+      ]
+    },
+    {
+      "name": "experimental_power_filtered_250ms_40",
+      "status": "COMPLETE",
+      "expected_samples": 40,
+      "samples_captured": 40,
+      "args": [
+        "telemetry",
+        "--experimental-power",
+        "--interval-ms",
+        "250",
+        "--samples",
+        "40",
+        "--format",
+        "jsonl"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "wall_seconds": 9.877,
+      "output_bytes": 396080,
+      "process_rusage_user_s": 0.0698,
+      "process_rusage_sys_s": 0.1807,
+      "process_rusage_cpu_1core_pct": 2.536,
+      "self_reported_cpu_1core_avg_pct": 1.511,
+      "self_reported_cpu_1core_steady_avg_pct": 1.5264,
+      "self_reported_cpu_1core_max_pct": 2.0173,
+      "phys_footprint_first_mb": 4.391,
+      "phys_footprint_last_mb": 5.563,
+      "phys_footprint_peak_mb": 5.563,
+      "phys_footprint_delta_after_warmup_mb": 0.062,
+      "rss_last_mb": 15.125,
+      "latency_median_ms": 2.921,
+      "latency_p95_ms": 3.581,
+      "latency_max_ms": 3.882,
+      "missed_deadlines": 0,
+      "thermal_states_observed": [
+        "nominal"
+      ],
+      "power_sources_observed": [
+        "IOReport.EnergyModel (private; provider=2.0.0-filtered, ch=2 [CPU Energy(mJ),GPU Energy(nJ)]; Reference-cross-validated at idle ONLY on Mac17,2 / macOS 26.7.2 (25G332); active gaming loads uncalibrated)"
+      ],
+      "power_validation_statuses_observed": [
+        "reference_cross_validated_at_idle"
+      ]
+    },
+    {
+      "name": "experimental_power_filtered_500ms_20",
+      "status": "COMPLETE",
+      "expected_samples": 20,
+      "samples_captured": 20,
+      "args": [
+        "telemetry",
+        "--experimental-power",
+        "--interval-ms",
+        "500",
+        "--samples",
+        "20",
+        "--format",
+        "jsonl"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "wall_seconds": 9.643,
+      "output_bytes": 198247,
+      "process_rusage_user_s": 0.0501,
+      "process_rusage_sys_s": 0.1304,
+      "process_rusage_cpu_1core_pct": 1.872,
+      "self_reported_cpu_1core_avg_pct": 0.787,
+      "self_reported_cpu_1core_steady_avg_pct": 0.8054,
+      "self_reported_cpu_1core_max_pct": 1.0466,
+      "phys_footprint_first_mb": 4.344,
+      "phys_footprint_last_mb": 5.516,
+      "phys_footprint_peak_mb": 5.532,
+      "phys_footprint_delta_after_warmup_mb": 0.047,
+      "rss_last_mb": 15.078,
+      "latency_median_ms": 2.917,
+      "latency_p95_ms": 3.956,
+      "latency_max_ms": 4.085,
+      "missed_deadlines": 0,
+      "thermal_states_observed": [
+        "nominal"
+      ],
+      "power_sources_observed": [
+        "IOReport.EnergyModel (private; provider=2.0.0-filtered, ch=2 [CPU Energy(mJ),GPU Energy(nJ)]; Reference-cross-validated at idle ONLY on Mac17,2 / macOS 26.7.2 (25G332); active gaming loads uncalibrated)"
+      ],
+      "power_validation_statuses_observed": [
+        "reference_cross_validated_at_idle"
+      ]
+    }
+  ]
+}

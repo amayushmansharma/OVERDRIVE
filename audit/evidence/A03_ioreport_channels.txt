@@ -1,0 +1,373 @@
+=== GROUP: Energy Model (dt=1.0097s, channels=169) ===
+  [] ECPU0 | unit='mJ' | simple_val=40
+  [] ECPU1 | unit='mJ' | simple_val=36
+  [] ECPU2 | unit='mJ' | simple_val=20
+  [] ECPU3 | unit='mJ' | simple_val=13
+  [] ECPU4 | unit='mJ' | simple_val=6
+  [] ECPU5 | unit='mJ' | simple_val=5
+  [] PCPU0 | unit='mJ' | simple_val=15
+  [] PCPU1 | unit='mJ' | simple_val=14
+  [] PCPU2 | unit='mJ' | simple_val=12
+  [] PCPU3 | unit='mJ' | simple_val=8
+  [] ECPM | unit='mJ' | simple_val=74
+  [] PCPM | unit='mJ' | simple_val=25
+  [] ECPU0_SRAM | unit='mJ' | simple_val=7
+  [] ECPU1_SRAM | unit='mJ' | simple_val=7
+  [] ECPU2_SRAM | unit='mJ' | simple_val=4
+  [] ECPU3_SRAM | unit='mJ' | simple_val=3
+  [] ECPU4_SRAM | unit='mJ' | simple_val=2
+  [] ECPU5_SRAM | unit='mJ' | simple_val=1
+  [] PCPU0_SRAM | unit='mJ' | simple_val=2
+  [] PCPU1_SRAM | unit='mJ' | simple_val=2
+  [] PCPU2_SRAM | unit='mJ' | simple_val=1
+  [] PCPU3_SRAM | unit='mJ' | simple_val=1
+  [] ECPM_SRAM | unit='mJ' | simple_val=44
+  [] PCPM_SRAM | unit='mJ' | simple_val=6
+  [] ECPU | unit='mJ' | simple_val=262
+  [] PCPU | unit='mJ' | simple_val=87
+  [] CPU Energy | unit='mJ' | simple_val=348
+  [] ECPUDTL00 | unit='mJ' | simple_val=10
+  [] ECPUDTL01 | unit='mJ' | simple_val=8
+  [] ECPUDTL02 | unit='mJ' | simple_val=14
+  [] ECPUDTL03 | unit='mJ' | simple_val=2
+  [] ECPUDTL04 | unit='mJ' | simple_val=1
+  [] ECPUDTL05 | unit='mJ' | simple_val=1
+  [] ECPUDTL06 | unit='mJ' | simple_val=0
+  [] ECPUDTL07 | unit='mJ' | simple_val=5
+  [] ECPUDTL10 | unit='mJ' | simple_val=9
+  [] ECPUDTL11 | unit='mJ' | simple_val=7
+  [] ECPUDTL12 | unit='mJ' | simple_val=14
+  [] ECPUDTL13 | unit='mJ' | simple_val=1
+  [] ECPUDTL14 | unit='mJ' | simple_val=1
+  [] ECPUDTL15 | unit='mJ' | simple_val=1
+  [] ECPUDTL16 | unit='mJ' | simple_val=0
+  [] ECPUDTL17 | unit='mJ' | simple_val=3
+  [] ECPUDTL20 | unit='mJ' | simple_val=7
+  [] ECPUDTL21 | unit='mJ' | simple_val=3
+  [] ECPUDTL22 | unit='mJ' | simple_val=7
+  [] ECPUDTL23 | unit='mJ' | simple_val=2
+  [] ECPUDTL24 | unit='mJ' | simple_val=1
+  [] ECPUDTL25 | unit='mJ' | simple_val=0
+  [] ECPUDTL26 | unit='mJ' | simple_val=0
+  [] ECPUDTL27 | unit='mJ' | simple_val=1
+  [] ECPUDTL30 | unit='mJ' | simple_val=4
+  [] ECPUDTL31 | unit='mJ' | simple_val=2
+  [] ECPUDTL32 | unit='mJ' | simple_val=4
+  [] ECPUDTL33 | unit='mJ' | simple_val=0
+  [] ECPUDTL34 | unit='mJ' | simple_val=0
+  [] ECPUDTL35 | unit='mJ' | simple_val=1
+  [] ECPUDTL36 | unit='mJ' | simple_val=0
+  [] ECPUDTL37 | unit='mJ' | simple_val=1
+  [] ECPUDTL40 | unit='mJ' | simple_val=2
+  [] ECPUDTL41 | unit='mJ' | simple_val=1
+  [] ECPUDTL42 | unit='mJ' | simple_val=2
+  [] ECPUDTL43 | unit='mJ' | simple_val=0
+  [] ECPUDTL44 | unit='mJ' | simple_val=0
+  [] ECPUDTL45 | unit='mJ' | simple_val=1
+  [] ECPUDTL46 | unit='mJ' | simple_val=0
+  [] ECPUDTL47 | unit='mJ' | simple_val=0
+  [] ECPUDTL50 | unit='mJ' | simple_val=1
+  [] ECPUDTL51 | unit='mJ' | simple_val=1
+  [] ECPUDTL52 | unit='mJ' | simple_val=2
+  [] ECPUDTL53 | unit='mJ' | simple_val=0
+  [] ECPUDTL54 | unit='mJ' | simple_val=0
+  [] ECPUDTL55 | unit='mJ' | simple_val=0
+  [] ECPUDTL56 | unit='mJ' | simple_val=0
+  [] ECPUDTL57 | unit='mJ' | simple_val=0
+  [] PCPUDTL00 | unit='mJ' | simple_val=0
+  [] PCPUDTL01 | unit='mJ' | simple_val=0
+  [] PCPUDTL02 | unit='mJ' | simple_val=1
+  [] PCPUDTL03 | unit='mJ' | simple_val=1
+  [] PCPUDTL04 | unit='mJ' | simple_val=2
+  [] PCPUDTL05 | unit='mJ' | simple_val=1
+  [] PCPUDTL06 | unit='mJ' | simple_val=1
+  [] PCPUDTL07 | unit='mJ' | simple_val=1
+  [] PCPUDTL08 | unit='mJ' | simple_val=1
+  [] PCPUDTL09 | unit='mJ' | simple_val=1
+  [] PCPUDTL0a | unit='mJ' | simple_val=1
+  [] PCPUDTL0b | unit='mJ' | simple_val=2
+  [] PCPUDTL0c | unit='mJ' | simple_val=0
+  [] PCPUDTL0d | unit='mJ' | simple_val=0
+  [] PCPUDTL0e | unit='mJ' | simple_val=0
+  [] PCPUDTL0f | unit='mJ' | simple_val=0
+  [] PCPUDTL010 | unit='mJ' | simple_val=2
+  [] PCPUDTL011 | unit='mJ' | simple_val=0
+  [] PCPUDTL012 | unit='mJ' | simple_val=0
+  [] PCPUDTL10 | unit='mJ' | simple_val=0
+  [] PCPUDTL11 | unit='mJ' | simple_val=0
+  [] PCPUDTL12 | unit='mJ' | simple_val=1
+  [] PCPUDTL13 | unit='mJ' | simple_val=1
+  [] PCPUDTL14 | unit='mJ' | simple_val=1
+  [] PCPUDTL15 | unit='mJ' | simple_val=1
+  [] PCPUDTL16 | unit='mJ' | simple_val=0
+  [] PCPUDTL17 | unit='mJ' | simple_val=0
+  [] PCPUDTL18 | unit='mJ' | simple_val=1
+  [] PCPUDTL19 | unit='mJ' | simple_val=0
+  [] PCPUDTL1a | unit='mJ' | simple_val=0
+  [] PCPUDTL1b | unit='mJ' | simple_val=1
+  [] PCPUDTL1c | unit='mJ' | simple_val=0
+  [] PCPUDTL1d | unit='mJ' | simple_val=0
+  [] PCPUDTL1e | unit='mJ' | simple_val=0
+  [] PCPUDTL1f | unit='mJ' | simple_val=0
+  [] PCPUDTL110 | unit='mJ' | simple_val=2
+  [] PCPUDTL111 | unit='mJ' | simple_val=0
+  [] PCPUDTL112 | unit='mJ' | simple_val=4
+  [] PCPUDTL20 | unit='mJ' | simple_val=0
+  [] PCPUDTL21 | unit='mJ' | simple_val=1
+  [] PCPUDTL22 | unit='mJ' | simple_val=1
+  [] PCPUDTL23 | unit='mJ' | simple_val=0
+  [] PCPUDTL24 | unit='mJ' | simple_val=1
+  [] PCPUDTL25 | unit='mJ' | simple_val=1
+  [] PCPUDTL26 | unit='mJ' | simple_val=1
+  [] PCPUDTL27 | unit='mJ' | simple_val=1
+  [] PCPUDTL28 | unit='mJ' | simple_val=1
+  [] PCPUDTL29 | unit='mJ' | simple_val=1
+  [] PCPUDTL2a | unit='mJ' | simple_val=0
+  [] PCPUDTL2b | unit='mJ' | simple_val=2
+  [] PCPUDTL2c | unit='mJ' | simple_val=0
+  [] PCPUDTL2d | unit='mJ' | simple_val=0
+  [] PCPUDTL2e | unit='mJ' | simple_val=0
+  [] PCPUDTL2f | unit='mJ' | simple_val=0
+  [] PCPUDTL210 | unit='mJ' | simple_val=2
+  [] PCPUDTL211 | unit='mJ' | simple_val=0
+  [] PCPUDTL212 | unit='mJ' | simple_val=1
+  [] PCPUDTL30 | unit='mJ' | simple_val=1
+  [] PCPUDTL31 | unit='mJ' | simple_val=0
+  [] PCPUDTL32 | unit='mJ' | simple_val=2
+  [] PCPUDTL33 | unit='mJ' | simple_val=1
+  [] PCPUDTL34 | unit='mJ' | simple_val=1
+  [] PCPUDTL35 | unit='mJ' | simple_val=0
+  [] PCPUDTL36 | unit='mJ' | simple_val=1
+  [] PCPUDTL37 | unit='mJ' | simple_val=0
+  [] PCPUDTL38 | unit='mJ' | simple_val=1
+  [] PCPUDTL39 | unit='mJ' | simple_val=0
+  [] PCPUDTL3a | unit='mJ' | simple_val=0
+  [] PCPUDTL3b | unit='mJ' | simple_val=1
+  [] PCPUDTL3c | unit='mJ' | simple_val=0
+  [] PCPUDTL3d | unit='mJ' | simple_val=0
+  [] PCPUDTL3e | unit='mJ' | simple_val=0
+  [] PCPUDTL3f | unit='mJ' | simple_val=0
+  [] PCPUDTL310 | unit='mJ' | simple_val=1
+  [] PCPUDTL311 | unit='mJ' | simple_val=0
+  [] PCPUDTL312 | unit='mJ' | simple_val=0
+  [] GPU | unit='mJ' | simple_val=651
+  [] ANE | unit='mJ' | simple_val=0
+  [] ISP | unit='mJ' | simple_val=2
+  [] AVE | unit='mJ' | simple_val=0
+  [] MSR | unit='mJ' | simple_val=0
+  [] AMCC | unit='mJ' | simple_val=62
+  [] DCS | unit='mJ' | simple_val=158
+  [] DRAM | unit='mJ' | simple_val=538
+  [] DISP | unit='mJ' | simple_val=124
+  [] DISPEXT | unit='mJ' | simple_val=1
+  [] VDEC | unit='mJ' | simple_val=0
+  [] SOC_AON | unit='mJ' | simple_val=1
+  [] PCIe Port 0 Energy | unit='uJ' | simple_val=0
+  [] PCIe Port 2 Energy | unit='uJ' | simple_val=0
+  [] apciec3 Energy | unit='uJ' | simple_val=0
+  [] apciec1 Energy | unit='uJ' | simple_val=0
+  [] apciec0 Energy | unit='uJ' | simple_val=0
+  [] GPU Energy | unit='nJ' | simple_val=652767125
+=== GROUP: CPU Stats (dt=1.0076s, channels=72) ===
+  [CPU Complex Voltage States] ECPU | unit='24Mticks' | states(8): V0=8464836, V1=4142180, V2=9400148, V3=628066, V4=359672, V5=384627, V6=0, V7=781754
+  [CPU Core Performance States] ECPU0 | unit='24Mticks' | states(9): IDLE=13490713, V0P7=3580396, V1P6=1968756, V2P5=3900584, V3P4=344323, V4P3=250230, V5P2=222489, V6P1=0, V7P0=404119
+  [CPU Core Performance States] ECPU1 | unit='24Mticks' | states(9): IDLE=13859357, V0P7=3354241, V1P6=1813626, V2P5=3804189, V3P4=402774, V4P3=228143, V5P2=240724, V6P1=0, V7P0=458556
+  [CPU Core Performance States] ECPU2 | unit='24Mticks' | states(9): IDLE=18627122, V0P7=2373534, V1P6=888931, V2P5=1652108, V3P4=261836, V4P3=118056, V5P2=95204, V6P1=0, V7P0=144819
+  [CPU Core Performance States] ECPU3 | unit='24Mticks' | states(9): IDLE=20260760, V0P7=1519799, V1P6=743359, V2P5=1089718, V3P4=232101, V4P3=117607, V5P2=78623, V6P1=0, V7P0=119643
+  [CPU Core Performance States] ECPU4 | unit='24Mticks' | states(9): IDLE=22019980, V0P7=859910, V1P6=392444, V2P5=623814, V3P4=91865, V4P3=50047, V5P2=98324, V6P1=0, V7P0=25226
+  [CPU Core Performance States] ECPU5 | unit='24Mticks' | states(9): IDLE=22750059, V0P7=560570, V1P6=289379, V2P5=414066, V3P4=58435, V4P3=30742, V5P2=47102, V6P1=0, V7P0=11257
+  [CPU Complex Voltage State Time] ECPM v2 | unit='us' | simple_val=241755
+  [CPU Complex Voltage State Time] ECPM v2 idle | unit='us' | simple_val=109887
+  [CPU Complex Voltage State Time] ECPM v3 | unit='us' | simple_val=143530
+  [CPU Complex Voltage State Time] ECPM v3 idle | unit='us' | simple_val=29088
+  [CPU Complex Voltage State Time] ECPM v4 | unit='us' | simple_val=321026
+  [CPU Complex Voltage State Time] ECPM v4 idle | unit='us' | simple_val=72440
+  [CPU Complex Voltage State Time] ECPM v5 | unit='us' | simple_val=26042
+  [CPU Complex Voltage State Time] ECPM v5 idle | unit='us' | simple_val=188
+  [CPU Complex Voltage State Time] ECPM v6 | unit='us' | simple_val=14490
+  [CPU Complex Voltage State Time] ECPM v6 idle | unit='us' | simple_val=500
+  [CPU Complex Voltage State Time] ECPM v7 | unit='us' | simple_val=15180
+  [CPU Complex Voltage State Time] ECPM v7 idle | unit='us' | simple_val=898
+  [CPU Complex Voltage State Time] ECPM v8 | unit='us' | simple_val=3209
+  [CPU Complex Voltage State Time] ECPM v8 idle | unit='us' | simple_val=0
+  [CPU Complex Voltage State Time] ECPM v9 | unit='us' | simple_val=29364
+  [CPU Complex Voltage State Time] ECPM v9 idle | unit='us' | simple_val=228
+  [CPU Complex Voltage States] PCPU | unit='24Mticks' | states(19): V0=22462282, V1=112932, V2=422151, V3=149279, V4=233271, V5=120003, V6=129971, V7=61622, V8=141306, V9=57790, V10=31622, V11=84558, ...(+7)
+  [CPU Core Performance States] PCPU0 | unit='24Mticks' | states(20): IDLE=23887930, V0P18=23210, V1P17=1916, V2P16=62001, V3P15=22580, V4P14=29992, V5P13=19047, V6P12=8788, V7P11=19098, V8P10=29893, V9P9=8418, V10P8=0, ...(+8)
+  [CPU Core Performance States] PCPU1 | unit='24Mticks' | states(20): IDLE=23910312, V0P18=33701, V1P17=1167, V2P16=71930, V3P15=31504, V4P14=29453, V5P13=17913, V6P12=14642, V7P11=14307, V8P10=14815, V9P9=4703, V10P8=0, ...(+8)
+  [CPU Core Performance States] PCPU2 | unit='24Mticks' | states(20): IDLE=23882203, V0P18=43793, V1P17=0, V2P16=87632, V3P15=28301, V4P14=30249, V5P13=20220, V6P12=9307, V7P11=18019, V8P10=19503, V9P9=4118, V10P8=0, ...(+8)
+  [CPU Core Performance States] PCPU3 | unit='24Mticks' | states(20): IDLE=23985679, V0P18=9070, V1P17=4703, V2P16=39518, V3P15=24938, V4P14=17425, V5P13=18638, V6P12=5781, V7P11=17187, V8P10=9722, V9P9=5868, V10P8=805, ...(+8)
+  [CPU Complex Voltage State Time] PCPM v2 | unit='us' | simple_val=252222
+  [CPU Complex Voltage State Time] PCPM v2 idle | unit='us' | simple_val=685495
+  [CPU Complex Voltage State Time] PCPM v3 | unit='us' | simple_val=1500
+  [CPU Complex Voltage State Time] PCPM v3 idle | unit='us' | simple_val=3217
+  [CPU Complex Voltage State Time] PCPM v4 | unit='us' | simple_val=9942
+  [CPU Complex Voltage State Time] PCPM v4 idle | unit='us' | simple_val=7663
+  [CPU Complex Voltage State Time] PCPM v5 | unit='us' | simple_val=3692
+  [CPU Complex Voltage State Time] PCPM v5 idle | unit='us' | simple_val=2548
+  [CPU Complex Voltage State Time] PCPM v6 | unit='us' | simple_val=4836
+  [CPU Complex Voltage State Time] PCPM v6 idle | unit='us' | simple_val=4971
+  [CPU Complex Voltage State Time] PCPM v7 | unit='us' | simple_val=2950
+  [CPU Complex Voltage State Time] PCPM v7 idle | unit='us' | simple_val=2069
+  [CPU Complex Voltage State Time] PCPM v8 | unit='us' | simple_val=2449
+  [CPU Complex Voltage State Time] PCPM v8 idle | unit='us' | simple_val=3050
+  [CPU Complex Voltage State Time] PCPM v9 | unit='us' | simple_val=1946
+  [CPU Complex Voltage State Time] PCPM v9 idle | unit='us' | simple_val=634
+  [CPU Complex Voltage State Time] PCPM v10 | unit='us' | simple_val=3196
+  [CPU Complex Voltage State Time] PCPM v10 idle | unit='us' | simple_val=2743
+  [CPU Complex Voltage State Time] PCPM v11 | unit='us' | simple_val=1410
+  [CPU Complex Voltage State Time] PCPM v11 idle | unit='us' | simple_val=996
+  [CPU Complex Voltage State Time] PCPM v12 | unit='us' | simple_val=622
+  [CPU Complex Voltage State Time] PCPM v12 idle | unit='us' | simple_val=735
+  [CPU Complex Voltage State Time] PCPM v13 | unit='us' | simple_val=2413
+  [CPU Complex Voltage State Time] PCPM v13 idle | unit='us' | simple_val=1088
+  [CPU Complex Voltage State Time] PCPM v14 | unit='us' | simple_val=0
+  [CPU Complex Voltage State Time] PCPM v14 idle | unit='us' | simple_val=0
+  [CPU Complex Voltage State Time] PCPM v15 | unit='us' | simple_val=392
+  [CPU Complex Voltage State Time] PCPM v15 idle | unit='us' | simple_val=0
+  [CPU Complex Voltage State Time] PCPM v16 | unit='us' | simple_val=119
+  [CPU Complex Voltage State Time] PCPM v16 idle | unit='us' | simple_val=0
+  [CPU Complex Voltage State Time] PCPM v17 | unit='us' | simple_val=0
+  [CPU Complex Voltage State Time] PCPM v17 idle | unit='us' | simple_val=0
+  [CPU Complex Voltage State Time] PCPM v18 | unit='us' | simple_val=3575
+  [CPU Complex Voltage State Time] PCPM v18 idle | unit='us' | simple_val=474
+  [CPU Complex Voltage State Time] PCPM v19 | unit='us' | simple_val=0
+  [CPU Complex Voltage State Time] PCPM v19 idle | unit='us' | simple_val=0
+  [CPU Complex Voltage State Time] PCPM v20 | unit='us' | simple_val=298
+  [CPU Complex Voltage State Time] PCPM v20 idle | unit='us' | simple_val=911
+  [CPU Complex Performance States] ECPU | unit='24Mticks' | states(9): IDLE=7075670, V0P7=5193455, V1P6=3269839, V2P5=6557340, V3P4=622067, V4P3=346103, V5P2=361774, V6P1=0, V7P0=735030
+  [CPU Complex Performance States] ECPM | unit='24Mticks' | states(9): IDLE=5117455, V0P7=5802114, V1P6=3444705, V2P5=7704639, V3P4=625004, V4P3=347762, V5P2=364320, V6P1=77001, V7P0=704743
+  [CPU Complex Performance States] ECPM_IDLE | unit='24Mticks' | states(9): NON_IDLE=19070288, V0P7=2637292, V1P6=698107, V2P5=1738547, V3P4=4496, V4P3=11998, V5P2=21547, V6P1=0, V7P0=5468
+  [CPU Complex Performance States] PCPU | unit='24Mticks' | states(20): IDLE=23643558, V0P18=70123, V1P17=7012, V2P16=142341, V3P15=47812, V4P14=47347, V5P13=35643, V6P12=18169, V7P11=31874, V8P10=42475, V9P9=10759, V10P8=805, ...(+8)
+  [CPU Complex Performance States] PCPM | unit='24Mticks' | states(20): IDLE=17198235, V0P18=6053328, V1P17=35999, V2P16=238606, V3P15=88620, V4P14=116061, V5P13=70806, V6P12=58756, V7P11=46706, V8P10=76700, V9P9=33838, V10P8=14921, ...(+8)
+  [CPU Complex Performance States] PCPM_IDLE | unit='24Mticks' | states(20): NON_IDLE=6997494, V0P18=16451887, V1P17=77215, V2P16=183909, V3P15=61148, V4P14=119292, V5P13=49648, V6P12=73180, V7P11=15220, V8P10=65835, V9P9=23895, V10P8=17655, ...(+8)
+=== GROUP: GPU Stats (dt=1.0070s, channels=128) ===
+  [Power Zone Filters] GPU Power Zone Filter 0 | unit='events' | simple_val=0
+  [Power Zone Filters] GPU Power Zone Filter 1 | unit='events' | simple_val=0
+  [Power Zone Filters] GPU Power Zone Filter 2 | unit='events' | simple_val=0
+  [Power Zone Filters] GPU Power Zone Filter 3 | unit='events' | simple_val=0
+  [Power Zone Filters] GPU Power Zone Filter 4 | unit='events' | simple_val=0
+  [Power Zone Filters] GPU Power Filter | unit='events' | simple_val=0
+  [GPU Performance States] GPUPH | unit='24Mticks' | states(16): OFF=3258054, P1=17425648, P2=1138568, P3=2333165, P4=0, P5=0, P6=0, P7=0, P8=0, P9=0, P10=0, P11=0, ...(+4)
+  [AFR Performance States] AFRSTATE | unit='24Mticks' | states(16): OFF=24155435, P1=0, P2=0, P3=0, P4=0, P5=0, P6=0, P7=0, P8=0, P9=0, P10=0, P11=0, ...(+4)
+  [GPU Boost Controller Performance States] BSTGPUPH | unit='24Mticks' | states(16): OFF=0, P1=17291055, P2=1164048, P3=2442278, P4=0, P5=0, P6=0, P7=0, P8=0, P9=0, P10=0, P11=0, ...(+4)
+  [Fender State] FENDER | unit='24Mticks' | states(2): OFF=0, ON=24158650
+  [DVD Request States] GPUDVDH | unit='24Mticks' | states(11): 0-9%=0, 10-19%=0, 20-29%=0, 30-39%=0, 40-49%=0, 50-59%=0, 60-69%=0, 70-79%=0, 80-89%=0, 90-99%=0, 100%=24159601
+  [CLTM-induced GPU Performance States] GPU_CLTM | unit='24Mticks' | states(17): OFF=0, P1=0, P2=0, P3=0, P4=0, P5=0, P6=0, P7=0, P8=0, P9=0, P10=0, P11=0, ...(+5)
+  [Active Time Histogram] GPU Active Time | unit='24Mticks' | simple_val=-9223372036854775808
+  [Idle Time Histogram] GPU Idle Time | unit='24Mticks' | simple_val=-9223372036854775808
+  [Fender Active Time Histogram] Fender Active Time | unit='24Mticks' | simple_val=-9223372036854775808
+  [Fender Idle Time Histogram] Fender Idle Time | unit='24Mticks' | simple_val=-9223372036854775808
+  [UV Warn State] UVWarn Instances | unit='events' | simple_val=0
+  [UV Warn State] UVWarn Active | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 0 (<100us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 1 (<200us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 2 (<300us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 3 (<400us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 4 (<500us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 5 (<1000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 6 (<2000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 7 (<4000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 8 (<10000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 9 (<20000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket 10 (<40000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] TA CtxSwitch Latency Histogram Bucket Max (>=40000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 0 (<100us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 1 (<200us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 2 (<300us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 3 (<400us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 4 (<500us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 5 (<1000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 6 (<2000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 7 (<4000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 8 (<10000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 9 (<20000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket 10 (<40000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] 3D CtxSwitch Latency Histogram Bucket Max (>=40000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 0 (<100us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 1 (<200us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 2 (<300us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 3 (<400us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 4 (<500us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 5 (<1000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 6 (<2000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 7 (<4000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 8 (<10000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 9 (<20000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket 10 (<40000us) | unit='events' | simple_val=0
+  [Context Switch Latencies] CL CtxSwitch Latency Histogram Bucket Max (>=40000us) | unit='events' | simple_val=0
+  [Issue Counts] Total Restarts | unit='events' | simple_val=0
+  [Issue Counts] Unknown Restarts | unit='events' | simple_val=0
+  [Issue Counts] mediaserverd Restarts | unit='events' | simple_val=0
+  [Issue Counts] 36223 | unit='events' | simple_val=0
+  [Issue Counts] 41819 | unit='events' | simple_val=0
+  [Issue Counts] 42822 | unit='events' | simple_val=0
+  [Issue Counts] DM Kill Count | unit='events' | simple_val=0
+  [Issue Counts] GTP Kill Count | unit='events' | simple_val=0
+  [Issue Counts] FRG Kill Count | unit='events' | simple_val=0
+  [Issue Counts] CDM Kill Count | unit='events' | simple_val=0
+  [Issue Counts] Memless Render Failed | unit='events' | simple_val=0
+  [vChannel Selection] GTP Single | unit='events' | simple_val=0
+  [vChannel Selection] GTP Dependent | unit='events' | simple_val=488
+  [vChannel Selection] GTP Idle | unit='events' | simple_val=498
+  [vChannel Selection] GTP Alloc New | unit='events' | simple_val=0
+  [vChannel Selection] GTP Round robin | unit='events' | simple_val=185
+  [vChannel Selection] FRG Single | unit='events' | simple_val=0
+  [vChannel Selection] FRG Dependent | unit='events' | simple_val=488
+  [vChannel Selection] FRG Idle | unit='events' | simple_val=498
+  [vChannel Selection] FRG Alloc New | unit='events' | simple_val=0
+  [vChannel Selection] FRG Round robin | unit='events' | simple_val=185
+  [vChannel Selection] CDM Single | unit='events' | simple_val=0
+  [vChannel Selection] CDM Dependent | unit='events' | simple_val=0
+  [vChannel Selection] CDM Idle | unit='events' | simple_val=1
+  [vChannel Selection] CDM Alloc New | unit='events' | simple_val=0
+  [vChannel Selection] CDM Round robin | unit='events' | simple_val=0
+  [GTP vChannel Usage] Channel 0 | unit='events' | simple_val=685
+  [GTP vChannel Usage] Channel 1 | unit='events' | simple_val=486
+  [GTP vChannel Usage] Channel 2 | unit='events' | simple_val=0
+  [GTP vChannel Usage] Channel 3 | unit='events' | simple_val=0
+  [GTP vChannel Usage] Invalid | unit='events' | simple_val=0
+  [FRG vChannel Usage] Channel 0 | unit='events' | simple_val=685
+  [FRG vChannel Usage] Channel 1 | unit='events' | simple_val=486
+  [FRG vChannel Usage] Channel 2 | unit='events' | simple_val=0
+  [FRG vChannel Usage] Channel 3 | unit='events' | simple_val=0
+  [FRG vChannel Usage] Invalid | unit='events' | simple_val=0
+  [CDM vChannel Usage] Channel 0 | unit='events' | simple_val=1
+  [CDM vChannel Usage] Channel 1 | unit='events' | simple_val=0
+  [CDM vChannel Usage] Channel 2 | unit='events' | simple_val=0
+  [CDM vChannel Usage] Channel 3 | unit='events' | simple_val=0
+  [CDM vChannel Usage] Invalid | unit='events' | simple_val=0
+  [UMA Pool Memory Usage] Total Number of UMA Pages | unit='' | simple_val=0
+  [UMA Pool Memory Usage] Total Number of UMA Pools | unit='' | simple_val=0
+  [UMA Pool Memory Usage] Total memory of UMA HW Pools | unit='' | simple_val=0
+  [UMA Pool Memory Usage] Total memory of Backup Lists | unit='' | simple_val=0
+  [UMA Pool Memory Usage] Shaders with only Ideal exceeding HW Max | unit='' | simple_val=0
+  [UMA Pool Memory Usage] Shaders with only Min exceeding HW Max | unit='' | simple_val=0
+  [UMA Pool Memory Usage] Shaders with both Min and Ideal exceeding HW Max | unit='' | simple_val=0
+  [UMA Allocation Size Stats] Min of Minimum UMA Allocation Size | unit='' | simple_val=0
+  [UMA Allocation Size Stats] Max of Minimum UMA Allocation Size | unit='' | simple_val=0
+  [UMA Allocation Size Stats] Avg of Minimum UMA Allocation Size | unit='' | simple_val=0
+  [UMA Allocation Size Stats] Min of Ideal UMA Allocation Size | unit='' | simple_val=0
+  [UMA Allocation Size Stats] Max of Ideal UMA Allocation Size | unit='' | simple_val=0
+  [UMA Allocation Size Stats] Avg of Ideal UMA Allocation Size | unit='' | simple_val=0
+  [UMA Allocation Size Stats] Total submissions | unit='' | simple_val=2343
+  [UMA Metric Reserved Pages Histogram] UMA HW Reserved Pages Distribution | unit='' | simple_val=-9223372036854775808
+  [UMA Metric Mapped Pages Histogram] UMA HW Mapped Pages Distribution | unit='' | simple_val=-9223372036854775808
+  [GPU Discrete Power Zone Residency] PZRSDNCY | unit='24Mticks' | states(7): NO_ZONE=24155435, SLOWCLTM=0, ZONE0=0, ZONE1=0, ZONE2=0, ZONE3=0, ZONE4=0
+  [GPU Power Controller States] PWRCTRL | unit='24Mticks' | states(20): IDLE_OFF=3258054, PERF=20825642, POWER=0, PWR_ZONE=0, FAST_DIE=0, UT=0, PRFLIMIT=0, PPMLIMIT=0, CLTMLIMI=0, PPMTARGE=0, DEADLINE=0, DEADAWAR=0, ...(+8)
+  [AFR Power Controller States] AFRCTRL | unit='24Mticks' | states(20): IDLE_OFF=0, PERF=24155435, POWER=0, PWR_ZONE=0, FAST_DIE=0, UT=0, PRFLIMIT=0, PPMLIMIT=0, CLTMLIMI=0, PPMTARGE=0, DEADLINE=0, DEADAWAR=0, ...(+8)
+  [PMU Loop Lost Performance Reason Code States] PMU_RC | unit='24Mticks' | states(24): NONE=24178453, GPU0_TH=0, GPU1_TH=0, GPU2_TH=0, GPU3_TH=0, GPU4_TH=0, GPU5_TH=0, GPU6_TH=0, GPU7_TH=0, AFR0_TH=0, AFR1_TH=0, GPU0_EMT=0, ...(+12)
+  [PPM Target as % of Max GPU Power] GPU_PPM | unit='24Mticks' | states(11): 0-9%=0, 10-19%=0, 20-29%=0, 30-39%=0, 40-49%=0, 50-59%=0, 60-69%=0, 70-79%=0, 80-89%=0, 90-99%=0, 100%=24161253
+  [UT Engagement centi-% Histogram] GPU UT Engagement centi-% | unit='' | simple_val=-9223372036854775808
+  [Spill Buffer Usage Histogram] Spill Buffer Usage | unit='KiB' | simple_val=-9223372036854775808
+  [Spill Buffer Metadata Usage Histogram] Spill Buffer Metadata Usage | unit='KiB' | simple_val=-9223372036854775808
+  [Spill Buffer Metadata Unused Blocks Per Task Histogram] Spill Buffer Unused Blocks per Task | unit='' | simple_val=-9223372036854775808
+  [GPU Throttler Counters] Throttle Counter HWPI  | unit='' | simple_val=0
+  [GPU Throttler Counters] Throttle Counter DPE   | unit='' | simple_val=0
+  [GPU Throttler Counters] Throttle Counter Misc  | unit='' | simple_val=0
+  [GPU Throttler Counters] Throttle Counter IVDM  | unit='' | simple_val=0
+  [GPU Throttler Counters] Throttle Counter Total | unit='' | simple_val=0
+  [GPU Throttler Counters] IVDM: Min Active Throttle Percent | unit='' | simple_val=0
+  [GPU Throttler Counters] IVDM: Max Throttle Percent        | unit='' | simple_val=0
+  [8e9b50cd04211f53196f] <unknown> | unit='24Mticks' | states(36): =0, =0, =0, =0, =0, =0, =0, =0, =0, =24158650, =0, =0, ...(+24)
+EXIT=0

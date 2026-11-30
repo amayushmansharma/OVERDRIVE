@@ -1,0 +1,16 @@
+test_constant_frame_times (__main__.TestBenchmarkParserSynthetic.test_constant_frame_times) ... ok
+test_duplicate_or_out_of_order_index (__main__.TestBenchmarkParserSynthetic.test_duplicate_or_out_of_order_index) ... ok
+test_empty_file (__main__.TestBenchmarkParserSynthetic.test_empty_file) ... ok
+test_insufficient_samples (__main__.TestBenchmarkParserSynthetic.test_insufficient_samples) ... ok
+test_invalid_numbers (__main__.TestBenchmarkParserSynthetic.test_invalid_numbers) ... ok
+test_missing_columns (__main__.TestBenchmarkParserSynthetic.test_missing_columns) ... ok
+test_negative_zero_nan_inf (__main__.TestBenchmarkParserSynthetic.test_negative_zero_nan_inf) ... ok
+test_summary_json_errors (__main__.TestBenchmarkParserSynthetic.test_summary_json_errors) ... ok
+test_truncated_file (__main__.TestBenchmarkParserSynthetic.test_truncated_file) ... ok
+test_variable_frame_times_and_percentiles (__main__.TestBenchmarkParserSynthetic.test_variable_frame_times_and_percentiles) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+OK
+EXIT=0

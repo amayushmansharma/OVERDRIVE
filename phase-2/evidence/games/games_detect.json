@@ -1,0 +1,19 @@
+{
+  "results" : [
+    {
+      "bundle_identifier" : "com.cdprojektred.cyberpunk",
+      "confidence" : "high",
+      "detection_source" : "NSWorkspace",
+      "display_name" : "Cyberpunk 2077",
+      "game_id" : "cyberpunk2077",
+      "installed_app_path" : "/Applications/Cyberpunk2077.app",
+      "note" : "Game bundle is installed on disk but not currently running.",
+      "reasons" : [
+        "application_bundle_installed",
+        "no_matching_running_process"
+      ],
+      "status" : "installed_not_running"
+    }
+  ],
+  "schema_version" : "1.0.0"
+}

@@ -1,0 +1,8 @@
+# 13 — Open-Source Implementation Audit
+
+| Project | Official Repo URL | License | Key Files / Symbols Inspected | Technical Behavior & API Classification | Limitations & Licensing Implications |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`macmon`** | `https://github.com/vladkens/macmon` | **MIT** | `src/ioreport.rs` / `src/metrics.rs`: `IOReportCopyChannelsInGroup`, `IOReportMergeChannels`, `IOReportCreateSubscription`, `IOReportCreateSamplesDelta` | **Private API (`libIOReport.dylib`)** + `IOHIDEventSystemClient` for sudoless M-series power/residency/temp | MIT allows architectural reference; `IOReport` channel names/units vary across M1–M5 and require explicit unit checking (`A03`). |
+| **`Stats`** | `https://github.com/exelban/stats` | **MIT** | `Modules/Sensors/readers.swift`: `IOHIDEventSystemClientCreate`, `IOHIDEventSystemClientSetMatching` (`0xFF00`/`5`), `AppleSMC` (`FNum`, `F0Ac`) | **Public (`host_statistics64`) + Private (`IOHID`, `AppleSMC`, `IOReport`)** | MIT compatible; `Stats` relies on community-maintained per-chip SMC/HID sensor tables that frequently break on new M-series chips (`A04`). |
+| **`asitop`** | `https://github.com/tlkh/asitop` | **MIT** | `asitop/utils.py`, `asitop/parsers.py`: spawns `sudo powermetrics --format plist` and parses `\x00`-delimited plists via `plistlib` | **Privileged CLI wrapper (`sudo powermetrics`)** | Requires root and subprocess polling; proves why native C/Swift `IOReport` (when calibrated) is lower-overhead, though `powermetrics` remains the calibration gold standard. |
+| **`Whisky`** | `https://github.com/Whisky-App/Whisky` | **GPL-3.0** | Archived April 2025 | Wine + D3DMetal GUI | **GPL-3.0 copyleft** — do not copy code into MIT/Apache OVERDRIVE. |

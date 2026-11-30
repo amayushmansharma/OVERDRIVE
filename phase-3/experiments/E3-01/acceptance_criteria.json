@@ -1,0 +1,52 @@
+{
+  "experiment_id": "E3-01",
+  "frozen_before_trial": "E3-01_active_3d_r2",
+  "frozen_at_utc": "2026-11-30T14:30:00Z",
+  "preconditions": {
+    "ac_power_required": true,
+    "low_power_mode": 0,
+    "initial_thermal_state": "nominal",
+    "config_immutable_sha256_match": true,
+    "benchmark_artifact_completeness": "complete_verified",
+    "timestamp_anchor_valid": true,
+    "min_shared_valid_coverage_fraction": 0.90,
+    "min_benchmark_window_coverage_fraction": 0.85,
+    "min_active_gpu_windows": 10,
+    "min_benchmark_duration_s": 20.0
+  },
+  "energy_integration_policy": {
+    "ioreport": "direct_counter_delta_w_times_actual_interval_s",
+    "powermetrics": "processor_domain_power_times_actual_elapsed_s_or_energy_delta",
+    "trapezoidal_forbidden_on_interval_averages": true
+  },
+  "per_domain_verdict_thresholds_on_benchmark_window": {
+    "CROSS_VALIDATED_ON_TESTED_CYBERPUNK_LOAD": {
+      "max_abs_integrated_energy_discrepancy_pct": 5.0,
+      "max_median_abs_relative_error_pct": 5.0,
+      "max_p95_abs_relative_error_pct": 10.0,
+      "notes": "Requires verified equal valid coverage >=90%, valid timestamp anchor, and complete_verified benchmark artifact."
+    },
+    "PARTIALLY_AGREES_WITH_BIAS_OR_VARIANCE": {
+      "max_abs_integrated_energy_discrepancy_pct": 10.0,
+      "max_median_abs_relative_error_pct": 10.0
+    },
+    "DIVERGENT_UNVALIDATED_AT_ACTIVE_LOAD": {
+      "condition": "Exceeds 10.0% integrated energy discrepancy OR exceeds 10.0% median abs relative error inside verified benchmark window."
+    }
+  },
+  "metrics_required_in_report": [
+    "mean_w",
+    "median_w",
+    "min_w",
+    "max_w",
+    "mae_w",
+    "rmse_w",
+    "signed_bias_w",
+    "median_abs_rel_err_pct",
+    "p95_abs_rel_err_pct",
+    "max_abs_rel_err_pct",
+    "integrated_energy_discrepancy_pct",
+    "valid_coverage_pct_per_domain",
+    "anchor_sensitivity_lower_upper_bounds"
+  ]
+}

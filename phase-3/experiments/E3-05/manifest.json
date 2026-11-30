@@ -1,0 +1,53 @@
+{
+  "experiment_id": "E3-05",
+  "title": "Thermal Soak & Back-to-Back Sustained Stability Characterization",
+  "category": "quality_or_thermal_time_series",
+  "hypothesis": "Continuous back-to-back Cyberpunk 2077 runs trigger thermal state elevation and increase tail latency (p99, >2x median spikes) once SoC heatsink saturates.",
+  "null_hypothesis": "Apple M5 sustains identical frame-time distributions across continuous thermal soak without measurable throttling.",
+  "status": "DEFERRED",
+  "requires_sudo": false,
+  "requires_user_approval": true,
+  "approval_scope": "Continuous back-to-back benchmark soak (up to 15-20 min) with live telemetry + thermal monitoring and post-soak cooldown recovery curve.",
+  "target_game_id": "cyberpunk2077",
+  "fixed_controls": {
+    "host_model": "Mac17,2",
+    "chip": "Apple M5 (10 CPU cores, 10 GPU cores, 16 GB Unified Memory)",
+    "os_build": "25G332",
+    "ac_power_required": true,
+    "low_power_mode": false,
+    "thermal_gate_start_state": 0,
+    "display_target": "Built-in Liquid Retina XDR Display",
+    "config_integrity_check": "Pre and post canonical_settings_sha256 must match exactly",
+    "graphics_settings": "Locked identical across entire soak"
+  },
+  "independent_variable": {
+    "name": "cumulative_load_time_min",
+    "levels": [
+      "cold_t0",
+      "soak_t5",
+      "soak_t10",
+      "soak_t15"
+    ]
+  },
+  "dependent_variables": [
+    "avg_fps",
+    "p99_frame_time_ms",
+    "one_pct_low_fps",
+    "thermal.state",
+    "cpu.utilization.system",
+    "power_if_calibrated_w"
+  ],
+  "planned_conditions": [
+    {
+      "label": "continuous_soak_series"
+    }
+  ],
+  "replicates_per_condition": 1,
+  "cooldown_seconds": 300,
+  "thermal_gate_max_state": 0,
+  "ac_power_required": true,
+  "artifacts_root": "/Users/ayushmansharma/Downloads/FPS/OVERDRIVE/phase-3/experiments/E3-05",
+  "notes": [
+    "Determines empirically required cooldown duration for all multi-arm comparisons."
+  ]
+}

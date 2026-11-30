@@ -1,0 +1,20 @@
+{
+  "elapsed_seconds" : 10.56754975,
+  "experimental_power_enabled" : false,
+  "host_model" : "Mac17,2",
+  "interval_ms" : 1000,
+  "measured_at_utc" : "2026-11-30T17:17:46.788Z",
+  "missed_deadlines" : 0,
+  "os_build" : "25G332",
+  "sample_count" : 10,
+  "sampling_duration_ms_max" : 0.40854200000000002,
+  "sampling_duration_ms_median" : 0.29516700000000001,
+  "schema_version" : "1.0.0",
+  "self_cpu_percent_one_core" : 0.51043052813638279,
+  "self_cpu_seconds" : 0.053940000000000002,
+  "self_phys_footprint_bytes_end" : 6357520,
+  "self_phys_footprint_bytes_start" : 6210064,
+  "self_resident_bytes_end" : 21839872,
+  "self_resident_bytes_start" : 21626880,
+  "sqlite_persistence_enabled" : true
+}
